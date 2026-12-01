@@ -81,7 +81,7 @@ export interface PlayerHistoryRolesState {
 }
 
 export interface RolesStatsState {
-  chartMode: 'appearances' | 'winRate';
+  chartMode: 'appearances' | 'winRate' | 'survival';
   secondaryRoleCampFilter?: string;
 }
 

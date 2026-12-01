@@ -1,4 +1,4 @@
-import type { GameLogEntry } from '../useCombinedRawData';
+import type { GameLogEntry, PlayerStat } from '../useCombinedRawData';
 import { getPlayerCampFromRole } from '../../utils/datasyncExport';
 import { CHART_LIMITS, MIN_GAMES_DEFAULTS } from '../../config/chartConstants';
 
@@ -32,6 +32,54 @@ function parseVersionNumber(version: string | null | undefined): number | null {
   const match = version.match(/^0\.(\d+)$/);
   if (!match) return null;
   return parseInt(match[1], 10);
+}
+
+function getValidTimeAliveGameRange(game: GameLogEntry): { gameStart: number; gameDuration: number } | null {
+  const versionNumber = parseVersionNumber(game.Version);
+  if (versionNumber === null || versionNumber < 201) {
+    return null;
+  }
+
+  const gameStart = new Date(game.StartDate).getTime();
+  const gameEnd = new Date(game.EndDate).getTime();
+  const gameDuration = gameEnd - gameStart;
+
+  if (!Number.isFinite(gameStart) || !Number.isFinite(gameEnd) || !Number.isFinite(gameDuration) || gameDuration <= 0) {
+    return null;
+  }
+
+  return { gameStart, gameDuration };
+}
+
+function getAliveDurationInGame(
+  gameRange: { gameStart: number; gameDuration: number },
+  deathDate: string | null
+): number {
+  if (!deathDate) {
+    return gameRange.gameDuration;
+  }
+
+  const deathTime = new Date(deathDate).getTime();
+  if (!Number.isFinite(deathTime)) {
+    return gameRange.gameDuration;
+  }
+
+  return Math.max(0, Math.min(deathTime - gameRange.gameStart, gameRange.gameDuration));
+}
+
+export function getPlayerTimeAliveDurations(
+  game: GameLogEntry,
+  player: PlayerStat
+): { aliveDuration: number; gameDuration: number } | null {
+  const gameRange = getValidTimeAliveGameRange(game);
+  if (!gameRange) {
+    return null;
+  }
+
+  return {
+    aliveDuration: getAliveDurationInGame(gameRange, player.DeathDateIrl),
+    gameDuration: gameRange.gameDuration
+  };
 }
 
 /**
@@ -310,17 +358,8 @@ export function computeTimeAliveStatistics(gameData: GameLogEntry[], campFilter?
   let totalGamesAnalyzed = 0;
 
   gameData.forEach(game => {
-    // DeathDateIrl is only reliably populated from version 0.201 onward
-    const versionNumber = parseVersionNumber(game.Version);
-    if (versionNumber === null || versionNumber < 201) {
-      return;
-    }
-
-    const gameStart = new Date(game.StartDate).getTime();
-    const gameEnd = new Date(game.EndDate).getTime();
-    const gameDuration = gameEnd - gameStart;
-
-    if (!gameDuration || gameDuration <= 0 || isNaN(gameDuration)) {
+    const gameRange = getValidTimeAliveGameRange(game);
+    if (!gameRange) {
       return; // Skip games with invalid or missing dates
     }
 
@@ -339,16 +378,9 @@ export function computeTimeAliveStatistics(gameData: GameLogEntry[], campFilter?
         }
       }
 
-      let aliveDuration = gameDuration;
-      if (player.DeathDateIrl) {
-        const deathTime = new Date(player.DeathDateIrl).getTime();
-        if (!isNaN(deathTime)) {
-          // Clamp to handle any inconsistent data (death time outside game bounds)
-          aliveDuration = Math.max(0, Math.min(deathTime - gameStart, gameDuration));
-        }
-      }
+      const aliveDuration = getAliveDurationInGame(gameRange, player.DeathDateIrl);
 
-      const percentageAlive = (aliveDuration / gameDuration) * 100;
+      const percentageAlive = (aliveDuration / gameRange.gameDuration) * 100;
       const playerName = player.Username;
 
       if (!playerMap[playerName]) {

@@ -7,6 +7,7 @@ import { getPlayerCampFromRole, getPlayerFinalRole } from '../../utils/datasyncE
 import { useThemeAdjustedLycansColorScheme } from '../../types/api';
 import { isVillageoisElite, getEffectivePower, VILLAGEOIS_ELITE_POWERS } from '../../utils/roleUtils';
 import type { GameLogEntry } from '../../hooks/useCombinedRawData';
+import { getPlayerTimeAliveDurations } from '../../hooks/utils/survivalStatisticsUtils';
 
 interface RoleStats {
   name: string;
@@ -16,7 +17,17 @@ interface RoleStats {
   gamesWithoutRoleChange: number;
   winRate: string;
   winRateDisplay: number;
+  survivalRate: number | null;
   roleBreakdown?: { role: string; count: number }[];
+}
+
+interface RoleStatsAccumulator {
+  appearances: number;
+  wins: number;
+  winsWithoutRoleChange: number;
+  gamesWithoutRoleChange: number;
+  totalAliveDuration: number;
+  totalPlayedDuration: number;
 }
 
 type SecondaryRoleCampFilter = 'all' | 'villageois' | 'loup' | 'autres';
@@ -29,21 +40,45 @@ interface RoleData {
   villageoisEliteCombinations: RoleStats[];
 }
 
+const createRoleStatsAccumulator = (): RoleStatsAccumulator => ({
+  appearances: 0,
+  wins: 0,
+  winsWithoutRoleChange: 0,
+  gamesWithoutRoleChange: 0,
+  totalAliveDuration: 0,
+  totalPlayedDuration: 0
+});
+
+function addTimeAliveToRoleStats(
+  stats: RoleStatsAccumulator,
+  durations: ReturnType<typeof getPlayerTimeAliveDurations>
+): void {
+  if (!durations) return;
+  stats.totalAliveDuration += durations.aliveDuration;
+  stats.totalPlayedDuration += durations.gameDuration;
+}
+
+function getRoleSurvivalRate(stats: RoleStatsAccumulator): number | null {
+  return stats.totalPlayedDuration > 0
+    ? (stats.totalAliveDuration / stats.totalPlayedDuration) * 100
+    : null;
+}
+
 /**
  * Compute role statistics for all players combined
  */
-function computeAllPlayersRoleStats(gameData: GameLogEntry[]): RoleData | null {
+// eslint-disable-next-line react-refresh/only-export-components
+export function computeAllPlayersRoleStats(gameData: GameLogEntry[]): RoleData | null {
   if (gameData.length === 0) {
     return null;
   }
 
-  const villageoisPowersMap = new Map<string, { appearances: number; wins: number; winsWithoutRoleChange: number; gamesWithoutRoleChange: number }>();
-  const loupPowersMap = new Map<string, { appearances: number; wins: number; winsWithoutRoleChange: number; gamesWithoutRoleChange: number; roleBreakdown: Map<string, number> }>();
-  const secondaryRolesMap = new Map<string, {
-    appearances: number; wins: number; winsWithoutRoleChange: number; gamesWithoutRoleChange: number;
-    byCamp: Record<'villageois' | 'loup' | 'autres', { appearances: number; wins: number; winsWithoutRoleChange: number; gamesWithoutRoleChange: number }>
+  const villageoisPowersMap = new Map<string, RoleStatsAccumulator>();
+  const loupPowersMap = new Map<string, RoleStatsAccumulator & { roleBreakdown: Map<string, number> }>();
+  const secondaryRolesMap = new Map<string, RoleStatsAccumulator & {
+    byCamp: Record<'villageois' | 'loup' | 'autres', RoleStatsAccumulator>
   }>();
-  const villageoisEliteCombinationsMap = new Map<string, { appearances: number; wins: number; winsWithoutRoleChange: number; gamesWithoutRoleChange: number }>();
+  const villageoisEliteCombinationsMap = new Map<string, RoleStatsAccumulator>();
 
   gameData.forEach((game) => {
     // Only consider modded games for power statistics
@@ -55,6 +90,7 @@ function computeAllPlayersRoleStats(gameData: GameLogEntry[]): RoleData | null {
     const villageoisElitePowers: string[] = [];
     let villageoisWon = false;
     let anyEliteRoleChanged = false;
+    const villageoisEliteTimeAlive = { aliveDuration: 0, gameDuration: 0 };
 
     game.PlayerStats.forEach((playerStat) => {
       // Skip games where the player's role is "Inconnu"
@@ -62,6 +98,7 @@ function computeAllPlayersRoleStats(gameData: GameLogEntry[]): RoleData | null {
         return;
       }
 
+      const timeAliveDurations = getPlayerTimeAliveDurations(game, playerStat);
       const playerWon = playerStat.Victorious;
       
       // Check if the player's role changed during the game
@@ -90,14 +127,17 @@ function computeAllPlayersRoleStats(gameData: GameLogEntry[]): RoleData | null {
           if (roleChanged) {
             anyEliteRoleChanged = true;
           }
+          if (timeAliveDurations) {
+            villageoisEliteTimeAlive.aliveDuration += timeAliveDurations.aliveDuration;
+            villageoisEliteTimeAlive.gameDuration += timeAliveDurations.gameDuration;
+          }
 
           const currentStats = villageoisPowersMap.get(effectivePower) || { 
-            appearances: 0, 
-            wins: 0, 
-            winsWithoutRoleChange: 0, 
-            gamesWithoutRoleChange: 0 
+            ...createRoleStatsAccumulator()
           };
+          addTimeAliveToRoleStats(currentStats, timeAliveDurations);
           villageoisPowersMap.set(effectivePower, {
+            ...currentStats,
             appearances: currentStats.appearances + 1,
             wins: currentStats.wins + (playerWon ? 1 : 0),
             winsWithoutRoleChange: currentStats.winsWithoutRoleChange + (!roleChanged && playerWon ? 1 : 0),
@@ -108,24 +148,18 @@ function computeAllPlayersRoleStats(gameData: GameLogEntry[]): RoleData | null {
       // Process Power (only for Villageois and Loup camps)
       else if (playerStat.Power && playerStat.Power.trim() !== '' && playerStat.Power !== 'Inconnu') {
         if (playerCamp === 'Villageois') {
-          const currentStats = villageoisPowersMap.get(playerStat.Power) || { 
-            appearances: 0, 
-            wins: 0, 
-            winsWithoutRoleChange: 0, 
-            gamesWithoutRoleChange: 0 
-          };
+          const currentStats = villageoisPowersMap.get(playerStat.Power) || createRoleStatsAccumulator();
+          addTimeAliveToRoleStats(currentStats, timeAliveDurations);
           villageoisPowersMap.set(playerStat.Power, {
+            ...currentStats,
             appearances: currentStats.appearances + 1,
             wins: currentStats.wins + (playerWon ? 1 : 0),
             winsWithoutRoleChange: currentStats.winsWithoutRoleChange + (!roleChanged && playerWon ? 1 : 0),
             gamesWithoutRoleChange: currentStats.gamesWithoutRoleChange + (!roleChanged ? 1 : 0)
           });
         } else if (isWolfFamily) {
-          const currentStats = loupPowersMap.get(playerStat.Power) || { 
-            appearances: 0, 
-            wins: 0, 
-            winsWithoutRoleChange: 0, 
-            gamesWithoutRoleChange: 0,
+          const currentStats = loupPowersMap.get(playerStat.Power) || {
+            ...createRoleStatsAccumulator(),
             roleBreakdown: new Map<string, number>() 
           };
           // Track the main role (Loup, Traître, Louveteau)
@@ -134,7 +168,9 @@ function computeAllPlayersRoleStats(gameData: GameLogEntry[]): RoleData | null {
             playerStat.MainRoleInitial, 
             (roleBreakdown.get(playerStat.MainRoleInitial) || 0) + 1
           );
+          addTimeAliveToRoleStats(currentStats, timeAliveDurations);
           loupPowersMap.set(playerStat.Power, {
+            ...currentStats,
             appearances: currentStats.appearances + 1,
             wins: currentStats.wins + (playerWon ? 1 : 0),
             winsWithoutRoleChange: currentStats.winsWithoutRoleChange + (!roleChanged && playerWon ? 1 : 0),
@@ -148,24 +184,18 @@ function computeAllPlayersRoleStats(gameData: GameLogEntry[]): RoleData | null {
       else if ((playerCamp === 'Villageois' || isWolfFamily) && 
                playerStat.Power !== 'Inconnu') {
         if (playerCamp === 'Villageois') {
-          const currentStats = villageoisPowersMap.get('Aucun pouvoir') || { 
-            appearances: 0, 
-            wins: 0, 
-            winsWithoutRoleChange: 0, 
-            gamesWithoutRoleChange: 0 
-          };
+          const currentStats = villageoisPowersMap.get('Aucun pouvoir') || createRoleStatsAccumulator();
+          addTimeAliveToRoleStats(currentStats, timeAliveDurations);
           villageoisPowersMap.set('Aucun pouvoir', {
+            ...currentStats,
             appearances: currentStats.appearances + 1,
             wins: currentStats.wins + (playerWon ? 1 : 0),
             winsWithoutRoleChange: currentStats.winsWithoutRoleChange + (!roleChanged && playerWon ? 1 : 0),
             gamesWithoutRoleChange: currentStats.gamesWithoutRoleChange + (!roleChanged ? 1 : 0)
           });
         } else {
-          const currentStats = loupPowersMap.get('Aucun pouvoir') || { 
-            appearances: 0, 
-            wins: 0, 
-            winsWithoutRoleChange: 0, 
-            gamesWithoutRoleChange: 0,
+          const currentStats = loupPowersMap.get('Aucun pouvoir') || {
+            ...createRoleStatsAccumulator(),
             roleBreakdown: new Map<string, number>() 
           };
           const roleBreakdown = currentStats.roleBreakdown;
@@ -173,7 +203,9 @@ function computeAllPlayersRoleStats(gameData: GameLogEntry[]): RoleData | null {
             playerStat.MainRoleInitial, 
             (roleBreakdown.get(playerStat.MainRoleInitial) || 0) + 1
           );
+          addTimeAliveToRoleStats(currentStats, timeAliveDurations);
           loupPowersMap.set('Aucun pouvoir', {
+            ...currentStats,
             appearances: currentStats.appearances + 1,
             wins: currentStats.wins + (playerWon ? 1 : 0),
             winsWithoutRoleChange: currentStats.winsWithoutRoleChange + (!roleChanged && playerWon ? 1 : 0),
@@ -187,13 +219,12 @@ function computeAllPlayersRoleStats(gameData: GameLogEntry[]): RoleData | null {
       if (isWolfFamily && (playerStat.MainRoleInitial === 'Traître' || playerStat.MainRoleInitial === 'Louveteau')) {
         const roleName = playerStat.MainRoleInitial;
         const currentStats = loupPowersMap.get(roleName) || { 
-          appearances: 0, 
-          wins: 0, 
-          winsWithoutRoleChange: 0, 
-          gamesWithoutRoleChange: 0,
+          ...createRoleStatsAccumulator(),
           roleBreakdown: new Map<string, number>() 
         };
+        addTimeAliveToRoleStats(currentStats, timeAliveDurations);
         loupPowersMap.set(roleName, {
+          ...currentStats,
           appearances: currentStats.appearances + 1,
           wins: currentStats.wins + (playerWon ? 1 : 0),
           winsWithoutRoleChange: currentStats.winsWithoutRoleChange + (!roleChanged && playerWon ? 1 : 0),
@@ -206,24 +237,23 @@ function computeAllPlayersRoleStats(gameData: GameLogEntry[]): RoleData | null {
       if (playerStat.SecondaryRole && playerStat.SecondaryRole.trim() !== '' && playerStat.SecondaryRole !== 'Inconnu') {
         const campKey: 'villageois' | 'loup' | 'autres' = playerCamp === 'Villageois' ? 'villageois' : (isWolfFamily ? 'loup' : 'autres');
         const currentStats = secondaryRolesMap.get(playerStat.SecondaryRole) || { 
-          appearances: 0, 
-          wins: 0, 
-          winsWithoutRoleChange: 0, 
-          gamesWithoutRoleChange: 0,
+          ...createRoleStatsAccumulator(),
           byCamp: {
-            villageois: { appearances: 0, wins: 0, winsWithoutRoleChange: 0, gamesWithoutRoleChange: 0 },
-            loup: { appearances: 0, wins: 0, winsWithoutRoleChange: 0, gamesWithoutRoleChange: 0 },
-            autres: { appearances: 0, wins: 0, winsWithoutRoleChange: 0, gamesWithoutRoleChange: 0 }
+            villageois: createRoleStatsAccumulator(),
+            loup: createRoleStatsAccumulator(),
+            autres: createRoleStatsAccumulator()
           }
         };
         currentStats.appearances += 1;
         currentStats.wins += playerWon ? 1 : 0;
         currentStats.winsWithoutRoleChange += (!roleChanged && playerWon) ? 1 : 0;
         currentStats.gamesWithoutRoleChange += !roleChanged ? 1 : 0;
+        addTimeAliveToRoleStats(currentStats, timeAliveDurations);
         currentStats.byCamp[campKey].appearances += 1;
         currentStats.byCamp[campKey].wins += playerWon ? 1 : 0;
         currentStats.byCamp[campKey].winsWithoutRoleChange += (!roleChanged && playerWon) ? 1 : 0;
         currentStats.byCamp[campKey].gamesWithoutRoleChange += !roleChanged ? 1 : 0;
+        addTimeAliveToRoleStats(currentStats.byCamp[campKey], timeAliveDurations);
         secondaryRolesMap.set(playerStat.SecondaryRole, currentStats);
       }
     });
@@ -235,13 +265,12 @@ function computeAllPlayersRoleStats(gameData: GameLogEntry[]): RoleData | null {
       const combinationName = sortedPowers.join(' + ');
       
       const currentStats = villageoisEliteCombinationsMap.get(combinationName) || {
-        appearances: 0,
-        wins: 0,
-        winsWithoutRoleChange: 0,
-        gamesWithoutRoleChange: 0
+        ...createRoleStatsAccumulator()
       };
+      addTimeAliveToRoleStats(currentStats, villageoisEliteTimeAlive);
       
       villageoisEliteCombinationsMap.set(combinationName, {
+        ...currentStats,
         appearances: currentStats.appearances + 1,
         wins: currentStats.wins + (villageoisWon ? 1 : 0),
         winsWithoutRoleChange: currentStats.winsWithoutRoleChange + (!anyEliteRoleChanged && villageoisWon ? 1 : 0),
@@ -251,24 +280,7 @@ function computeAllPlayersRoleStats(gameData: GameLogEntry[]): RoleData | null {
   });
 
   // Convert maps to sorted arrays
-  const mapToArrayVillageois = (map: Map<string, { appearances: number; wins: number; winsWithoutRoleChange: number; gamesWithoutRoleChange: number }>): RoleStats[] => {
-    return Array.from(map.entries())
-      .map(([name, stats]) => ({
-        name,
-        appearances: stats.appearances,
-        wins: stats.wins,
-        winsWithoutRoleChange: stats.winsWithoutRoleChange,
-        gamesWithoutRoleChange: stats.gamesWithoutRoleChange,
-        winRate: stats.gamesWithoutRoleChange > 0 ? ((stats.winsWithoutRoleChange / stats.gamesWithoutRoleChange) * 100).toFixed(1) : '0.0',
-        winRateDisplay: Math.max(
-          stats.gamesWithoutRoleChange > 0 ? (stats.winsWithoutRoleChange / stats.gamesWithoutRoleChange) * 100 : 0,
-          1
-        )
-      }))
-      .sort((a, b) => b.appearances - a.appearances);
-  };
-
-  const mapToArrayLoup = (map: Map<string, { appearances: number; wins: number; winsWithoutRoleChange: number; gamesWithoutRoleChange: number; roleBreakdown: Map<string, number> }>): RoleStats[] => {
+  const mapToArrayVillageois = (map: Map<string, RoleStatsAccumulator>): RoleStats[] => {
     return Array.from(map.entries())
       .map(([name, stats]) => ({
         name,
@@ -281,6 +293,25 @@ function computeAllPlayersRoleStats(gameData: GameLogEntry[]): RoleData | null {
           stats.gamesWithoutRoleChange > 0 ? (stats.winsWithoutRoleChange / stats.gamesWithoutRoleChange) * 100 : 0,
           1
         ),
+        survivalRate: getRoleSurvivalRate(stats)
+      }))
+      .sort((a, b) => b.appearances - a.appearances);
+  };
+
+  const mapToArrayLoup = (map: Map<string, RoleStatsAccumulator & { roleBreakdown: Map<string, number> }>): RoleStats[] => {
+    return Array.from(map.entries())
+      .map(([name, stats]) => ({
+        name,
+        appearances: stats.appearances,
+        wins: stats.wins,
+        winsWithoutRoleChange: stats.winsWithoutRoleChange,
+        gamesWithoutRoleChange: stats.gamesWithoutRoleChange,
+        winRate: stats.gamesWithoutRoleChange > 0 ? ((stats.winsWithoutRoleChange / stats.gamesWithoutRoleChange) * 100).toFixed(1) : '0.0',
+        winRateDisplay: Math.max(
+          stats.gamesWithoutRoleChange > 0 ? (stats.winsWithoutRoleChange / stats.gamesWithoutRoleChange) * 100 : 0,
+          1
+        ),
+        survivalRate: getRoleSurvivalRate(stats),
         roleBreakdown: Array.from(stats.roleBreakdown.entries())
           .map(([role, count]) => ({ role, count }))
           .sort((a, b) => b.count - a.count)
@@ -302,7 +333,8 @@ function computeAllPlayersRoleStats(gameData: GameLogEntry[]): RoleData | null {
           winRateDisplay: Math.max(
             stats.gamesWithoutRoleChange > 0 ? (stats.winsWithoutRoleChange / stats.gamesWithoutRoleChange) * 100 : 0,
             1
-          )
+          ),
+          survivalRate: getRoleSurvivalRate(stats)
         };
       })
       .filter(entry => entry.appearances > 0)
@@ -325,7 +357,7 @@ function computeAllPlayersRoleStats(gameData: GameLogEntry[]): RoleData | null {
 export function RolesStatsChart() {
   const { navigateToGameDetails, navigationState, updateNavigationState } = useNavigation();
   const lycansColorScheme = useThemeAdjustedLycansColorScheme();
-  const [chartMode, setChartMode] = useState<'appearances' | 'winRate'>(
+  const [chartMode, setChartMode] = useState<'appearances' | 'winRate' | 'survival'>(
     navigationState.rolesStatsState?.chartMode || 'appearances'
   );
   const [secondaryRoleCampFilter, setSecondaryRoleCampFilter] = useState<SecondaryRoleCampFilter>(
@@ -351,7 +383,7 @@ export function RolesStatsChart() {
   }, [chartMode, secondaryRoleCampFilter, navigationState.rolesStatsState, updateNavigationState]);
 
   // Function to handle chart mode change with persistence
-  const handleChartModeChange = (newMode: 'appearances' | 'winRate') => {
+  const handleChartModeChange = (newMode: 'appearances' | 'winRate' | 'survival') => {
     setChartMode(newMode);
     updateNavigationState({
       rolesStatsState: {
@@ -366,9 +398,15 @@ export function RolesStatsChart() {
     if (!data) return { villageoisPowers: [], loupPowers: [], secondaryRoles: [], villageoisEliteCombinations: [] };
 
     // Sort function based on chart mode
-    const sortFunction = chartMode === 'winRate' 
+    const sortFunction = chartMode === 'winRate'
       ? (a: RoleStats, b: RoleStats) => parseFloat(b.winRate) - parseFloat(a.winRate)
-      : (a: RoleStats, b: RoleStats) => b.appearances - a.appearances;
+      : chartMode === 'survival'
+        ? (a: RoleStats, b: RoleStats) => (b.survivalRate ?? -1) - (a.survivalRate ?? -1)
+        : (a: RoleStats, b: RoleStats) => b.appearances - a.appearances;
+
+    const sortRoleStats = (roleStats: RoleStats[]) => [...roleStats]
+      .filter(role => chartMode !== 'survival' || role.survivalRate !== null)
+      .sort(sortFunction);
 
     // Pick secondary roles based on camp filter
     const filteredSecondaryRoles = secondaryRoleCampFilter === 'all'
@@ -376,10 +414,10 @@ export function RolesStatsChart() {
       : data.secondaryRolesByCamp[secondaryRoleCampFilter];
 
     return {
-      villageoisPowers: [...data.villageoisPowers].sort(sortFunction),
-      loupPowers: [...data.loupPowers].sort(sortFunction),
-      secondaryRoles: [...filteredSecondaryRoles].sort(sortFunction),
-      villageoisEliteCombinations: [...data.villageoisEliteCombinations].sort(sortFunction)
+      villageoisPowers: sortRoleStats(data.villageoisPowers),
+      loupPowers: sortRoleStats(data.loupPowers),
+      secondaryRoles: sortRoleStats(filteredSecondaryRoles),
+      villageoisEliteCombinations: sortRoleStats(data.villageoisEliteCombinations)
     };
   }, [data, chartMode, secondaryRoleCampFilter]);
 
@@ -401,7 +439,13 @@ export function RolesStatsChart() {
   const hasVillageoisEliteCombinations = chartData.villageoisEliteCombinations.length > 0;
 
   if (!hasVillageoisPowers && !hasLoupPowers && !hasSecondaryRoles && !hasVillageoisEliteCombinations) {
-    return <div className="donnees-manquantes">Aucun pouvoir ou rôle secondaire trouvé</div>;
+    return (
+      <div className="donnees-manquantes">
+        {chartMode === 'survival'
+          ? 'Aucune donnée de temps en vie disponible pour les rôles affichés'
+          : 'Aucun pouvoir ou rôle secondaire trouvé'}
+      </div>
+    );
   }
 
   // Custom tooltip component
@@ -427,6 +471,11 @@ export function RolesStatsChart() {
           )}
           <div>Victoires: {dataPoint.winsWithoutRoleChange}</div>
           <div><strong>Taux de victoire: {dataPoint.winRate}%</strong></div>
+          <div>
+            <strong>
+              Temps en vie: {dataPoint.survivalRate === null ? 'non disponible' : `${dataPoint.survivalRate.toFixed(1)}%`}
+            </strong>
+          </div>
           {dataPoint.roleBreakdown && dataPoint.roleBreakdown.length > 0 && (
             <div style={{ fontSize: '0.9rem', color: 'var(--text-secondary)', marginTop: '0.25rem' }}>
               <div style={{ fontStyle: 'italic' }}>Répartition par rôle:</div>
@@ -462,9 +511,17 @@ export function RolesStatsChart() {
     getBarColor?: (roleName: string, index: number) => string,
     headerControls?: React.ReactNode
   ) => {
-    const dataKey = chartMode === 'appearances' ? 'appearances' : 'winRateDisplay';
-    const yAxisLabel = chartMode === 'appearances' ? 'Nombre d\'apparitions' : 'Taux de victoire (%)';
-    const yAxisDomain = chartMode === 'winRate' ? [0, 100] : undefined;
+    const dataKey = chartMode === 'appearances'
+      ? 'appearances'
+      : chartMode === 'winRate'
+        ? 'winRateDisplay'
+        : 'survivalRate';
+    const yAxisLabel = chartMode === 'appearances'
+      ? 'Nombre d\'apparitions'
+      : chartMode === 'winRate'
+        ? 'Taux de victoire (%)'
+        : 'Temps en vie (%)';
+    const yAxisDomain = chartMode === 'appearances' ? undefined : [0, 100];
 
     return (
       <div className="lycans-graphique-section">
@@ -511,10 +568,13 @@ export function RolesStatsChart() {
                     <Tooltip content={<CustomTooltip />} />
                     <Bar 
                       dataKey={dataKey}
-                      label={chartMode === 'winRate' ? (props: any) => {
+                      label={chartMode !== 'appearances' ? (props: any) => {
                         const { x, y, width, payload } = props;
                         if (x === undefined || y === undefined || width === undefined || !payload) return null;
-                        const percentage = payload.winRate || '0';
+                        const percentage = chartMode === 'winRate'
+                          ? payload.winRate || '0'
+                          : payload.survivalRate?.toFixed(1);
+                        if (percentage === null || percentage === undefined) return null;
                         return (
                           <text 
                             x={(x as number) + (width as number) / 2} 
@@ -568,7 +628,7 @@ export function RolesStatsChart() {
         <select
           id="chart-mode-select"
           value={chartMode}
-          onChange={(e) => handleChartModeChange(e.target.value as 'appearances' | 'winRate')}
+          onChange={(e) => handleChartModeChange(e.target.value as 'appearances' | 'winRate' | 'survival')}
           style={{
             background: 'var(--bg-tertiary)',
             color: 'var(--text-primary)',
@@ -581,6 +641,7 @@ export function RolesStatsChart() {
         >
           <option value="appearances">Apparitions</option>
           <option value="winRate">Taux de victoire</option>
+          <option value="survival">Survie</option>
         </select>
       </div>
 
@@ -709,7 +770,9 @@ export function RolesStatsChart() {
           borderRadius: '4px',
           border: '1px solid var(--border-color)'
         }}>
-          ℹ️ Les victoires et le taux de victoire excluent les parties où le rôle principal a changé en cours de partie (ex: Garde en Chasseur, réssucité en Zombie par un Vaudou, etc...).
+          {chartMode === 'survival'
+            ? 'ℹ️ Le pourcentage de temps en vie compare le temps cumulé passé en vie à la durée cumulée des parties pour chaque entrée. Seules les parties en version 0.201 ou ultérieure avec des dates valides sont prises en compte.'
+            : 'ℹ️ Les victoires et le taux de victoire excluent les parties où le rôle principal a changé en cours de partie (ex: Garde en Chasseur, réssucité en Zombie par un Vaudou, etc...).'}
         </div>
       </div>
     </div>

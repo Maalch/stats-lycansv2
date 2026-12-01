@@ -1,4 +1,4 @@
-export const APP_VERSION = '1.9.17';
+export const APP_VERSION = '1.9.18';
 
 // Changelog data
 export interface ChangelogEntry {
@@ -14,6 +14,16 @@ export interface ChangelogEntry {
 }
 
 export const CHANGELOG: ChangelogEntry[] = [
+  {
+    version: 'v1.9.18',
+    date: '01/12/2026',
+    description: 'Ajout du mode "Survie" aux statistiques générales des rôles et pouvoirs dans',
+    link: {
+      mainTab: 'general',
+      subTab: 'rolesStats',
+      text: 'Stats Parties / Rôles'
+    }
+  },
   {
     version: 'v1.9.17',
     date: '29/09/2026',
