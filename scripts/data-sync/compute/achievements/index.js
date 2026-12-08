@@ -23,7 +23,7 @@ export const RECENT_GAMES_COUNT = 15;
 // General evaluators
 import {
   campWins, campLosses, soloWins, soloLosses,
-  deathByType, deathOnTiming,
+  deathByType, deathOnTiming, lastSecondDeath,
   winOnAllMaps, winInColors, winsOnAllMaps,
   winsAgainstOnutrem, winningMonths,
   perfectSessions, topLootVillageoisGames, maxLootInSingleGame, resurrectedCount,
@@ -180,6 +180,7 @@ export const EVALUATORS = {
   resurrectedCount,
   speedRunWins,
   lostAfterCampSwitch,
+  lastSecondDeath,
 };
 
 export const BR_EVALUATORS = {

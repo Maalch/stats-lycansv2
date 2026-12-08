@@ -630,6 +630,32 @@ export const ACHIEVEMENT_DEFINITIONS = [
       { tier: 'lycans', subLevel: 1, threshold: 10 },
     ],
   },
+  {
+    id: 'last-second-death',
+    name: 'Au bout du suspense',
+    description: 'Même pas le temps de voir l\'aube ...',
+    explanation: 'Mourir X fois dans les 5 dernières secondes de la nuit',
+    emoji: '⏳',
+    category: 'deaths',
+    evaluator: 'lastSecondDeath',
+    evaluatorParams: {},
+    levels: [
+      // Bronze: 1 - 3 - 5
+      { tier: 'bronze', subLevel: 1, threshold: 1 },
+      { tier: 'bronze', subLevel: 2, threshold: 3 },
+      { tier: 'bronze', subLevel: 3, threshold: 5 },
+      // Argent: 8 - 12 - 20
+      { tier: 'argent', subLevel: 1, threshold: 8 },
+      { tier: 'argent', subLevel: 2, threshold: 12 },
+      { tier: 'argent', subLevel: 3, threshold: 20 },
+      // Or: 25 - 30 - 35
+      { tier: 'or', subLevel: 1, threshold: 25 },
+      { tier: 'or', subLevel: 2, threshold: 30 },
+      { tier: 'or', subLevel: 3, threshold: 35 },
+      // Lycans: 50
+      { tier: 'lycans', subLevel: 1, threshold: 50 },
+    ],
+  },
 
   // ============================================================================
   // KILLS

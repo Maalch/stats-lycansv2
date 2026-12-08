@@ -106,6 +106,35 @@ export function deathOnTiming(playerGames, allGames, playerId, params) {
   return { value, gameIds };
 }
 
+// The meeting starts 3s after the end of the night, so the last 5s of the night
+// correspond to the 8 seconds preceding the NewPhase event of the meeting.
+const LAST_SECOND_WINDOW_MS = 8000;
+
+/**
+ * Count deaths during the last 5 seconds of a night (N{X}),
+ * measured against the NewPhase event "M{X}" (start of the following meeting).
+ */
+export function lastSecondDeath(playerGames, allGames, playerId, params) {
+  const gameIds = [];
+  let value = 0;
+  for (const { game, playerStat } of playerGames) {
+    const match = /^N(\d+)$/.exec(playerStat.DeathTiming || '');
+    if (!match || !playerStat.DeathDateIrl) continue;
+
+    const meetingEvent = (game.GameEvents || []).find(
+      e => e.Type === 'NewPhase' && e.Name === `M${match[1]}`
+    );
+    if (!meetingEvent) continue;
+
+    const delta = Date.parse(meetingEvent.Date) - Date.parse(playerStat.DeathDateIrl);
+    if (delta >= 0 && delta <= LAST_SECOND_WINDOW_MS) {
+      value++;
+      gameIds.push(game.Id);
+    }
+  }
+  return { value, gameIds };
+}
+
 /**
  * Win on all available maps (returns 1 if achieved, 0 otherwise)
  */
