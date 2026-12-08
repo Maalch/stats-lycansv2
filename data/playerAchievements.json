@@ -1,9 +1,9 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-12-01T20:05:13.107Z",
+  "generatedAt": "2026-12-08T13:10:12.297Z",
   "teamName": "Main Team",
   "totalPlayers": 97,
-  "totalGames": 1149,
+  "totalGames": 1153,
   "recentGamesCount": 15,
   "categories": {
     "victories": {
@@ -1065,6 +1065,67 @@
           "tier": "lycans",
           "subLevel": 1,
           "threshold": 10
+        }
+      ],
+      "mainTeamOnly": false
+    },
+    {
+      "id": "last-second-death",
+      "name": "Au bout du suspense",
+      "description": "Même pas le temps de voir l'aube ...",
+      "explanation": "Mourir X fois dans les 5 dernières secondes de la nuit",
+      "emoji": "⏳",
+      "category": "deaths",
+      "levels": [
+        {
+          "tier": "bronze",
+          "subLevel": 1,
+          "threshold": 1
+        },
+        {
+          "tier": "bronze",
+          "subLevel": 2,
+          "threshold": 3
+        },
+        {
+          "tier": "bronze",
+          "subLevel": 3,
+          "threshold": 5
+        },
+        {
+          "tier": "argent",
+          "subLevel": 1,
+          "threshold": 8
+        },
+        {
+          "tier": "argent",
+          "subLevel": 2,
+          "threshold": 12
+        },
+        {
+          "tier": "argent",
+          "subLevel": 3,
+          "threshold": 20
+        },
+        {
+          "tier": "or",
+          "subLevel": 1,
+          "threshold": 25
+        },
+        {
+          "tier": "or",
+          "subLevel": 2,
+          "threshold": 30
+        },
+        {
+          "tier": "or",
+          "subLevel": 3,
+          "threshold": 35
+        },
+        {
+          "tier": "lycans",
+          "subLevel": 1,
+          "threshold": 50
         }
       ],
       "mainTeamOnly": false
@@ -16057,20 +16118,19 @@
     "76561198034021995": {
       "playerId": "76561198034021995",
       "playerName": "Ponce",
-      "totalUnlocked": 324,
+      "totalUnlocked": 330,
       "achievements": [
         {
           "id": "victories-villageois",
-          "currentValue": 404,
-          "recentValue": 7,
+          "currentValue": 405,
+          "recentValue": 6,
           "recentGameIds": [
-            "khalen-20261124141729",
-            "khalen-20261124152112",
             "khalen-20261201112308",
             "khalen-20261201114339",
             "khalen-20261201123108",
             "khalen-20261201130347",
-            "khalen-20261201145852"
+            "khalen-20261201145852",
+            "khalen-20261208124903"
           ],
           "unlockedLevels": [
             {
@@ -16415,10 +16475,8 @@
         {
           "id": "speed-run",
           "currentValue": 122,
-          "recentValue": 1,
-          "recentGameIds": [
-            "khalen-20261124152112"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -16542,12 +16600,13 @@
         },
         {
           "id": "wolf-sabotages",
-          "currentValue": 90,
-          "recentValue": 4,
+          "currentValue": 92,
+          "recentValue": 6,
           "recentGameIds": [
             "khalen-20261201120736",
             "khalen-20261201132948",
-            "khalen-20261201143245"
+            "khalen-20261201143245",
+            "khalen-20261208121904"
           ],
           "unlockedLevels": [
             {
@@ -17018,6 +17077,56 @@
           "progress": 0.8
         },
         {
+          "id": "last-second-death",
+          "currentValue": 21,
+          "recentValue": 0,
+          "recentGameIds": [],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "Ponce-20260317132403"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 2,
+              "threshold": 3,
+              "unlockedAtGame": "Tsuna-20260512115000"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 3,
+              "threshold": 5,
+              "unlockedAtGame": "Tsuna-20260526113251"
+            },
+            {
+              "tier": "argent",
+              "subLevel": 1,
+              "threshold": 8,
+              "unlockedAtGame": "khalen-20260623130321"
+            },
+            {
+              "tier": "argent",
+              "subLevel": 2,
+              "threshold": 12,
+              "unlockedAtGame": "Tsuna-20260707122310"
+            },
+            {
+              "tier": "argent",
+              "subLevel": 3,
+              "threshold": 20,
+              "unlockedAtGame": "khalen-20261124143920"
+            }
+          ],
+          "nextLevel": {
+            "tier": "or",
+            "subLevel": 1,
+            "threshold": 25
+          },
+          "progress": 0.84
+        },
+        {
           "id": "zombie-kills",
           "currentValue": 13,
           "recentValue": 0,
@@ -17051,13 +17160,15 @@
         },
         {
           "id": "wolf-kills",
-          "currentValue": 425,
-          "recentValue": 10,
+          "currentValue": 430,
+          "recentValue": 15,
           "recentGameIds": [
             "khalen-20261201120736",
             "khalen-20261201132948",
             "khalen-20261201141640",
-            "khalen-20261201143245"
+            "khalen-20261201143245",
+            "khalen-20261208115307",
+            "khalen-20261208121904"
           ],
           "unlockedLevels": [
             {
@@ -17908,9 +18019,11 @@
         },
         {
           "id": "villageois-top-loot",
-          "currentValue": 28,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 29,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20261208112301"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -17936,14 +18049,14 @@
             "subLevel": 1,
             "threshold": 30
           },
-          "progress": 0.9333333333333333
+          "progress": 0.9666666666666667
         },
         {
           "id": "max-loot-single-game",
           "currentValue": 655,
-          "recentValue": 190,
+          "recentValue": 380,
           "recentGameIds": [
-            "khalen-20261201124651"
+            "khalen-20261208112301"
           ],
           "unlockedLevels": [
             {
@@ -17988,9 +18101,11 @@
         },
         {
           "id": "wolf-transform-kill-nights",
-          "currentValue": 16,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 17,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20261208115307"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -18016,15 +18131,17 @@
             "subLevel": 1,
             "threshold": 25
           },
-          "progress": 0.64
+          "progress": 0.68
         },
         {
           "id": "spider-man-pointing",
-          "currentValue": 166,
-          "recentValue": 2,
+          "currentValue": 168,
+          "recentValue": 4,
           "recentGameIds": [
             "khalen-20261201124651",
-            "khalen-20261201130347"
+            "khalen-20261201130347",
+            "khalen-20261208112301",
+            "khalen-20261208124903"
           ],
           "unlockedLevels": [
             {
@@ -18323,9 +18440,11 @@
         },
         {
           "id": "democrat",
-          "currentValue": 23,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 24,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20261208112301"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -18351,7 +18470,7 @@
             "subLevel": 1,
             "threshold": 25
           },
-          "progress": 0.92
+          "progress": 0.96
         },
         {
           "id": "stubborn",
@@ -18382,9 +18501,8 @@
         {
           "id": "colors-of-lycans",
           "currentValue": 11,
-          "recentValue": 2,
+          "recentValue": 1,
           "recentGameIds": [
-            "khalen-20261124141729",
             "khalen-20261201112308"
           ],
           "unlockedLevels": [
@@ -18455,7 +18573,7 @@
           "currentValue": 14,
           "recentValue": 1,
           "recentGameIds": [
-            "khalen-20261201145852"
+            "khalen-20261208124903"
           ],
           "unlockedLevels": [
             {
@@ -18474,7 +18592,7 @@
               "tier": "or",
               "subLevel": 1,
               "threshold": 8,
-              "unlockedAtGame": "Ponce-20241205000000-243"
+              "unlockedAtGame": "Ponce-20241206000000-253"
             }
           ],
           "nextLevel": {
@@ -18621,9 +18739,8 @@
         {
           "id": "1-2-3-soleil",
           "currentValue": 70,
-          "recentValue": 3,
+          "recentValue": 2,
           "recentGameIds": [
-            "khalen-20261124150027",
             "khalen-20261201123108",
             "khalen-20261201141640"
           ],
@@ -20971,17 +21088,18 @@
     "76561198045789440": {
       "playerId": "76561198045789440",
       "playerName": "Bytell",
-      "totalUnlocked": 269,
+      "totalUnlocked": 275,
       "achievements": [
         {
           "id": "victories-villageois",
-          "currentValue": 339,
-          "recentValue": 4,
+          "currentValue": 341,
+          "recentValue": 5,
           "recentGameIds": [
-            "khalen-20261124122411",
             "khalen-20261124141729",
             "khalen-20261124143920",
-            "khalen-20261201143245"
+            "khalen-20261201143245",
+            "khalen-20261208115307",
+            "khalen-20261208121904"
           ],
           "unlockedLevels": [
             {
@@ -21112,9 +21230,11 @@
         },
         {
           "id": "victories-solo",
-          "currentValue": 11,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 12,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20261208112301"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -21151,14 +21271,20 @@
               "subLevel": 3,
               "threshold": 10,
               "unlockedAtGame": "khalen-20260630135754"
+            },
+            {
+              "tier": "or",
+              "subLevel": 1,
+              "threshold": 12,
+              "unlockedAtGame": "khalen-20261208112301"
             }
           ],
           "nextLevel": {
             "tier": "or",
-            "subLevel": 1,
-            "threshold": 12
+            "subLevel": 2,
+            "threshold": 15
           },
-          "progress": 0.9166666666666666
+          "progress": 0.8
         },
         {
           "id": "vegan-wolf",
@@ -21848,6 +21974,44 @@
           "progress": 0.3333333333333333
         },
         {
+          "id": "last-second-death",
+          "currentValue": 11,
+          "recentValue": 0,
+          "recentGameIds": [],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "khalen-20260505103834"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 2,
+              "threshold": 3,
+              "unlockedAtGame": "Tsuna-20260526124720"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 3,
+              "threshold": 5,
+              "unlockedAtGame": "Tsuna-20260602115645"
+            },
+            {
+              "tier": "argent",
+              "subLevel": 1,
+              "threshold": 8,
+              "unlockedAtGame": "khalen-20260804125727"
+            }
+          ],
+          "nextLevel": {
+            "tier": "argent",
+            "subLevel": 2,
+            "threshold": 12
+          },
+          "progress": 0.9166666666666666
+        },
+        {
           "id": "zombie-kills",
           "currentValue": 3,
           "recentValue": 0,
@@ -21876,9 +22040,8 @@
         {
           "id": "wolf-kills",
           "currentValue": 378,
-          "recentValue": 10,
+          "recentValue": 5,
           "recentGameIds": [
-            "khalen-20261124125529",
             "khalen-20261201123108",
             "khalen-20261201135403"
           ],
@@ -22497,23 +22660,31 @@
         },
         {
           "id": "idiot-du-village-wins",
-          "currentValue": 1,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 2,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20261208112301"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
               "subLevel": 1,
               "threshold": 1,
               "unlockedAtGame": "Ponce-20250513000000-426"
+            },
+            {
+              "tier": "argent",
+              "subLevel": 1,
+              "threshold": 2,
+              "unlockedAtGame": "khalen-20261208112301"
             }
           ],
           "nextLevel": {
-            "tier": "argent",
+            "tier": "or",
             "subLevel": 1,
-            "threshold": 2
+            "threshold": 3
           },
-          "progress": 0.5
+          "progress": 0.6666666666666666
         },
         {
           "id": "la-bete-wins",
@@ -22644,8 +22815,10 @@
         {
           "id": "solo-master",
           "currentValue": 6,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20261208112301"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -22966,9 +23139,8 @@
         {
           "id": "meneur",
           "currentValue": 58,
-          "recentValue": 4,
+          "recentValue": 3,
           "recentGameIds": [
-            "khalen-20261124133359",
             "khalen-20261124141729",
             "khalen-20261124143920"
           ],
@@ -23074,7 +23246,7 @@
           "currentValue": 12,
           "recentValue": 1,
           "recentGameIds": [
-            "khalen-20261124122411"
+            "khalen-20261124141729"
           ],
           "unlockedLevels": [
             {
@@ -23144,8 +23316,10 @@
         {
           "id": "winning-months",
           "currentValue": 12,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20261124143920"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -23163,7 +23337,7 @@
               "tier": "or",
               "subLevel": 1,
               "threshold": 8,
-              "unlockedAtGame": "Ponce-20240703000000-169"
+              "unlockedAtGame": "Ponce-20240703000000-165"
             }
           ],
           "nextLevel": {
@@ -23739,19 +23913,18 @@
     "76561198372242900": {
       "playerId": "76561198372242900",
       "playerName": "Lutti",
-      "totalUnlocked": 273,
+      "totalUnlocked": 276,
       "achievements": [
         {
           "id": "victories-villageois",
-          "currentValue": 312,
-          "recentValue": 6,
+          "currentValue": 314,
+          "recentValue": 5,
           "recentGameIds": [
-            "khalen-20261117130539",
-            "khalen-20261117135704",
-            "khalen-20261117142548",
             "khalen-20261201114339",
             "khalen-20261201130347",
-            "khalen-20261201143245"
+            "khalen-20261201143245",
+            "khalen-20261208115307",
+            "khalen-20261208124903"
           ],
           "unlockedLevels": [
             {
@@ -24196,12 +24369,13 @@
         },
         {
           "id": "wolf-sabotages",
-          "currentValue": 98,
-          "recentValue": 11,
+          "currentValue": 100,
+          "recentValue": 13,
           "recentGameIds": [
             "khalen-20261201123108",
             "khalen-20261201124651",
-            "khalen-20261201145852"
+            "khalen-20261201145852",
+            "khalen-20261208112301"
           ],
           "unlockedLevels": [
             {
@@ -24622,6 +24796,38 @@
           "progress": 0.3333333333333333
         },
         {
+          "id": "last-second-death",
+          "currentValue": 7,
+          "recentValue": 0,
+          "recentGameIds": [],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "Ponce-20260317114853"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 2,
+              "threshold": 3,
+              "unlockedAtGame": "Tsuna-20260324131513"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 3,
+              "threshold": 5,
+              "unlockedAtGame": "Tsuna-20260609125546"
+            }
+          ],
+          "nextLevel": {
+            "tier": "argent",
+            "subLevel": 1,
+            "threshold": 8
+          },
+          "progress": 0.875
+        },
+        {
           "id": "zombie-kills",
           "currentValue": 3,
           "recentValue": 0,
@@ -24649,11 +24855,12 @@
         },
         {
           "id": "wolf-kills",
-          "currentValue": 414,
-          "recentValue": 10,
+          "currentValue": 421,
+          "recentValue": 17,
           "recentGameIds": [
             "khalen-20261201123108",
-            "khalen-20261201124651"
+            "khalen-20261201124651",
+            "khalen-20261208112301"
           ],
           "unlockedLevels": [
             {
@@ -25425,9 +25632,9 @@
         {
           "id": "max-loot-single-game",
           "currentValue": 635,
-          "recentValue": 330,
+          "recentValue": 320,
           "recentGameIds": [
-            "khalen-20261117130539"
+            "khalen-20261201114339"
           ],
           "unlockedLevels": [
             {
@@ -25452,11 +25659,12 @@
         },
         {
           "id": "wolf-transform-kill-nights",
-          "currentValue": 15,
-          "recentValue": 2,
+          "currentValue": 17,
+          "recentValue": 4,
           "recentGameIds": [
             "khalen-20261201123108",
-            "khalen-20261201124651"
+            "khalen-20261201124651",
+            "khalen-20261208112301"
           ],
           "unlockedLevels": [
             {
@@ -25483,14 +25691,13 @@
             "subLevel": 1,
             "threshold": 25
           },
-          "progress": 0.6
+          "progress": 0.68
         },
         {
           "id": "spider-man-pointing",
           "currentValue": 138,
-          "recentValue": 2,
+          "recentValue": 1,
           "recentGameIds": [
-            "khalen-20261117130539",
             "khalen-20261201114339"
           ],
           "unlockedLevels": [
@@ -25777,10 +25984,11 @@
         },
         {
           "id": "democrat",
-          "currentValue": 38,
-          "recentValue": 1,
+          "currentValue": 39,
+          "recentValue": 2,
           "recentGameIds": [
-            "khalen-20261201114339"
+            "khalen-20261201114339",
+            "khalen-20261208115307"
           ],
           "unlockedLevels": [
             {
@@ -25836,7 +26044,7 @@
           "currentValue": 11,
           "recentValue": 1,
           "recentGameIds": [
-            "khalen-20261117130539"
+            "khalen-20261201114339"
           ],
           "unlockedLevels": [
             {
@@ -25904,10 +26112,8 @@
         {
           "id": "winning-months",
           "currentValue": 17,
-          "recentValue": 1,
-          "recentGameIds": [
-            "khalen-20261117142548"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -25925,7 +26131,7 @@
               "tier": "or",
               "subLevel": 1,
               "threshold": 8,
-              "unlockedAtGame": "Ponce-20240703000000-167"
+              "unlockedAtGame": "Ponce-20240703000000-165"
             },
             {
               "tier": "lycans",
@@ -25998,10 +26204,8 @@
         {
           "id": "juste-un-dernier-verre",
           "currentValue": 1,
-          "recentValue": 1,
-          "recentGameIds": [
-            "khalen-20261117135704"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -26509,19 +26713,18 @@
     "76561199060053791": {
       "playerId": "76561199060053791",
       "playerName": "Tsuna",
-      "totalUnlocked": 262,
+      "totalUnlocked": 267,
       "achievements": [
         {
           "id": "victories-villageois",
-          "currentValue": 377,
-          "recentValue": 6,
+          "currentValue": 378,
+          "recentValue": 5,
           "recentGameIds": [
-            "khalen-20261124141729",
-            "khalen-20261124143920",
             "khalen-20261124152112",
             "khalen-20261201114339",
             "khalen-20261201123108",
-            "khalen-20261201143245"
+            "khalen-20261201143245",
+            "khalen-20261208121904"
           ],
           "unlockedLevels": [
             {
@@ -26591,10 +26794,8 @@
         {
           "id": "victories-loup",
           "currentValue": 59,
-          "recentValue": 1,
-          "recentGameIds": [
-            "khalen-20261124135951"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -27306,6 +27507,52 @@
           "progress": 0.5
         },
         {
+          "id": "last-second-death",
+          "currentValue": 13,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20261201124651"
+          ],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "Tsuna-20260407104039"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 2,
+              "threshold": 3,
+              "unlockedAtGame": "Tsuna-20260609105701"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 3,
+              "threshold": 5,
+              "unlockedAtGame": "khalen-20260728124502"
+            },
+            {
+              "tier": "argent",
+              "subLevel": 1,
+              "threshold": 8,
+              "unlockedAtGame": "khalen-20261013125834"
+            },
+            {
+              "tier": "argent",
+              "subLevel": 2,
+              "threshold": 12,
+              "unlockedAtGame": "khalen-20261117112911"
+            }
+          ],
+          "nextLevel": {
+            "tier": "argent",
+            "subLevel": 3,
+            "threshold": 20
+          },
+          "progress": 0.65
+        },
+        {
           "id": "zombie-kills",
           "currentValue": 2,
           "recentValue": 0,
@@ -27327,12 +27574,13 @@
         },
         {
           "id": "wolf-kills",
-          "currentValue": 391,
-          "recentValue": 6,
+          "currentValue": 396,
+          "recentValue": 9,
           "recentGameIds": [
-            "khalen-20261124135951",
             "khalen-20261201130347",
-            "khalen-20261201145852"
+            "khalen-20261201145852",
+            "khalen-20261208115307",
+            "khalen-20261208124903"
           ],
           "unlockedLevels": [
             {
@@ -27688,10 +27936,8 @@
         {
           "id": "same-color-kills",
           "currentValue": 8,
-          "recentValue": 1,
-          "recentGameIds": [
-            "khalen-20261124135951"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -28049,10 +28295,11 @@
         },
         {
           "id": "villageois-top-loot",
-          "currentValue": 47,
-          "recentValue": 1,
+          "currentValue": 48,
+          "recentValue": 2,
           "recentGameIds": [
-            "khalen-20261201123108"
+            "khalen-20261201123108",
+            "khalen-20261208121904"
           ],
           "unlockedLevels": [
             {
@@ -28086,9 +28333,9 @@
         {
           "id": "max-loot-single-game",
           "currentValue": 755,
-          "recentValue": 350,
+          "recentValue": 435,
           "recentGameIds": [
-            "khalen-20261201143245"
+            "khalen-20261208121904"
           ],
           "unlockedLevels": [
             {
@@ -28139,15 +28386,14 @@
         },
         {
           "id": "spider-man-pointing",
-          "currentValue": 169,
-          "recentValue": 6,
+          "currentValue": 170,
+          "recentValue": 5,
           "recentGameIds": [
-            "khalen-20261124141729",
-            "khalen-20261124143920",
             "khalen-20261201114339",
             "khalen-20261201132948",
             "khalen-20261201135403",
-            "khalen-20261201141640"
+            "khalen-20261201141640",
+            "khalen-20261208112301"
           ],
           "unlockedLevels": [
             {
@@ -28342,13 +28588,14 @@
         },
         {
           "id": "meneur",
-          "currentValue": 82,
-          "recentValue": 5,
+          "currentValue": 84,
+          "recentValue": 6,
           "recentGameIds": [
-            "khalen-20261124141729",
             "khalen-20261201114339",
             "khalen-20261201123108",
-            "khalen-20261201132948"
+            "khalen-20261201132948",
+            "khalen-20261208112301",
+            "khalen-20261208115307"
           ],
           "unlockedLevels": [
             {
@@ -28483,7 +28730,7 @@
           "currentValue": 10,
           "recentValue": 1,
           "recentGameIds": [
-            "khalen-20261124135951"
+            "khalen-20261124152112"
           ],
           "unlockedLevels": [
             {
@@ -28572,7 +28819,7 @@
               "tier": "or",
               "subLevel": 1,
               "threshold": 8,
-              "unlockedAtGame": "Ponce-20241205000000-243"
+              "unlockedAtGame": "Ponce-20241205000000-249"
             }
           ],
           "nextLevel": {
@@ -28648,9 +28895,11 @@
         },
         {
           "id": "juste-un-dernier-verre",
-          "currentValue": 1,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 2,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20261208121904"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -28664,13 +28913,15 @@
             "subLevel": 1,
             "threshold": 3
           },
-          "progress": 0.3333333333333333
+          "progress": 0.6666666666666666
         },
         {
           "id": "collectionneur",
-          "currentValue": 4,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 5,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20261208121904"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -28690,7 +28941,7 @@
             "subLevel": 1,
             "threshold": 8
           },
-          "progress": 0.5
+          "progress": 0.625
         },
         {
           "id": "1-2-3-soleil",
@@ -29988,19 +30239,20 @@
     "76561198012951437": {
       "playerId": "76561198012951437",
       "playerName": "Khalen",
-      "totalUnlocked": 277,
+      "totalUnlocked": 281,
       "achievements": [
         {
           "id": "victories-villageois",
-          "currentValue": 343,
-          "recentValue": 6,
+          "currentValue": 346,
+          "recentValue": 7,
           "recentGameIds": [
-            "khalen-20261124141729",
-            "khalen-20261124143920",
             "khalen-20261201114339",
             "khalen-20261201130347",
             "khalen-20261201143245",
-            "khalen-20261201145852"
+            "khalen-20261201145852",
+            "khalen-20261208115307",
+            "khalen-20261208121904",
+            "khalen-20261208124903"
           ],
           "unlockedLevels": [
             {
@@ -30631,9 +30883,8 @@
         {
           "id": "death-turn1",
           "currentValue": 86,
-          "recentValue": 2,
+          "recentValue": 1,
           "recentGameIds": [
-            "khalen-20261124152112",
             "khalen-20261201135403"
           ],
           "unlockedLevels": [
@@ -30760,10 +31011,8 @@
         {
           "id": "avenger-death",
           "currentValue": 19,
-          "recentValue": 1,
-          "recentGameIds": [
-            "khalen-20261124143920"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -30860,6 +31109,46 @@
             "threshold": 5
           },
           "progress": 0.8
+        },
+        {
+          "id": "last-second-death",
+          "currentValue": 9,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20261201130347"
+          ],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "khalen-20260224122446"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 2,
+              "threshold": 3,
+              "unlockedAtGame": "Tsuna-20260602115645"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 3,
+              "threshold": 5,
+              "unlockedAtGame": "Ponce-20260818122901"
+            },
+            {
+              "tier": "argent",
+              "subLevel": 1,
+              "threshold": 8,
+              "unlockedAtGame": "khalen-20261124143920"
+            }
+          ],
+          "nextLevel": {
+            "tier": "argent",
+            "subLevel": 2,
+            "threshold": 12
+          },
+          "progress": 0.75
         },
         {
           "id": "zombie-kills",
@@ -31669,9 +31958,8 @@
         {
           "id": "villageois-top-loot",
           "currentValue": 153,
-          "recentValue": 7,
+          "recentValue": 6,
           "recentGameIds": [
-            "khalen-20261124141729",
             "khalen-20261201114339",
             "khalen-20261201120736",
             "khalen-20261201124651",
@@ -31778,13 +32066,13 @@
         },
         {
           "id": "spider-man-pointing",
-          "currentValue": 174,
+          "currentValue": 176,
           "recentValue": 4,
           "recentGameIds": [
-            "khalen-20261124141729",
-            "khalen-20261124143920",
             "khalen-20261201132948",
-            "khalen-20261201135403"
+            "khalen-20261201135403",
+            "khalen-20261208115307",
+            "khalen-20261208121904"
           ],
           "unlockedLevels": [
             {
@@ -31977,10 +32265,11 @@
         },
         {
           "id": "meneur",
-          "currentValue": 121,
-          "recentValue": 1,
+          "currentValue": 123,
+          "recentValue": 2,
           "recentGameIds": [
-            "khalen-20261124141729"
+            "khalen-20261208112301",
+            "khalen-20261208124903"
           ],
           "unlockedLevels": [
             {
@@ -32049,11 +32338,13 @@
         },
         {
           "id": "democrat",
-          "currentValue": 53,
-          "recentValue": 2,
+          "currentValue": 55,
+          "recentValue": 4,
           "recentGameIds": [
             "khalen-20261201114339",
-            "khalen-20261201145852"
+            "khalen-20261201145852",
+            "khalen-20261208112301",
+            "khalen-20261208115307"
           ],
           "unlockedLevels": [
             {
@@ -32115,7 +32406,7 @@
           "currentValue": 10,
           "recentValue": 1,
           "recentGameIds": [
-            "khalen-20261124141729"
+            "khalen-20261201114339"
           ],
           "unlockedLevels": [
             {
@@ -32182,9 +32473,11 @@
         },
         {
           "id": "winning-months",
-          "currentValue": 11,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 12,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20261208124903"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -32202,7 +32495,7 @@
               "tier": "or",
               "subLevel": 1,
               "threshold": 8,
-              "unlockedAtGame": "Ponce-20250311000000-372"
+              "unlockedAtGame": "Ponce-20250311000000-376"
             }
           ],
           "nextLevel": {
@@ -32210,7 +32503,7 @@
             "subLevel": 1,
             "threshold": 15
           },
-          "progress": 0.7333333333333333
+          "progress": 0.8
         },
         {
           "id": "calife-a-la-place-du-calife",
@@ -32347,9 +32640,8 @@
         {
           "id": "1-2-3-soleil",
           "currentValue": 35,
-          "recentValue": 2,
+          "recentValue": 1,
           "recentGameIds": [
-            "khalen-20261124152112",
             "khalen-20261201112308"
           ],
           "unlockedLevels": [
@@ -32760,19 +33052,18 @@
     "76561198361954746": {
       "playerId": "76561198361954746",
       "playerName": "Anaee",
-      "totalUnlocked": 241,
+      "totalUnlocked": 245,
       "achievements": [
         {
           "id": "victories-villageois",
-          "currentValue": 271,
-          "recentValue": 6,
+          "currentValue": 272,
+          "recentValue": 5,
           "recentGameIds": [
-            "khalen-20261124141729",
-            "khalen-20261124152112",
             "khalen-20261201112308",
             "khalen-20261201123108",
             "khalen-20261201130347",
-            "khalen-20261201143245"
+            "khalen-20261201143245",
+            "khalen-20261208124903"
           ],
           "unlockedLevels": [
             {
@@ -32835,7 +33126,7 @@
             "subLevel": 1,
             "threshold": 300
           },
-          "progress": 0.9033333333333333
+          "progress": 0.9066666666666666
         },
         {
           "id": "victories-loup",
@@ -33064,10 +33355,8 @@
         {
           "id": "speed-run",
           "currentValue": 69,
-          "recentValue": 1,
-          "recentGameIds": [
-            "khalen-20261124152112"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -33542,6 +33831,44 @@
           "progress": 0.6666666666666666
         },
         {
+          "id": "last-second-death",
+          "currentValue": 11,
+          "recentValue": 0,
+          "recentGameIds": [],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "Tsuna-20260407104039"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 2,
+              "threshold": 3,
+              "unlockedAtGame": "khalen-20260623130321"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 3,
+              "threshold": 5,
+              "unlockedAtGame": "khalen-20260804102914"
+            },
+            {
+              "tier": "argent",
+              "subLevel": 1,
+              "threshold": 8,
+              "unlockedAtGame": "khalen-20260929111013"
+            }
+          ],
+          "nextLevel": {
+            "tier": "argent",
+            "subLevel": 2,
+            "threshold": 12
+          },
+          "progress": 0.9166666666666666
+        },
+        {
           "id": "zombie-kills",
           "currentValue": 2,
           "recentValue": 0,
@@ -33913,9 +34240,11 @@
         },
         {
           "id": "same-color-kills",
-          "currentValue": 9,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 10,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20261208115307"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -33935,7 +34264,7 @@
             "subLevel": 1,
             "threshold": 15
           },
-          "progress": 0.6
+          "progress": 0.6666666666666666
         },
         {
           "id": "revenge-kill",
@@ -34245,10 +34574,10 @@
         },
         {
           "id": "villageois-top-loot",
-          "currentValue": 18,
+          "currentValue": 19,
           "recentValue": 1,
           "recentGameIds": [
-            "khalen-20261124152112"
+            "khalen-20261208124903"
           ],
           "unlockedLevels": [
             {
@@ -34275,7 +34604,7 @@
             "subLevel": 1,
             "threshold": 30
           },
-          "progress": 0.6
+          "progress": 0.6333333333333333
         },
         {
           "id": "max-loot-single-game",
@@ -34321,14 +34650,13 @@
         },
         {
           "id": "spider-man-pointing",
-          "currentValue": 137,
-          "recentValue": 5,
+          "currentValue": 138,
+          "recentValue": 4,
           "recentGameIds": [
-            "khalen-20261124150027",
-            "khalen-20261124152112",
             "khalen-20261201135403",
             "khalen-20261201141640",
-            "khalen-20261201143245"
+            "khalen-20261201143245",
+            "khalen-20261208112301"
           ],
           "unlockedLevels": [
             {
@@ -34634,7 +34962,7 @@
           "currentValue": 11,
           "recentValue": 1,
           "recentGameIds": [
-            "khalen-20261124141729"
+            "khalen-20261201112308"
           ],
           "unlockedLevels": [
             {
@@ -34843,12 +35171,13 @@
         },
         {
           "id": "1-2-3-soleil",
-          "currentValue": 73,
-          "recentValue": 3,
+          "currentValue": 75,
+          "recentValue": 4,
           "recentGameIds": [
-            "khalen-20261124141729",
             "khalen-20261201123108",
-            "khalen-20261201130347"
+            "khalen-20261201130347",
+            "khalen-20261208112301",
+            "khalen-20261208124903"
           ],
           "unlockedLevels": [
             {
@@ -34911,7 +35240,7 @@
             "subLevel": 1,
             "threshold": 100
           },
-          "progress": 0.73
+          "progress": 0.75
         },
         {
           "id": "br-victories",
@@ -35340,7 +35669,7 @@
     "76561198390111869": {
       "playerId": "76561198390111869",
       "playerName": "Kao",
-      "totalUnlocked": 207,
+      "totalUnlocked": 209,
       "achievements": [
         {
           "id": "victories-villageois",
@@ -36071,6 +36400,32 @@
             "threshold": 3
           },
           "progress": 0.3333333333333333
+        },
+        {
+          "id": "last-second-death",
+          "currentValue": 3,
+          "recentValue": 0,
+          "recentGameIds": [],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "Tsuna-20260407120643"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 2,
+              "threshold": 3,
+              "unlockedAtGame": "Ponce-20260901115537"
+            }
+          ],
+          "nextLevel": {
+            "tier": "bronze",
+            "subLevel": 3,
+            "threshold": 5
+          },
+          "progress": 0.6
         },
         {
           "id": "zombie-kills",
@@ -37646,7 +38001,7 @@
     "76561198043736664": {
       "playerId": "76561198043736664",
       "playerName": "Arkantors",
-      "totalUnlocked": 130,
+      "totalUnlocked": 131,
       "achievements": [
         {
           "id": "victories-villageois",
@@ -38135,6 +38490,28 @@
             "threshold": 2
           },
           "progress": 0.5
+        },
+        {
+          "id": "last-second-death",
+          "currentValue": 1,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Meetozila-20260905194459"
+          ],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "Meetozila-20260905194459"
+            }
+          ],
+          "nextLevel": {
+            "tier": "bronze",
+            "subLevel": 2,
+            "threshold": 3
+          },
+          "progress": 0.3333333333333333
         },
         {
           "id": "wolf-kills",
@@ -39296,7 +39673,7 @@
     "76561198109331759": {
       "playerId": "76561198109331759",
       "playerName": "Flonflon",
-      "totalUnlocked": 175,
+      "totalUnlocked": 176,
       "achievements": [
         {
           "id": "victories-villageois",
@@ -39949,6 +40326,26 @@
             "threshold": 20
           },
           "progress": 0.75
+        },
+        {
+          "id": "last-second-death",
+          "currentValue": 2,
+          "recentValue": 0,
+          "recentGameIds": [],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "Tsuna-20260707123654"
+            }
+          ],
+          "nextLevel": {
+            "tier": "bronze",
+            "subLevel": 2,
+            "threshold": 3
+          },
+          "progress": 0.6666666666666666
         },
         {
           "id": "zombie-kills",
@@ -42171,7 +42568,7 @@
     "76561198018650146": {
       "playerId": "76561198018650146",
       "playerName": "TPK",
-      "totalUnlocked": 47,
+      "totalUnlocked": 48,
       "achievements": [
         {
           "id": "victories-villageois",
@@ -42427,6 +42824,28 @@
             "threshold": 5
           },
           "progress": 0.6
+        },
+        {
+          "id": "last-second-death",
+          "currentValue": 1,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Meetozila-20260905201030"
+          ],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "Meetozila-20260905201030"
+            }
+          ],
+          "nextLevel": {
+            "tier": "bronze",
+            "subLevel": 2,
+            "threshold": 3
+          },
+          "progress": 0.3333333333333333
         },
         {
           "id": "wolf-kills",
@@ -43820,7 +44239,7 @@
     "76561198259068400": {
       "playerId": "76561198259068400",
       "playerName": "Zarcross",
-      "totalUnlocked": 74,
+      "totalUnlocked": 75,
       "achievements": [
         {
           "id": "victories-villageois",
@@ -44280,6 +44699,26 @@
             "threshold": 5
           },
           "progress": 0.6
+        },
+        {
+          "id": "last-second-death",
+          "currentValue": 1,
+          "recentValue": 0,
+          "recentGameIds": [],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "khalen-20260908113057"
+            }
+          ],
+          "nextLevel": {
+            "tier": "bronze",
+            "subLevel": 2,
+            "threshold": 3
+          },
+          "progress": 0.3333333333333333
         },
         {
           "id": "zombie-kills",
@@ -44984,18 +45423,17 @@
     "76561198125108195": {
       "playerId": "76561198125108195",
       "playerName": "Monodie",
-      "totalUnlocked": 213,
+      "totalUnlocked": 215,
       "achievements": [
         {
           "id": "victories-villageois",
-          "currentValue": 230,
-          "recentValue": 5,
+          "currentValue": 231,
+          "recentValue": 4,
           "recentGameIds": [
-            "khalen-20261124141729",
-            "khalen-20261124143920",
             "khalen-20261201112308",
             "khalen-20261201123108",
-            "khalen-20261201145852"
+            "khalen-20261201145852",
+            "khalen-20261208121904"
           ],
           "unlockedLevels": [
             {
@@ -45058,7 +45496,7 @@
             "subLevel": 1,
             "threshold": 300
           },
-          "progress": 0.7666666666666667
+          "progress": 0.77
         },
         {
           "id": "victories-loup",
@@ -45718,6 +46156,32 @@
           "progress": 0.6666666666666666
         },
         {
+          "id": "last-second-death",
+          "currentValue": 3,
+          "recentValue": 0,
+          "recentGameIds": [],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "khalen-20261027143845"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 2,
+              "threshold": 3,
+              "unlockedAtGame": "khalen-20261124122411"
+            }
+          ],
+          "nextLevel": {
+            "tier": "bronze",
+            "subLevel": 3,
+            "threshold": 5
+          },
+          "progress": 0.6
+        },
+        {
           "id": "zombie-kills",
           "currentValue": 7,
           "recentValue": 0,
@@ -45746,9 +46210,8 @@
         {
           "id": "wolf-kills",
           "currentValue": 334,
-          "recentValue": 5,
+          "recentValue": 3,
           "recentGameIds": [
-            "khalen-20261124152112",
             "khalen-20261201130347"
           ],
           "unlockedLevels": [
@@ -46427,10 +46890,8 @@
         {
           "id": "villageois-top-loot",
           "currentValue": 29,
-          "recentValue": 1,
-          "recentGameIds": [
-            "khalen-20261124150027"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -46461,9 +46922,9 @@
         {
           "id": "max-loot-single-game",
           "currentValue": 805,
-          "recentValue": 315,
+          "recentValue": 250,
           "recentGameIds": [
-            "khalen-20261124150027"
+            "khalen-20261201123108"
           ],
           "unlockedLevels": [
             {
@@ -46684,10 +47145,8 @@
         {
           "id": "meneur",
           "currentValue": 34,
-          "recentValue": 1,
-          "recentGameIds": [
-            "khalen-20261124143920"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -46812,7 +47271,7 @@
           "currentValue": 8,
           "recentValue": 1,
           "recentGameIds": [
-            "khalen-20261124141729"
+            "khalen-20261201112308"
           ],
           "unlockedLevels": [
             {
@@ -46887,7 +47346,7 @@
               "tier": "argent",
               "subLevel": 1,
               "threshold": 3,
-              "unlockedAtGame": "Ponce-20250401000000-387"
+              "unlockedAtGame": "Ponce-20250401000000-389"
             }
           ],
           "nextLevel": {
@@ -46952,10 +47411,8 @@
         {
           "id": "juste-un-dernier-verre",
           "currentValue": 4,
-          "recentValue": 1,
-          "recentGameIds": [
-            "khalen-20261124143920"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -46980,10 +47437,8 @@
         {
           "id": "collectionneur",
           "currentValue": 5,
-          "recentValue": 1,
-          "recentGameIds": [
-            "khalen-20261124143920"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -50829,20 +51284,20 @@
     "76561199291323199": {
       "playerId": "76561199291323199",
       "playerName": "Miraaaaaah",
-      "totalUnlocked": 152,
+      "totalUnlocked": 153,
       "achievements": [
         {
           "id": "victories-villageois",
-          "currentValue": 133,
+          "currentValue": 135,
           "recentValue": 7,
           "recentGameIds": [
-            "khalen-20261124120228",
-            "khalen-20261124122411",
             "khalen-20261124125529",
             "khalen-20261124141729",
             "khalen-20261124143920",
             "khalen-20261201143245",
-            "khalen-20261201145852"
+            "khalen-20261201145852",
+            "khalen-20261208115307",
+            "khalen-20261208121904"
           ],
           "unlockedLevels": [
             {
@@ -50893,7 +51348,7 @@
             "subLevel": 2,
             "threshold": 150
           },
-          "progress": 0.8866666666666667
+          "progress": 0.9
         },
         {
           "id": "victories-loup",
@@ -50932,10 +51387,8 @@
         {
           "id": "victories-solo",
           "currentValue": 7,
-          "recentValue": 1,
-          "recentGameIds": [
-            "khalen-20261124113733"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -51011,9 +51464,11 @@
         },
         {
           "id": "wolf-survived-hunter-shot",
-          "currentValue": 8,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 9,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20261208124903"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -51039,7 +51494,7 @@
             "subLevel": 1,
             "threshold": 12
           },
-          "progress": 0.6666666666666666
+          "progress": 0.75
         },
         {
           "id": "wolf-loss-harvest-no-kills",
@@ -51266,10 +51721,8 @@
         {
           "id": "death-turn1",
           "currentValue": 75,
-          "recentValue": 1,
-          "recentGameIds": [
-            "khalen-20261124120228"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -51472,6 +51925,26 @@
           "progress": 0.5
         },
         {
+          "id": "last-second-death",
+          "currentValue": 2,
+          "recentValue": 0,
+          "recentGameIds": [],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "khalen-20260519102155"
+            }
+          ],
+          "nextLevel": {
+            "tier": "bronze",
+            "subLevel": 2,
+            "threshold": 3
+          },
+          "progress": 0.6666666666666666
+        },
+        {
           "id": "zombie-kills",
           "currentValue": 4,
           "recentValue": 0,
@@ -51499,9 +51972,11 @@
         },
         {
           "id": "wolf-kills",
-          "currentValue": 56,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 58,
+          "recentValue": 2,
+          "recentGameIds": [
+            "khalen-20261208124903"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -51539,7 +52014,7 @@
             "subLevel": 3,
             "threshold": 70
           },
-          "progress": 0.8
+          "progress": 0.8285714285714286
         },
         {
           "id": "hunter-kill-enemy",
@@ -51879,10 +52354,8 @@
         {
           "id": "solo-master",
           "currentValue": 3,
-          "recentValue": 1,
-          "recentGameIds": [
-            "khalen-20261124113733"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -51906,10 +52379,11 @@
         },
         {
           "id": "villageois-top-loot",
-          "currentValue": 22,
-          "recentValue": 1,
+          "currentValue": 23,
+          "recentValue": 2,
           "recentGameIds": [
-            "khalen-20261124143920"
+            "khalen-20261124143920",
+            "khalen-20261208115307"
           ],
           "unlockedLevels": [
             {
@@ -51936,7 +52410,7 @@
             "subLevel": 1,
             "threshold": 30
           },
-          "progress": 0.7333333333333333
+          "progress": 0.7666666666666667
         },
         {
           "id": "max-loot-single-game",
@@ -51981,11 +52455,11 @@
         },
         {
           "id": "spider-man-pointing",
-          "currentValue": 105,
+          "currentValue": 106,
           "recentValue": 2,
           "recentGameIds": [
-            "khalen-20261124120228",
-            "khalen-20261124133359"
+            "khalen-20261124133359",
+            "khalen-20261208115307"
           ],
           "unlockedLevels": [
             {
@@ -52133,11 +52607,12 @@
         },
         {
           "id": "meneur",
-          "currentValue": 44,
-          "recentValue": 3,
+          "currentValue": 45,
+          "recentValue": 4,
           "recentGameIds": [
             "khalen-20261124150027",
-            "khalen-20261201145852"
+            "khalen-20261201145852",
+            "khalen-20261208115307"
           ],
           "unlockedLevels": [
             {
@@ -52206,10 +52681,11 @@
         },
         {
           "id": "democrat",
-          "currentValue": 16,
-          "recentValue": 1,
+          "currentValue": 17,
+          "recentValue": 2,
           "recentGameIds": [
-            "khalen-20261201145852"
+            "khalen-20261201145852",
+            "khalen-20261208115307"
           ],
           "unlockedLevels": [
             {
@@ -52236,14 +52712,14 @@
             "subLevel": 1,
             "threshold": 25
           },
-          "progress": 0.64
+          "progress": 0.68
         },
         {
           "id": "colors-of-lycans",
           "currentValue": 6,
           "recentValue": 1,
           "recentGameIds": [
-            "khalen-20261124113733"
+            "khalen-20261124125529"
           ],
           "unlockedLevels": [
             {
@@ -52293,10 +52769,9 @@
         {
           "id": "winning-months",
           "currentValue": 3,
-          "recentValue": 2,
+          "recentValue": 1,
           "recentGameIds": [
-            "khalen-20261124152112",
-            "khalen-20261201145852"
+            "khalen-20261208124903"
           ],
           "unlockedLevels": [
             {
@@ -52309,7 +52784,7 @@
               "tier": "argent",
               "subLevel": 1,
               "threshold": 3,
-              "unlockedAtGame": "khalen-20261201145852"
+              "unlockedAtGame": "khalen-20261208115307"
             }
           ],
           "nextLevel": {
@@ -52426,9 +52901,8 @@
         {
           "id": "1-2-3-soleil",
           "currentValue": 21,
-          "recentValue": 2,
+          "recentValue": 1,
           "recentGameIds": [
-            "khalen-20261124113733",
             "khalen-20261124150027"
           ],
           "unlockedLevels": [
@@ -53555,7 +54029,7 @@
     "76561198095017745": {
       "playerId": "76561198095017745",
       "playerName": "Craco",
-      "totalUnlocked": 127,
+      "totalUnlocked": 128,
       "achievements": [
         {
           "id": "victories-villageois",
@@ -54052,6 +54526,28 @@
             "threshold": 3
           },
           "progress": 0.3333333333333333
+        },
+        {
+          "id": "last-second-death",
+          "currentValue": 2,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20261201143245"
+          ],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "Tsuna-20260616104439"
+            }
+          ],
+          "nextLevel": {
+            "tier": "bronze",
+            "subLevel": 2,
+            "threshold": 3
+          },
+          "progress": 0.6666666666666666
         },
         {
           "id": "zombie-kills",
@@ -55161,20 +55657,19 @@
     "76561198875528482": {
       "playerId": "76561198875528482",
       "playerName": "ClydeCreator",
-      "totalUnlocked": 182,
+      "totalUnlocked": 185,
       "achievements": [
         {
           "id": "victories-villageois",
-          "currentValue": 141,
-          "recentValue": 7,
+          "currentValue": 143,
+          "recentValue": 6,
           "recentGameIds": [
-            "khalen-20261110140806",
-            "khalen-20261110143327",
-            "khalen-20261110145151",
             "khalen-20261201123108",
             "khalen-20261201130347",
             "khalen-20261201143245",
-            "khalen-20261201145852"
+            "khalen-20261201145852",
+            "khalen-20261208121904",
+            "khalen-20261208124903"
           ],
           "unlockedLevels": [
             {
@@ -55225,7 +55720,7 @@
             "subLevel": 2,
             "threshold": 150
           },
-          "progress": 0.94
+          "progress": 0.9533333333333334
         },
         {
           "id": "victories-loup",
@@ -55527,9 +56022,12 @@
         },
         {
           "id": "alakazam",
-          "currentValue": 4,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 6,
+          "recentValue": 2,
+          "recentGameIds": [
+            "khalen-20261208121904",
+            "khalen-20261208124903"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -55542,14 +56040,20 @@
               "subLevel": 1,
               "threshold": 3,
               "unlockedAtGame": "khalen-20260519103141"
+            },
+            {
+              "tier": "or",
+              "subLevel": 1,
+              "threshold": 5,
+              "unlockedAtGame": "khalen-20261208121904"
             }
           ],
           "nextLevel": {
-            "tier": "or",
+            "tier": "lycans",
             "subLevel": 1,
-            "threshold": 5
+            "threshold": 10
           },
-          "progress": 0.8
+          "progress": 0.6
         },
         {
           "id": "starvation",
@@ -55809,6 +56313,34 @@
             "threshold": 10
           },
           "progress": 0.9
+        },
+        {
+          "id": "last-second-death",
+          "currentValue": 3,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20261201123108"
+          ],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "khalen-20260519103141"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 2,
+              "threshold": 3,
+              "unlockedAtGame": "khalen-20261201123108"
+            }
+          ],
+          "nextLevel": {
+            "tier": "bronze",
+            "subLevel": 3,
+            "threshold": 5
+          },
+          "progress": 0.6
         },
         {
           "id": "zombie-kills",
@@ -56351,9 +56883,9 @@
         {
           "id": "max-loot-single-game",
           "currentValue": 620,
-          "recentValue": 215,
+          "recentValue": 175,
           "recentGameIds": [
-            "khalen-20261110143327"
+            "khalen-20261201143245"
           ],
           "unlockedLevels": [
             {
@@ -56424,13 +56956,12 @@
         },
         {
           "id": "spider-man-pointing",
-          "currentValue": 100,
-          "recentValue": 4,
+          "currentValue": 102,
+          "recentValue": 3,
           "recentGameIds": [
-            "khalen-20261110140806",
-            "khalen-20261110143327",
-            "khalen-20261110145151",
-            "khalen-20261201143245"
+            "khalen-20261201143245",
+            "khalen-20261208121904",
+            "khalen-20261208124903"
           ],
           "unlockedLevels": [
             {
@@ -56652,7 +57183,7 @@
           "currentValue": 7,
           "recentValue": 1,
           "recentGameIds": [
-            "khalen-20261110140806"
+            "khalen-20261201123108"
           ],
           "unlockedLevels": [
             {
@@ -56708,16 +57239,14 @@
         {
           "id": "winning-months",
           "currentValue": 3,
-          "recentValue": 1,
-          "recentGameIds": [
-            "khalen-20261110145151"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
               "subLevel": 1,
               "threshold": 1,
-              "unlockedAtGame": "Ponce-20251118000000-628"
+              "unlockedAtGame": "Ponce-20251118000000-632"
             },
             {
               "tier": "argent",
@@ -56811,12 +57340,15 @@
         },
         {
           "id": "1-2-3-soleil",
-          "currentValue": 36,
-          "recentValue": 3,
+          "currentValue": 39,
+          "recentValue": 6,
           "recentGameIds": [
             "khalen-20261201120736",
             "khalen-20261201130347",
-            "khalen-20261201141640"
+            "khalen-20261201141640",
+            "khalen-20261208115307",
+            "khalen-20261208121904",
+            "khalen-20261208124903"
           ],
           "unlockedLevels": [
             {
@@ -56855,7 +57387,7 @@
             "subLevel": 3,
             "threshold": 40
           },
-          "progress": 0.9
+          "progress": 0.975
         },
         {
           "id": "br-victories",
@@ -57197,17 +57729,19 @@
     "76561198250955250": {
       "playerId": "76561198250955250",
       "playerName": "Tone",
-      "totalUnlocked": 193,
+      "totalUnlocked": 197,
       "achievements": [
         {
           "id": "victories-villageois",
-          "currentValue": 118,
-          "recentValue": 4,
+          "currentValue": 121,
+          "recentValue": 6,
           "recentGameIds": [
-            "khalen-20261103132640",
             "khalen-20261103144211",
             "khalen-20261124125529",
-            "khalen-20261124143920"
+            "khalen-20261124143920",
+            "khalen-20261208115307",
+            "khalen-20261208121904",
+            "khalen-20261208124903"
           ],
           "unlockedLevels": [
             {
@@ -57258,7 +57792,7 @@
             "subLevel": 2,
             "threshold": 150
           },
-          "progress": 0.7866666666666666
+          "progress": 0.8066666666666666
         },
         {
           "id": "victories-loup",
@@ -57319,9 +57853,8 @@
         {
           "id": "victories-solo",
           "currentValue": 16,
-          "recentValue": 3,
+          "recentValue": 2,
           "recentGameIds": [
-            "khalen-20261103131639",
             "khalen-20261124111515",
             "khalen-20261124132202"
           ],
@@ -57417,10 +57950,8 @@
         {
           "id": "wolf-survived-hunter-shot",
           "currentValue": 16,
-          "recentValue": 1,
-          "recentGameIds": [
-            "khalen-20261103141950"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -57473,9 +58004,8 @@
         {
           "id": "speed-run",
           "currentValue": 21,
-          "recentValue": 2,
+          "recentValue": 1,
           "recentGameIds": [
-            "khalen-20261103131639",
             "khalen-20261124132202"
           ],
           "unlockedLevels": [
@@ -57699,9 +58229,8 @@
         {
           "id": "voted-as-villager",
           "currentValue": 6,
-          "recentValue": 2,
+          "recentValue": 1,
           "recentGameIds": [
-            "khalen-20261103135521",
             "khalen-20261124133359"
           ],
           "unlockedLevels": [
@@ -57865,6 +58394,46 @@
           "progress": 0.5
         },
         {
+          "id": "last-second-death",
+          "currentValue": 11,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20261124122411"
+          ],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "khalen-20260217114703"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 2,
+              "threshold": 3,
+              "unlockedAtGame": "khalen-20260303123611"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 3,
+              "threshold": 5,
+              "unlockedAtGame": "Tsuna-20260331105200"
+            },
+            {
+              "tier": "argent",
+              "subLevel": 1,
+              "threshold": 8,
+              "unlockedAtGame": "khalen-20260714112732"
+            }
+          ],
+          "nextLevel": {
+            "tier": "argent",
+            "subLevel": 2,
+            "threshold": 12
+          },
+          "progress": 0.9166666666666666
+        },
+        {
           "id": "zombie-kills",
           "currentValue": 1,
           "recentValue": 0,
@@ -57887,9 +58456,8 @@
         {
           "id": "wolf-kills",
           "currentValue": 191,
-          "recentValue": 9,
+          "recentValue": 5,
           "recentGameIds": [
-            "khalen-20261103141950",
             "khalen-20261124120228"
           ],
           "unlockedLevels": [
@@ -58292,9 +58860,8 @@
         {
           "id": "idiot-du-village-wins",
           "currentValue": 4,
-          "recentValue": 3,
+          "recentValue": 2,
           "recentGameIds": [
-            "khalen-20261103131639",
             "khalen-20261124111515",
             "khalen-20261124132202"
           ],
@@ -58420,10 +58987,8 @@
         {
           "id": "loup-devin-ultimate",
           "currentValue": 4,
-          "recentValue": 1,
-          "recentGameIds": [
-            "khalen-20261103141950"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -58450,7 +59015,7 @@
           "currentValue": 8,
           "recentValue": 1,
           "recentGameIds": [
-            "khalen-20261103131639"
+            "khalen-20261124111515"
           ],
           "unlockedLevels": [
             {
@@ -58536,9 +59101,8 @@
         {
           "id": "wolf-transform-kill-nights",
           "currentValue": 40,
-          "recentValue": 3,
+          "recentValue": 1,
           "recentGameIds": [
-            "khalen-20261103141950",
             "khalen-20261124120228"
           ],
           "unlockedLevels": [
@@ -58572,13 +59136,13 @@
         },
         {
           "id": "spider-man-pointing",
-          "currentValue": 94,
+          "currentValue": 95,
           "recentValue": 4,
           "recentGameIds": [
-            "khalen-20261103135521",
             "khalen-20261124113733",
             "khalen-20261124133359",
-            "khalen-20261124143920"
+            "khalen-20261124143920",
+            "khalen-20261208115307"
           ],
           "unlockedLevels": [
             {
@@ -58641,7 +59205,7 @@
             "subLevel": 1,
             "threshold": 100
           },
-          "progress": 0.94
+          "progress": 0.95
         },
         {
           "id": "bavard",
@@ -58686,9 +59250,8 @@
         {
           "id": "false-guilty",
           "currentValue": 2,
-          "recentValue": 2,
+          "recentValue": 1,
           "recentGameIds": [
-            "khalen-20261103135521",
             "khalen-20261124133359"
           ],
           "unlockedLevels": [
@@ -58709,10 +59272,8 @@
         {
           "id": "only-passer",
           "currentValue": 7,
-          "recentValue": 1,
-          "recentGameIds": [
-            "khalen-20261103135521"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -58756,9 +59317,11 @@
         },
         {
           "id": "meneur",
-          "currentValue": 55,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 56,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20261208121904"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -58826,9 +59389,11 @@
         },
         {
           "id": "democrat",
-          "currentValue": 19,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 20,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20261208112301"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -58854,7 +59419,7 @@
             "subLevel": 1,
             "threshold": 25
           },
-          "progress": 0.76
+          "progress": 0.8
         },
         {
           "id": "stubborn",
@@ -58881,7 +59446,7 @@
           "currentValue": 3,
           "recentValue": 1,
           "recentGameIds": [
-            "khalen-20261103131639"
+            "khalen-20261103144211"
           ],
           "unlockedLevels": [
             {
@@ -58912,15 +59477,17 @@
         },
         {
           "id": "winning-months",
-          "currentValue": 3,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 4,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20261208124903"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
               "subLevel": 1,
               "threshold": 1,
-              "unlockedAtGame": "Ponce-20251118000000-634"
+              "unlockedAtGame": "Tsuna-20251111131040"
             },
             {
               "tier": "argent",
@@ -58934,7 +59501,7 @@
             "subLevel": 1,
             "threshold": 8
           },
-          "progress": 0.375
+          "progress": 0.5
         },
         {
           "id": "calife-a-la-place-du-calife",
@@ -59427,17 +59994,18 @@
     "76561198849250630": {
       "playerId": "76561198849250630",
       "playerName": "MathyMoon",
-      "totalUnlocked": 182,
+      "totalUnlocked": 187,
       "achievements": [
         {
           "id": "victories-villageois",
-          "currentValue": 159,
-          "recentValue": 4,
+          "currentValue": 161,
+          "recentValue": 5,
           "recentGameIds": [
-            "khalen-20261124152112",
             "khalen-20261201112308",
             "khalen-20261201130347",
-            "khalen-20261201145852"
+            "khalen-20261201145852",
+            "khalen-20261208121904",
+            "khalen-20261208124903"
           ],
           "unlockedLevels": [
             {
@@ -59494,15 +60062,13 @@
             "subLevel": 3,
             "threshold": 200
           },
-          "progress": 0.795
+          "progress": 0.805
         },
         {
           "id": "victories-loup",
           "currentValue": 30,
-          "recentValue": 1,
-          "recentGameIds": [
-            "khalen-20261124150027"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -59727,10 +60293,8 @@
         {
           "id": "speed-run",
           "currentValue": 18,
-          "recentValue": 1,
-          "recentGameIds": [
-            "khalen-20261124152112"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -60114,6 +60678,46 @@
           "progress": 0.3333333333333333
         },
         {
+          "id": "last-second-death",
+          "currentValue": 10,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20261201124651"
+          ],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "khalen-20260217133845"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 2,
+              "threshold": 3,
+              "unlockedAtGame": "Tsuna-20260616104439"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 3,
+              "threshold": 5,
+              "unlockedAtGame": "Meetozila-20260905203940"
+            },
+            {
+              "tier": "argent",
+              "subLevel": 1,
+              "threshold": 8,
+              "unlockedAtGame": "khalen-20261103120419"
+            }
+          ],
+          "nextLevel": {
+            "tier": "argent",
+            "subLevel": 2,
+            "threshold": 12
+          },
+          "progress": 0.8333333333333334
+        },
+        {
           "id": "zombie-kills",
           "currentValue": 2,
           "recentValue": 0,
@@ -60135,13 +60739,13 @@
         },
         {
           "id": "wolf-kills",
-          "currentValue": 123,
-          "recentValue": 6,
+          "currentValue": 124,
+          "recentValue": 4,
           "recentGameIds": [
-            "khalen-20261124150027",
             "khalen-20261201114339",
             "khalen-20261201123108",
-            "khalen-20261201143245"
+            "khalen-20261201143245",
+            "khalen-20261208115307"
           ],
           "unlockedLevels": [
             {
@@ -60192,7 +60796,7 @@
             "subLevel": 2,
             "threshold": 150
           },
-          "progress": 0.82
+          "progress": 0.8266666666666667
         },
         {
           "id": "hunter-kill-enemy",
@@ -60318,9 +60922,11 @@
         },
         {
           "id": "hunter-killed-by-wolf",
-          "currentValue": 14,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 15,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20261208124903"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -60333,14 +60939,20 @@
               "subLevel": 1,
               "threshold": 10,
               "unlockedAtGame": "Tsuna-20260707103628"
+            },
+            {
+              "tier": "or",
+              "subLevel": 1,
+              "threshold": 15,
+              "unlockedAtGame": "khalen-20261208124903"
             }
           ],
           "nextLevel": {
-            "tier": "or",
+            "tier": "lycans",
             "subLevel": 1,
-            "threshold": 15
+            "threshold": 30
           },
-          "progress": 0.9333333333333333
+          "progress": 0.5
         },
         {
           "id": "assassin-potion-kill-enemy",
@@ -60687,10 +61299,8 @@
         {
           "id": "loup-devin-ultimate",
           "currentValue": 5,
-          "recentValue": 1,
-          "recentGameIds": [
-            "khalen-20261124150027"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -61027,9 +61637,11 @@
         },
         {
           "id": "meneur",
-          "currentValue": 23,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 24,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20261208124903"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -61073,7 +61685,7 @@
             "subLevel": 1,
             "threshold": 25
           },
-          "progress": 0.92
+          "progress": 0.96
         },
         {
           "id": "democrat",
@@ -61132,7 +61744,7 @@
           "currentValue": 3,
           "recentValue": 1,
           "recentGameIds": [
-            "khalen-20261124150027"
+            "khalen-20261201112308"
           ],
           "unlockedLevels": [
             {
@@ -62360,7 +62972,7 @@
     "76561198076015877": {
       "playerId": "76561198076015877",
       "playerName": "CHLOE",
-      "totalUnlocked": 138,
+      "totalUnlocked": 141,
       "achievements": [
         {
           "id": "victories-villageois",
@@ -62954,6 +63566,40 @@
           ],
           "nextLevel": null,
           "progress": 1
+        },
+        {
+          "id": "last-second-death",
+          "currentValue": 6,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20261117124351"
+          ],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "khalen-20260217125923"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 2,
+              "threshold": 3,
+              "unlockedAtGame": "khalen-20260630105851"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 3,
+              "threshold": 5,
+              "unlockedAtGame": "khalen-20261027131303"
+            }
+          ],
+          "nextLevel": {
+            "tier": "argent",
+            "subLevel": 1,
+            "threshold": 8
+          },
+          "progress": 0.75
         },
         {
           "id": "zombie-kills",
@@ -64089,7 +64735,7 @@
     "76561198056292624": {
       "playerId": "76561198056292624",
       "playerName": "RomainJacques",
-      "totalUnlocked": 119,
+      "totalUnlocked": 120,
       "achievements": [
         {
           "id": "victories-villageois",
@@ -64605,6 +65251,26 @@
             "threshold": 3
           },
           "progress": 0.6666666666666666
+        },
+        {
+          "id": "last-second-death",
+          "currentValue": 1,
+          "recentValue": 0,
+          "recentGameIds": [],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "khalen-20260310130724"
+            }
+          ],
+          "nextLevel": {
+            "tier": "bronze",
+            "subLevel": 2,
+            "threshold": 3
+          },
+          "progress": 0.3333333333333333
         },
         {
           "id": "zombie-kills",
@@ -67782,20 +68448,19 @@
     "76561198317172114": {
       "playerId": "76561198317172114",
       "playerName": "Kissiffrote",
-      "totalUnlocked": 91,
+      "totalUnlocked": 94,
       "achievements": [
         {
           "id": "victories-villageois",
-          "currentValue": 52,
-          "recentValue": 7,
+          "currentValue": 54,
+          "recentValue": 6,
           "recentGameIds": [
-            "khalen-20260922125605",
-            "khalen-20260922132227",
-            "khalen-20261020102228",
             "khalen-20261020105432",
             "khalen-20261110115138",
             "khalen-20261110120839",
-            "khalen-20261110124548"
+            "khalen-20261110124548",
+            "khalen-20261208115307",
+            "khalen-20261208121904"
           ],
           "unlockedLevels": [
             {
@@ -67834,7 +68499,7 @@
             "subLevel": 3,
             "threshold": 70
           },
-          "progress": 0.7428571428571429
+          "progress": 0.7714285714285715
         },
         {
           "id": "victories-loup",
@@ -68109,11 +68774,12 @@
         },
         {
           "id": "death-turn1",
-          "currentValue": 36,
-          "recentValue": 2,
+          "currentValue": 37,
+          "recentValue": 3,
           "recentGameIds": [
             "khalen-20261110120839",
-            "khalen-20261110131628"
+            "khalen-20261110131628",
+            "khalen-20261208115307"
           ],
           "unlockedLevels": [
             {
@@ -68158,7 +68824,7 @@
             "subLevel": 1,
             "threshold": 50
           },
-          "progress": 0.72
+          "progress": 0.74
         },
         {
           "id": "voted-as-villager",
@@ -68209,9 +68875,8 @@
         {
           "id": "avenger-death",
           "currentValue": 4,
-          "recentValue": 3,
+          "recentValue": 2,
           "recentGameIds": [
-            "khalen-20260922132227",
             "khalen-20261020105432",
             "khalen-20261020112109"
           ],
@@ -68241,11 +68906,11 @@
           "currentValue": 8,
           "recentValue": 1,
           "recentGameIds": [
-            "khalen-20261020103717",
+            "khalen-20261020112109",
             "khalen-20261020115121",
             "khalen-20261110131628",
             "khalen-20261020105432",
-            "khalen-20260922125605"
+            "khalen-20261110120839"
           ],
           "unlockedLevels": [
             {
@@ -68289,6 +68954,38 @@
             "threshold": 2
           },
           "progress": 0.5
+        },
+        {
+          "id": "last-second-death",
+          "currentValue": 5,
+          "recentValue": 0,
+          "recentGameIds": [],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "khalen-20260519123955"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 2,
+              "threshold": 3,
+              "unlockedAtGame": "khalen-20260623122225"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 3,
+              "threshold": 5,
+              "unlockedAtGame": "khalen-20260908103000"
+            }
+          ],
+          "nextLevel": {
+            "tier": "argent",
+            "subLevel": 1,
+            "threshold": 8
+          },
+          "progress": 0.625
         },
         {
           "id": "wolf-kills",
@@ -68367,10 +69064,8 @@
         {
           "id": "assassin-potion-kill-enemy",
           "currentValue": 4,
-          "recentValue": 1,
-          "recentGameIds": [
-            "khalen-20260922125605"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -68515,9 +69210,8 @@
         {
           "id": "loup-devin-ultimate",
           "currentValue": 2,
-          "recentValue": 2,
+          "recentValue": 1,
           "recentGameIds": [
-            "khalen-20261020103717",
             "khalen-20261110134316"
           ],
           "unlockedLevels": [
@@ -68579,9 +69273,9 @@
         {
           "id": "max-loot-single-game",
           "currentValue": 525,
-          "recentValue": 220,
+          "recentValue": 270,
           "recentGameIds": [
-            "khalen-20261110124548"
+            "khalen-20261208121904"
           ],
           "unlockedLevels": [
             {
@@ -68620,12 +69314,13 @@
         },
         {
           "id": "spider-man-pointing",
-          "currentValue": 51,
-          "recentValue": 3,
+          "currentValue": 53,
+          "recentValue": 4,
           "recentGameIds": [
-            "khalen-20260922125605",
             "khalen-20261110120839",
-            "khalen-20261110133308"
+            "khalen-20261110133308",
+            "khalen-20261208115307",
+            "khalen-20261208121904"
           ],
           "unlockedLevels": [
             {
@@ -68676,7 +69371,7 @@
             "subLevel": 2,
             "threshold": 60
           },
-          "progress": 0.85
+          "progress": 0.8833333333333333
         },
         {
           "id": "misunderstood",
@@ -68783,7 +69478,7 @@
           "currentValue": 1,
           "recentValue": 1,
           "recentGameIds": [
-            "khalen-20260922125605"
+            "khalen-20261020105432"
           ],
           "unlockedLevels": [
             {
@@ -68803,10 +69498,8 @@
         {
           "id": "winning-months",
           "currentValue": 2,
-          "recentValue": 1,
-          "recentGameIds": [
-            "khalen-20260922132227"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -68871,9 +69564,8 @@
         {
           "id": "1-2-3-soleil",
           "currentValue": 25,
-          "recentValue": 5,
+          "recentValue": 4,
           "recentGameIds": [
-            "khalen-20261020103717",
             "khalen-20261020105432",
             "khalen-20261020112109",
             "khalen-20261110115138",
@@ -69692,7 +70384,7 @@
     "76561198076478013": {
       "playerId": "76561198076478013",
       "playerName": "Areliann",
-      "totalUnlocked": 63,
+      "totalUnlocked": 64,
       "achievements": [
         {
           "id": "victories-villageois",
@@ -70010,6 +70702,28 @@
             "threshold": 10
           },
           "progress": 0.5
+        },
+        {
+          "id": "last-second-death",
+          "currentValue": 1,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Ponce-20260317130629"
+          ],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "Ponce-20260317130629"
+            }
+          ],
+          "nextLevel": {
+            "tier": "bronze",
+            "subLevel": 2,
+            "threshold": 3
+          },
+          "progress": 0.3333333333333333
         },
         {
           "id": "wolf-kills",
@@ -71270,19 +71984,19 @@
     "76561198160286790": {
       "playerId": "76561198160286790",
       "playerName": "Raumane",
-      "totalUnlocked": 133,
+      "totalUnlocked": 136,
       "achievements": [
         {
           "id": "victories-villageois",
-          "currentValue": 104,
+          "currentValue": 105,
           "recentValue": 6,
           "recentGameIds": [
-            "khalen-20261103122823",
             "khalen-20261103132640",
             "khalen-20261103144211",
             "khalen-20261117124351",
             "khalen-20261117130539",
-            "khalen-20261117135704"
+            "khalen-20261117135704",
+            "khalen-20261208124903"
           ],
           "unlockedLevels": [
             {
@@ -71333,7 +72047,7 @@
             "subLevel": 2,
             "threshold": 150
           },
-          "progress": 0.6933333333333334
+          "progress": 0.7
         },
         {
           "id": "victories-loup",
@@ -71469,23 +72183,31 @@
         },
         {
           "id": "wolf-loss-harvest-no-kills",
-          "currentValue": 3,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 4,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20261208121904"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
               "subLevel": 1,
               "threshold": 1,
               "unlockedAtGame": "Ponce-20251125122037"
+            },
+            {
+              "tier": "argent",
+              "subLevel": 1,
+              "threshold": 4,
+              "unlockedAtGame": "khalen-20261208121904"
             }
           ],
           "nextLevel": {
-            "tier": "argent",
+            "tier": "or",
             "subLevel": 1,
-            "threshold": 4
+            "threshold": 8
           },
-          "progress": 0.75
+          "progress": 0.5
         },
         {
           "id": "speed-run",
@@ -71522,10 +72244,8 @@
         {
           "id": "lost-after-camp-switch",
           "currentValue": 3,
-          "recentValue": 1,
-          "recentGameIds": [
-            "khalen-20261103125414"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -71641,11 +72361,12 @@
         },
         {
           "id": "death-turn1",
-          "currentValue": 41,
-          "recentValue": 2,
+          "currentValue": 42,
+          "recentValue": 3,
           "recentGameIds": [
             "khalen-20261103135521",
-            "khalen-20261117122147"
+            "khalen-20261117122147",
+            "khalen-20261208124903"
           ],
           "unlockedLevels": [
             {
@@ -71690,15 +72411,13 @@
             "subLevel": 1,
             "threshold": 50
           },
-          "progress": 0.82
+          "progress": 0.84
         },
         {
           "id": "voted-as-villager",
           "currentValue": 6,
-          "recentValue": 1,
-          "recentGameIds": [
-            "khalen-20261103122823"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -71861,6 +72580,34 @@
             "threshold": 3
           },
           "progress": 0.6666666666666666
+        },
+        {
+          "id": "last-second-death",
+          "currentValue": 4,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20261117124351"
+          ],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "khalen-20260310112619"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 2,
+              "threshold": 3,
+              "unlockedAtGame": "khalen-20260630120224"
+            }
+          ],
+          "nextLevel": {
+            "tier": "bronze",
+            "subLevel": 3,
+            "threshold": 5
+          },
+          "progress": 0.8
         },
         {
           "id": "zombie-kills",
@@ -72363,15 +73110,15 @@
         },
         {
           "id": "spider-man-pointing",
-          "currentValue": 80,
+          "currentValue": 81,
           "recentValue": 6,
           "recentGameIds": [
-            "khalen-20261103122823",
             "khalen-20261103132640",
             "khalen-20261103144211",
             "khalen-20261117122147",
             "khalen-20261117124351",
-            "khalen-20261117133019"
+            "khalen-20261117133019",
+            "khalen-20261208124903"
           ],
           "unlockedLevels": [
             {
@@ -72434,7 +73181,7 @@
             "subLevel": 1,
             "threshold": 100
           },
-          "progress": 0.8
+          "progress": 0.81
         },
         {
           "id": "bavard",
@@ -72568,7 +73315,7 @@
           "currentValue": 4,
           "recentValue": 1,
           "recentGameIds": [
-            "khalen-20261103122823"
+            "khalen-20261103132640"
           ],
           "unlockedLevels": [
             {
@@ -72646,9 +73393,8 @@
         {
           "id": "resurrected",
           "currentValue": 11,
-          "recentValue": 2,
+          "recentValue": 1,
           "recentGameIds": [
-            "khalen-20261103125414",
             "khalen-20261117112911"
           ],
           "unlockedLevels": [
@@ -74211,18 +74957,18 @@
     "76561197961659274": {
       "playerId": "76561197961659274",
       "playerName": "MoMaN",
-      "totalUnlocked": 97,
+      "totalUnlocked": 101,
       "achievements": [
         {
           "id": "victories-villageois",
-          "currentValue": 52,
+          "currentValue": 54,
           "recentValue": 5,
           "recentGameIds": [
-            "khalen-20261124120228",
-            "khalen-20261124122411",
             "khalen-20261124125529",
             "khalen-20261124152112",
-            "khalen-20261201143245"
+            "khalen-20261201143245",
+            "khalen-20261208115307",
+            "khalen-20261208121904"
           ],
           "unlockedLevels": [
             {
@@ -74261,7 +75007,7 @@
             "subLevel": 3,
             "threshold": 70
           },
-          "progress": 0.7428571428571429
+          "progress": 0.7714285714285715
         },
         {
           "id": "victories-loup",
@@ -74370,10 +75116,8 @@
         {
           "id": "wolf-sabotages",
           "currentValue": 8,
-          "recentValue": 2,
-          "recentGameIds": [
-            "khalen-20261124113733"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -74418,10 +75162,11 @@
         },
         {
           "id": "alakazam",
-          "currentValue": 4,
-          "recentValue": 1,
+          "currentValue": 5,
+          "recentValue": 2,
           "recentGameIds": [
-            "khalen-20261124125529"
+            "khalen-20261124125529",
+            "khalen-20261208112301"
           ],
           "unlockedLevels": [
             {
@@ -74435,14 +75180,20 @@
               "subLevel": 1,
               "threshold": 3,
               "unlockedAtGame": "khalen-20261027144801"
+            },
+            {
+              "tier": "or",
+              "subLevel": 1,
+              "threshold": 5,
+              "unlockedAtGame": "khalen-20261208112301"
             }
           ],
           "nextLevel": {
-            "tier": "or",
+            "tier": "lycans",
             "subLevel": 1,
-            "threshold": 5
+            "threshold": 10
           },
-          "progress": 0.8
+          "progress": 0.5
         },
         {
           "id": "starvation",
@@ -74558,14 +75309,8 @@
         {
           "id": "deaths-all-zones",
           "currentValue": 3,
-          "recentValue": 1,
-          "recentGameIds": [
-            "khalen-20261124133359",
-            "khalen-20261124111515",
-            "khalen-20261124143920",
-            "khalen-20261124152112",
-            "khalen-20261124120228"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -74580,6 +75325,34 @@
             "threshold": 5
           },
           "progress": 0.6
+        },
+        {
+          "id": "last-second-death",
+          "currentValue": 4,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20261208115307"
+          ],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "Tsuna-20260407110650"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 2,
+              "threshold": 3,
+              "unlockedAtGame": "khalen-20261027111257"
+            }
+          ],
+          "nextLevel": {
+            "tier": "bronze",
+            "subLevel": 3,
+            "threshold": 5
+          },
+          "progress": 0.8
         },
         {
           "id": "zombie-kills",
@@ -74604,9 +75377,8 @@
         {
           "id": "wolf-kills",
           "currentValue": 44,
-          "recentValue": 8,
+          "recentValue": 7,
           "recentGameIds": [
-            "khalen-20261124113733",
             "khalen-20261124141729",
             "khalen-20261201141640"
           ],
@@ -74821,9 +75593,8 @@
         {
           "id": "same-color-kills",
           "currentValue": 5,
-          "recentValue": 2,
+          "recentValue": 1,
           "recentGameIds": [
-            "khalen-20261124113733",
             "khalen-20261201145852"
           ],
           "unlockedLevels": [
@@ -75040,12 +75811,12 @@
         },
         {
           "id": "spider-man-pointing",
-          "currentValue": 32,
+          "currentValue": 34,
           "recentValue": 3,
           "recentGameIds": [
-            "khalen-20261124111515",
-            "khalen-20261124120228",
-            "khalen-20261124133359"
+            "khalen-20261124133359",
+            "khalen-20261208112301",
+            "khalen-20261208121904"
           ],
           "unlockedLevels": [
             {
@@ -75084,7 +75855,7 @@
             "subLevel": 3,
             "threshold": 40
           },
-          "progress": 0.8
+          "progress": 0.85
         },
         {
           "id": "misunderstood",
@@ -75105,6 +75876,21 @@
             "threshold": 3
           },
           "progress": 0.6666666666666666
+        },
+        {
+          "id": "only-passer",
+          "currentValue": 1,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20261208112301"
+          ],
+          "unlockedLevels": [],
+          "nextLevel": {
+            "tier": "bronze",
+            "subLevel": 2,
+            "threshold": 3
+          },
+          "progress": 0.3333333333333333
         },
         {
           "id": "lone-non-voter",
@@ -75128,12 +75914,13 @@
         },
         {
           "id": "meneur",
-          "currentValue": 46,
-          "recentValue": 5,
+          "currentValue": 49,
+          "recentValue": 4,
           "recentGameIds": [
-            "khalen-20261124113733",
-            "khalen-20261124122411",
-            "khalen-20261124125529"
+            "khalen-20261124125529",
+            "khalen-20261208112301",
+            "khalen-20261208115307",
+            "khalen-20261208124903"
           ],
           "unlockedLevels": [
             {
@@ -75202,10 +75989,11 @@
         },
         {
           "id": "democrat",
-          "currentValue": 24,
-          "recentValue": 1,
+          "currentValue": 25,
+          "recentValue": 2,
           "recentGameIds": [
-            "khalen-20261124125529"
+            "khalen-20261124125529",
+            "khalen-20261208112301"
           ],
           "unlockedLevels": [
             {
@@ -75225,14 +76013,16 @@
               "subLevel": 1,
               "threshold": 15,
               "unlockedAtGame": "khalen-20260915102219"
+            },
+            {
+              "tier": "lycans",
+              "subLevel": 1,
+              "threshold": 25,
+              "unlockedAtGame": "khalen-20261208112301"
             }
           ],
-          "nextLevel": {
-            "tier": "lycans",
-            "subLevel": 1,
-            "threshold": 25
-          },
-          "progress": 0.96
+          "nextLevel": null,
+          "progress": 1
         },
         {
           "id": "stubborn",
@@ -75261,7 +76051,7 @@
           "currentValue": 6,
           "recentValue": 2,
           "recentGameIds": [
-            "khalen-20261124120228",
+            "khalen-20261124125529",
             "khalen-20261124135951"
           ],
           "unlockedLevels": [
@@ -75314,7 +76104,7 @@
           "currentValue": 5,
           "recentValue": 1,
           "recentGameIds": [
-            "khalen-20261201145852"
+            "khalen-20261208124903"
           ],
           "unlockedLevels": [
             {
@@ -75407,9 +76197,12 @@
         },
         {
           "id": "1-2-3-soleil",
-          "currentValue": 11,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 13,
+          "recentValue": 2,
+          "recentGameIds": [
+            "khalen-20261208115307",
+            "khalen-20261208124903"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -75435,7 +76228,7 @@
             "subLevel": 1,
             "threshold": 20
           },
-          "progress": 0.55
+          "progress": 0.65
         },
         {
           "id": "br-victories",
@@ -75700,7 +76493,7 @@
     "76561199229494526": {
       "playerId": "76561199229494526",
       "playerName": "Meetozila",
-      "totalUnlocked": 105,
+      "totalUnlocked": 108,
       "achievements": [
         {
           "id": "victories-villageois",
@@ -76172,6 +76965,40 @@
             "threshold": 10
           },
           "progress": 0.7
+        },
+        {
+          "id": "last-second-death",
+          "currentValue": 7,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20261201143245"
+          ],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "khalen-20260922105247"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 2,
+              "threshold": 3,
+              "unlockedAtGame": "khalen-20261013132109"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 3,
+              "threshold": 5,
+              "unlockedAtGame": "khalen-20261117130539"
+            }
+          ],
+          "nextLevel": {
+            "tier": "argent",
+            "subLevel": 1,
+            "threshold": 8
+          },
+          "progress": 0.875
         },
         {
           "id": "zombie-kills",
@@ -78054,20 +78881,19 @@
     "76561198245459930": {
       "playerId": "76561198245459930",
       "playerName": "Deujna",
-      "totalUnlocked": 110,
+      "totalUnlocked": 114,
       "achievements": [
         {
           "id": "victories-villageois",
-          "currentValue": 83,
-          "recentValue": 7,
+          "currentValue": 85,
+          "recentValue": 6,
           "recentGameIds": [
-            "khalen-20261020102228",
-            "khalen-20261020103717",
-            "khalen-20261020112109",
             "khalen-20261020121517",
             "khalen-20261103113922",
             "khalen-20261103120419",
-            "khalen-20261103122823"
+            "khalen-20261103122823",
+            "khalen-20261208115307",
+            "khalen-20261208124903"
           ],
           "unlockedLevels": [
             {
@@ -78112,7 +78938,7 @@
             "subLevel": 1,
             "threshold": 100
           },
-          "progress": 0.83
+          "progress": 0.85
         },
         {
           "id": "victories-loup",
@@ -78255,10 +79081,8 @@
         {
           "id": "speed-run",
           "currentValue": 5,
-          "recentValue": 1,
-          "recentGameIds": [
-            "khalen-20261020103717"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -78315,9 +79139,11 @@
         },
         {
           "id": "alakazam",
-          "currentValue": 4,
-          "recentValue": 0,
-          "recentGameIds": [],
+          "currentValue": 5,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20261208112301"
+          ],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -78330,14 +79156,20 @@
               "subLevel": 1,
               "threshold": 3,
               "unlockedAtGame": "khalen-20260811134048"
+            },
+            {
+              "tier": "or",
+              "subLevel": 1,
+              "threshold": 5,
+              "unlockedAtGame": "khalen-20261208112301"
             }
           ],
           "nextLevel": {
-            "tier": "or",
+            "tier": "lycans",
             "subLevel": 1,
-            "threshold": 5
+            "threshold": 10
           },
-          "progress": 0.8
+          "progress": 0.5
         },
         {
           "id": "starvation",
@@ -78485,9 +79317,8 @@
         {
           "id": "avenger-death",
           "currentValue": 7,
-          "recentValue": 2,
+          "recentValue": 1,
           "recentGameIds": [
-            "khalen-20261020102228",
             "khalen-20261103144211"
           ],
           "unlockedLevels": [
@@ -78544,6 +79375,40 @@
           "progress": 0.9
         },
         {
+          "id": "last-second-death",
+          "currentValue": 7,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20261103113922"
+          ],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "Ponce-20260217112455"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 2,
+              "threshold": 3,
+              "unlockedAtGame": "khalen-20260310125513"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 3,
+              "threshold": 5,
+              "unlockedAtGame": "khalen-20260519130342"
+            }
+          ],
+          "nextLevel": {
+            "tier": "argent",
+            "subLevel": 1,
+            "threshold": 8
+          },
+          "progress": 0.875
+        },
+        {
           "id": "zombie-kills",
           "currentValue": 1,
           "recentValue": 0,
@@ -78565,12 +79430,13 @@
         },
         {
           "id": "wolf-kills",
-          "currentValue": 85,
-          "recentValue": 5,
+          "currentValue": 86,
+          "recentValue": 6,
           "recentGameIds": [
             "khalen-20261103125414",
             "khalen-20261103132640",
-            "khalen-20261103141950"
+            "khalen-20261103141950",
+            "khalen-20261208121904"
           ],
           "unlockedLevels": [
             {
@@ -78615,7 +79481,7 @@
             "subLevel": 1,
             "threshold": 100
           },
-          "progress": 0.85
+          "progress": 0.86
         },
         {
           "id": "hunter-kill-enemy",
@@ -79042,9 +79908,9 @@
         {
           "id": "max-loot-single-game",
           "currentValue": 595,
-          "recentValue": 265,
+          "recentValue": 305,
           "recentGameIds": [
-            "khalen-20261020112109"
+            "khalen-20261208115307"
           ],
           "unlockedLevels": [
             {
@@ -79085,11 +79951,10 @@
         },
         {
           "id": "spider-man-pointing",
-          "currentValue": 67,
-          "recentValue": 2,
+          "currentValue": 68,
+          "recentValue": 1,
           "recentGameIds": [
-            "khalen-20261020103717",
-            "khalen-20261020115121"
+            "khalen-20261208112301"
           ],
           "unlockedLevels": [
             {
@@ -79146,7 +80011,7 @@
             "subLevel": 3,
             "threshold": 70
           },
-          "progress": 0.9571428571428572
+          "progress": 0.9714285714285714
         },
         {
           "id": "misunderstood",
@@ -79229,12 +80094,13 @@
         },
         {
           "id": "meneur",
-          "currentValue": 53,
-          "recentValue": 3,
+          "currentValue": 54,
+          "recentValue": 4,
           "recentGameIds": [
             "khalen-20261020123221",
             "khalen-20261103120419",
-            "khalen-20261103122823"
+            "khalen-20261103122823",
+            "khalen-20261208115307"
           ],
           "unlockedLevels": [
             {
@@ -79303,10 +80169,11 @@
         },
         {
           "id": "democrat",
-          "currentValue": 15,
-          "recentValue": 1,
+          "currentValue": 16,
+          "recentValue": 2,
           "recentGameIds": [
-            "khalen-20261103120419"
+            "khalen-20261103120419",
+            "khalen-20261208112301"
           ],
           "unlockedLevels": [
             {
@@ -79333,7 +80200,7 @@
             "subLevel": 1,
             "threshold": 25
           },
-          "progress": 0.6
+          "progress": 0.64
         },
         {
           "id": "stubborn",
@@ -79360,7 +80227,7 @@
           "currentValue": 2,
           "recentValue": 1,
           "recentGameIds": [
-            "khalen-20261020102228"
+            "khalen-20261020121517"
           ],
           "unlockedLevels": [
             {
@@ -79386,10 +80253,8 @@
         {
           "id": "winning-months",
           "currentValue": 2,
-          "recentValue": 1,
-          "recentGameIds": [
-            "khalen-20261020123221"
-          ],
+          "recentValue": 0,
+          "recentGameIds": [],
           "unlockedLevels": [
             {
               "tier": "bronze",
@@ -79479,10 +80344,10 @@
         },
         {
           "id": "1-2-3-soleil",
-          "currentValue": 5,
+          "currentValue": 6,
           "recentValue": 1,
           "recentGameIds": [
-            "khalen-20261020103717"
+            "khalen-20261208112301"
           ],
           "unlockedLevels": [
             {
@@ -79503,7 +80368,7 @@
             "subLevel": 3,
             "threshold": 10
           },
-          "progress": 0.5
+          "progress": 0.6
         },
         {
           "id": "br-participations",
@@ -80738,7 +81603,7 @@
     "76561198158936831": {
       "playerId": "76561198158936831",
       "playerName": "Vicky_spleen",
-      "totalUnlocked": 60,
+      "totalUnlocked": 64,
       "achievements": [
         {
           "id": "victories-villageois",
@@ -81048,6 +81913,46 @@
             "tier": "bronze",
             "subLevel": 1,
             "threshold": 3
+          },
+          "progress": 0.6666666666666666
+        },
+        {
+          "id": "last-second-death",
+          "currentValue": 8,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20260915134434"
+          ],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "Tsuna-20260526113251"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 2,
+              "threshold": 3,
+              "unlockedAtGame": "Tsuna-20260609122659"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 3,
+              "threshold": 5,
+              "unlockedAtGame": "Tsuna-20260616112139"
+            },
+            {
+              "tier": "argent",
+              "subLevel": 1,
+              "threshold": 8,
+              "unlockedAtGame": "khalen-20260915134434"
+            }
+          ],
+          "nextLevel": {
+            "tier": "argent",
+            "subLevel": 2,
+            "threshold": 12
           },
           "progress": 0.6666666666666666
         },
@@ -81949,7 +82854,7 @@
     "76561197967105597": {
       "playerId": "76561197967105597",
       "playerName": "Nono",
-      "totalUnlocked": 30,
+      "totalUnlocked": 31,
       "achievements": [
         {
           "id": "victories-villageois",
@@ -82107,6 +83012,28 @@
             "threshold": 3
           },
           "progress": 0.6666666666666666
+        },
+        {
+          "id": "last-second-death",
+          "currentValue": 1,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20260908133050"
+          ],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "khalen-20260908133050"
+            }
+          ],
+          "nextLevel": {
+            "tier": "bronze",
+            "subLevel": 2,
+            "threshold": 3
+          },
+          "progress": 0.3333333333333333
         },
         {
           "id": "zombie-kills",
@@ -82537,7 +83464,7 @@
     "76561199160636691": {
       "playerId": "76561199160636691",
       "playerName": "Lizzie_Listening",
-      "totalUnlocked": 34,
+      "totalUnlocked": 35,
       "achievements": [
         {
           "id": "victories-villageois",
@@ -82779,6 +83706,28 @@
             "threshold": 5
           },
           "progress": 0.6
+        },
+        {
+          "id": "last-second-death",
+          "currentValue": 1,
+          "recentValue": 1,
+          "recentGameIds": [
+            "Tsuna-20260616132329"
+          ],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "Tsuna-20260616132329"
+            }
+          ],
+          "nextLevel": {
+            "tier": "bronze",
+            "subLevel": 2,
+            "threshold": 3
+          },
+          "progress": 0.3333333333333333
         },
         {
           "id": "wolf-kills",
@@ -83246,7 +84195,7 @@
     "76561198136428224": {
       "playerId": "76561198136428224",
       "playerName": "Akhynna",
-      "totalUnlocked": 75,
+      "totalUnlocked": 77,
       "achievements": [
         {
           "id": "victories-villageois",
@@ -83592,6 +84541,34 @@
             "threshold": 10
           },
           "progress": 0.7
+        },
+        {
+          "id": "last-second-death",
+          "currentValue": 4,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20261201132948"
+          ],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "Tsuna-20260707123654"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 2,
+              "threshold": 3,
+              "unlockedAtGame": "khalen-20261117142548"
+            }
+          ],
+          "nextLevel": {
+            "tier": "bronze",
+            "subLevel": 3,
+            "threshold": 5
+          },
+          "progress": 0.8
         },
         {
           "id": "zombie-kills",
@@ -84430,7 +85407,7 @@
     "76561199156801622": {
       "playerId": "76561199156801622",
       "playerName": "Withrow",
-      "totalUnlocked": 9,
+      "totalUnlocked": 10,
       "achievements": [
         {
           "id": "victories-villageois",
@@ -84529,6 +85506,28 @@
             "threshold": 3
           },
           "progress": 0.6666666666666666
+        },
+        {
+          "id": "last-second-death",
+          "currentValue": 1,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20260623122225"
+          ],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "khalen-20260623122225"
+            }
+          ],
+          "nextLevel": {
+            "tier": "bronze",
+            "subLevel": 2,
+            "threshold": 3
+          },
+          "progress": 0.3333333333333333
         },
         {
           "id": "wolf-kills",
@@ -85018,7 +86017,7 @@
     "76561199137379059": {
       "playerId": "76561199137379059",
       "playerName": "Tamaroush",
-      "totalUnlocked": 57,
+      "totalUnlocked": 59,
       "achievements": [
         {
           "id": "victories-villageois",
@@ -85351,6 +86350,34 @@
             "tier": "or",
             "subLevel": 1,
             "threshold": 10
+          },
+          "progress": 0.8
+        },
+        {
+          "id": "last-second-death",
+          "currentValue": 4,
+          "recentValue": 1,
+          "recentGameIds": [
+            "khalen-20261201130347"
+          ],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "khalen-20261006103345"
+            },
+            {
+              "tier": "bronze",
+              "subLevel": 2,
+              "threshold": 3,
+              "unlockedAtGame": "khalen-20261110131628"
+            }
+          ],
+          "nextLevel": {
+            "tier": "bronze",
+            "subLevel": 3,
+            "threshold": 5
           },
           "progress": 0.8
         },
@@ -86012,7 +87039,7 @@
     "76561198067037431": {
       "playerId": "76561198067037431",
       "playerName": "KaroViper",
-      "totalUnlocked": 26,
+      "totalUnlocked": 27,
       "achievements": [
         {
           "id": "victories-villageois",
@@ -86243,6 +87270,26 @@
           "nextLevel": {
             "tier": "bronze",
             "subLevel": 1,
+            "threshold": 3
+          },
+          "progress": 0.3333333333333333
+        },
+        {
+          "id": "last-second-death",
+          "currentValue": 1,
+          "recentValue": 0,
+          "recentGameIds": [],
+          "unlockedLevels": [
+            {
+              "tier": "bronze",
+              "subLevel": 1,
+              "threshold": 1,
+              "unlockedAtGame": "khalen-20260915110805"
+            }
+          ],
+          "nextLevel": {
+            "tier": "bronze",
+            "subLevel": 2,
             "threshold": 3
           },
           "progress": 0.3333333333333333
