@@ -1,17 +1,17 @@
 {
   "ModVersion": "Legacy + AWS Merged",
-  "TotalRecords": 1164,
+  "TotalRecords": 1165,
   "Sources": {
     "Legacy": 0,
     "LegacyFullData": 0,
-    "AWS": 3,
+    "AWS": 4,
     "AWSNew": 1,
-    "AWSUpdated": 2,
+    "AWSUpdated": 3,
     "AWSUnchanged": 0,
     "Merged": 0,
     "AWSSkippedDueToGSheetPriority": 0
   },
-  "LastSync": "2026-12-15T12:38:40.747Z",
+  "LastSync": "2026-12-15T12:58:48.065Z",
   "GameStats": [
     {
       "Id": "Ponce-20231013000000-1",
@@ -807570,7 +807570,7 @@
             }
           ],
           "SecondsTalkedOutsideMeeting": 262,
-          "SecondsTalkedDuringMeeting": 65,
+          "SecondsTalkedDuringMeeting": 69,
           "SecondsSpentImmobileStanding": 270,
           "SecondsSpentImmobileCrouched": 96,
           "SecondsSpentWalkingStanding": 208,
@@ -807634,7 +807634,7 @@
             }
           ],
           "SecondsTalkedOutsideMeeting": 343,
-          "SecondsTalkedDuringMeeting": 132,
+          "SecondsTalkedDuringMeeting": 134,
           "SecondsSpentImmobileStanding": 257,
           "SecondsSpentImmobileCrouched": 13,
           "SecondsSpentWalkingStanding": 318,
@@ -807708,7 +807708,7 @@
             }
           ],
           "SecondsTalkedOutsideMeeting": 315,
-          "SecondsTalkedDuringMeeting": 127,
+          "SecondsTalkedDuringMeeting": 130,
           "SecondsSpentImmobileStanding": 223,
           "SecondsSpentImmobileCrouched": 16,
           "SecondsSpentWalkingStanding": 221,
@@ -807887,6 +807887,1294 @@
           "Timing": "M5",
           "Type": "NewPhase",
           "Name": "M5"
+        }
+      ],
+      "Version": "0.389",
+      "Modded": true
+    },
+    {
+      "Id": "Ponce-20261215123449",
+      "StartDate": "2026-12-15T12:34:49.1352967Z",
+      "EndDate": "2026-12-15T12:56:50.2039581Z",
+      "MapName": "Village",
+      "HarvestGoal": 2400,
+      "HarvestDone": 1930,
+      "EndTiming": "N5",
+      "IsBattleRoyale": false,
+      "PlayerStats": [
+        {
+          "ID": "76561198012951437",
+          "Username": "khalen",
+          "Color": "Bleu royal",
+          "Hat": "m_GladiatorHelmet02",
+          "SkinIndex": 0,
+          "SkinColorIndex": 0,
+          "MainRoleInitial": "Villageois",
+          "MainRoleChanges": [],
+          "Power": "Inventeur",
+          "SecondaryRole": "Marchand",
+          "DeathDateIrl": "2026-12-15T12:53:19.2051635Z",
+          "DeathTiming": "N4",
+          "DeathPosition": {
+            "x": 142.985352,
+            "y": 22.0796776,
+            "z": 122.272346
+          },
+          "DeathType": "BY_WOLF",
+          "KillerName": "Akhynna",
+          "Victorious": false,
+          "Votes": [
+            {
+              "Target": "Passé",
+              "Date": "2026-12-15T12:40:19.5689320Z",
+              "Day": 1
+            },
+            {
+              "Target": "Tamaroush",
+              "Date": "2026-12-15T12:45:30.0527210Z",
+              "Day": 2
+            },
+            {
+              "Target": "Ponce",
+              "Date": "2026-12-15T12:49:46.9581070Z",
+              "Day": 3
+            }
+          ],
+          "SecondsTalkedOutsideMeeting": 342,
+          "SecondsTalkedDuringMeeting": 74,
+          "SecondsSpentImmobileStanding": 131,
+          "SecondsSpentImmobileCrouched": 11,
+          "SecondsSpentWalkingStanding": 226,
+          "SecondsSpentWalkingCrouched": 4,
+          "SecondsSpentRunning": 293,
+          "TotalCollectedLoot": 340,
+          "Actions": [
+            {
+              "Date": "2026-12-15T12:48:17.8036439Z",
+              "Timing": "N3",
+              "Position": {
+                "x": 148.315536,
+                "y": 22.0796776,
+                "z": 128.092545
+              },
+              "ActionType": "UseGadget",
+              "ActionName": "Parchemin (Polymorphie)",
+              "ActionTarget": "Ponce"
+            }
+          ]
+        },
+        {
+          "ID": "76561199291323199",
+          "Username": "Miraaaaaah",
+          "Color": "Violet",
+          "Hat": "m_DevilHorns01",
+          "SkinIndex": 4,
+          "SkinColorIndex": 1,
+          "MainRoleInitial": "Villageois",
+          "MainRoleChanges": [],
+          "Power": "Magicien",
+          "SecondaryRole": null,
+          "DeathDateIrl": "2026-12-15T12:47:45.1888324Z",
+          "DeathTiming": "N3",
+          "DeathPosition": {
+            "x": 110.798096,
+            "y": 22.2811089,
+            "z": 175.928925
+          },
+          "DeathType": "BY_WOLF",
+          "KillerName": "Ponce",
+          "Victorious": false,
+          "Votes": [
+            {
+              "Target": "Passé",
+              "Date": "2026-12-15T12:40:18.8354639Z",
+              "Day": 1
+            },
+            {
+              "Target": "Tamaroush",
+              "Date": "2026-12-15T12:45:25.8739222Z",
+              "Day": 2
+            }
+          ],
+          "SecondsTalkedOutsideMeeting": 102,
+          "SecondsTalkedDuringMeeting": 26,
+          "SecondsSpentImmobileStanding": 156,
+          "SecondsSpentImmobileCrouched": 4,
+          "SecondsSpentWalkingStanding": 170,
+          "SecondsSpentWalkingCrouched": 4,
+          "SecondsSpentRunning": 110,
+          "TotalCollectedLoot": 140,
+          "Actions": []
+        },
+        {
+          "ID": "76561199229494526",
+          "Username": "Meetozila",
+          "Color": "Violet",
+          "Hat": "Pumpkin_E(Clone)(Clone)",
+          "SkinIndex": 2,
+          "SkinColorIndex": 0,
+          "MainRoleInitial": "Villageois",
+          "MainRoleChanges": [],
+          "Power": "Exorciste",
+          "SecondaryRole": null,
+          "DeathDateIrl": "2026-12-15T12:47:50.3566934Z",
+          "DeathTiming": "N3",
+          "DeathPosition": {
+            "x": 94.7018661,
+            "y": 22.2811069,
+            "z": 194.858871
+          },
+          "DeathType": "BY_WOLF",
+          "KillerName": "Ponce",
+          "Victorious": false,
+          "Votes": [
+            {
+              "Target": "Passé",
+              "Date": "2026-12-15T12:40:20.0541777Z",
+              "Day": 1
+            },
+            {
+              "Target": "Tamaroush",
+              "Date": "2026-12-15T12:45:32.8684158Z",
+              "Day": 2
+            }
+          ],
+          "SecondsTalkedOutsideMeeting": 204,
+          "SecondsTalkedDuringMeeting": 44,
+          "SecondsSpentImmobileStanding": 178,
+          "SecondsSpentImmobileCrouched": 5,
+          "SecondsSpentWalkingStanding": 147,
+          "SecondsSpentWalkingCrouched": 1,
+          "SecondsSpentRunning": 118,
+          "TotalCollectedLoot": 105,
+          "Actions": [
+            {
+              "Date": "2026-12-15T12:47:38.2617344Z",
+              "Timing": "N3",
+              "Position": {
+                "x": 115.070717,
+                "y": 22.0743084,
+                "z": 232.138962
+              },
+              "ActionType": "UseGadget",
+              "ActionName": "Bouteille incendiaire",
+              "ActionTarget": null
+            }
+          ]
+        },
+        {
+          "ID": "76561199060053791",
+          "Username": "Tsuna",
+          "Color": "Marron",
+          "Hat": "m_FrenchHat01",
+          "SkinIndex": 0,
+          "SkinColorIndex": 0,
+          "MainRoleInitial": "Villageois",
+          "MainRoleChanges": [],
+          "Power": "Ermite",
+          "SecondaryRole": null,
+          "DeathDateIrl": null,
+          "DeathTiming": null,
+          "DeathPosition": null,
+          "DeathType": null,
+          "KillerName": null,
+          "Victorious": false,
+          "Votes": [
+            {
+              "Target": "Passé",
+              "Date": "2026-12-15T12:40:18.2534883Z",
+              "Day": 1
+            },
+            {
+              "Target": "Tamaroush",
+              "Date": "2026-12-15T12:45:33.4750307Z",
+              "Day": 2
+            },
+            {
+              "Target": "Ponce",
+              "Date": "2026-12-15T12:49:53.5696183Z",
+              "Day": 3
+            },
+            {
+              "Target": "Akhynna",
+              "Date": "2026-12-15T12:55:05.0559681Z",
+              "Day": 4
+            }
+          ],
+          "SecondsTalkedOutsideMeeting": 223,
+          "SecondsTalkedDuringMeeting": 133,
+          "SecondsSpentImmobileStanding": 182,
+          "SecondsSpentImmobileCrouched": 0,
+          "SecondsSpentWalkingStanding": 300,
+          "SecondsSpentWalkingCrouched": 0,
+          "SecondsSpentRunning": 287,
+          "TotalCollectedLoot": 450,
+          "Actions": []
+        },
+        {
+          "ID": "76561198136428224",
+          "Username": "Akhynna",
+          "Color": "Jaune",
+          "Hat": "m_FrenchHat01",
+          "SkinIndex": 2,
+          "SkinColorIndex": 1,
+          "MainRoleInitial": "Loup",
+          "MainRoleChanges": [],
+          "Power": null,
+          "SecondaryRole": null,
+          "DeathDateIrl": null,
+          "DeathTiming": null,
+          "DeathPosition": null,
+          "DeathType": null,
+          "KillerName": null,
+          "Victorious": false,
+          "Votes": [
+            {
+              "Target": "Passé",
+              "Date": "2026-12-15T12:40:16.9547453Z",
+              "Day": 1
+            },
+            {
+              "Target": "Tamaroush",
+              "Date": "2026-12-15T12:45:33.9543283Z",
+              "Day": 2
+            },
+            {
+              "Target": "Ponce",
+              "Date": "2026-12-15T12:49:58.2351351Z",
+              "Day": 3
+            },
+            {
+              "Target": "Passé",
+              "Date": "2026-12-15T12:55:08.2220062Z",
+              "Day": 4
+            }
+          ],
+          "SecondsTalkedOutsideMeeting": 297,
+          "SecondsTalkedDuringMeeting": 80,
+          "SecondsSpentImmobileStanding": 156,
+          "SecondsSpentImmobileCrouched": 1,
+          "SecondsSpentWalkingStanding": 307,
+          "SecondsSpentWalkingCrouched": 8,
+          "SecondsSpentRunning": 297,
+          "TotalCollectedLoot": 110,
+          "Actions": [
+            {
+              "Date": "2026-12-15T12:42:06.8289666Z",
+              "Timing": "N2",
+              "Position": {
+                "x": 115.840508,
+                "y": 22.1110821,
+                "z": 225.555435
+              },
+              "ActionType": "UseGadget",
+              "ActionName": "Fumigène",
+              "ActionTarget": null
+            },
+            {
+              "Date": "2026-12-15T12:47:36.7866372Z",
+              "Timing": "N3",
+              "Position": {
+                "x": 116.124931,
+                "y": 22.16759,
+                "z": 237.40419
+              },
+              "ActionType": "Transform",
+              "ActionName": null,
+              "ActionTarget": null
+            },
+            {
+              "Date": "2026-12-15T12:52:16.5194886Z",
+              "Timing": "N4",
+              "Position": {
+                "x": 114.749275,
+                "y": 22.171236,
+                "z": 224.07283
+              },
+              "ActionType": "Transform",
+              "ActionName": null,
+              "ActionTarget": null
+            }
+          ]
+        },
+        {
+          "ID": "76561197961659274",
+          "Username": "MoMaN",
+          "Color": "Rose",
+          "Hat": null,
+          "SkinIndex": 0,
+          "SkinColorIndex": 0,
+          "MainRoleInitial": "Villageois",
+          "MainRoleChanges": [],
+          "Power": "Exorciste",
+          "SecondaryRole": null,
+          "DeathDateIrl": "2026-12-15T12:47:45.3890573Z",
+          "DeathTiming": "N3",
+          "DeathPosition": {
+            "x": 127.281937,
+            "y": 22.2811089,
+            "z": 207.308441
+          },
+          "DeathType": "BY_WOLF",
+          "KillerName": "Akhynna",
+          "Victorious": false,
+          "Votes": [
+            {
+              "Target": "Tamaroush",
+              "Date": "2026-12-15T12:44:48.1575866Z",
+              "Day": 2
+            }
+          ],
+          "SecondsTalkedOutsideMeeting": 191,
+          "SecondsTalkedDuringMeeting": 33,
+          "SecondsSpentImmobileStanding": 80,
+          "SecondsSpentImmobileCrouched": 23,
+          "SecondsSpentWalkingStanding": 219,
+          "SecondsSpentWalkingCrouched": 7,
+          "SecondsSpentRunning": 115,
+          "TotalCollectedLoot": 110,
+          "Actions": [
+            {
+              "Date": "2026-12-15T12:43:16.2433890Z",
+              "Timing": "N2",
+              "Position": {
+                "x": 120.374008,
+                "y": 22.2811089,
+                "z": 184.662064
+              },
+              "ActionType": "UseGadget",
+              "ActionName": "Bouteille incendiaire",
+              "ActionTarget": null
+            },
+            {
+              "Date": "2026-12-15T12:46:16.5549965Z",
+              "Timing": "J3",
+              "Position": {
+                "x": 167.456238,
+                "y": 22.2811069,
+                "z": 247.1542
+              },
+              "ActionType": "DrinkPotion",
+              "ActionName": "Chaos",
+              "ActionTarget": null
+            }
+          ]
+        },
+        {
+          "ID": "76561198849250630",
+          "Username": "MathyMoon",
+          "Color": "Jaune",
+          "Hat": "m_AlienAntennaHat01",
+          "SkinIndex": 0,
+          "SkinColorIndex": 0,
+          "MainRoleInitial": "Villageois",
+          "MainRoleChanges": [],
+          "Power": "Ombre",
+          "SecondaryRole": null,
+          "DeathDateIrl": "2026-12-15T12:48:08.2046718Z",
+          "DeathTiming": "N3",
+          "DeathPosition": {
+            "x": 130.3312,
+            "y": 22.288353,
+            "z": 118.026825
+          },
+          "DeathType": "BY_WOLF",
+          "KillerName": "Akhynna",
+          "Victorious": false,
+          "Votes": [
+            {
+              "Target": "Passé",
+              "Date": "2026-12-15T12:40:19.1378481Z",
+              "Day": 1
+            },
+            {
+              "Target": "Tamaroush",
+              "Date": "2026-12-15T12:44:59.6534524Z",
+              "Day": 2
+            }
+          ],
+          "SecondsTalkedOutsideMeeting": 114,
+          "SecondsTalkedDuringMeeting": 48,
+          "SecondsSpentImmobileStanding": 167,
+          "SecondsSpentImmobileCrouched": 29,
+          "SecondsSpentWalkingStanding": 231,
+          "SecondsSpentWalkingCrouched": 2,
+          "SecondsSpentRunning": 38,
+          "TotalCollectedLoot": 125,
+          "Actions": []
+        },
+        {
+          "ID": "76561198372242900",
+          "Username": "LuttiLutti",
+          "Color": "Orange",
+          "Hat": "m_JesterHat01",
+          "SkinIndex": 0,
+          "SkinColorIndex": 0,
+          "MainRoleInitial": "Villageois Élite",
+          "MainRoleChanges": [],
+          "Power": "Garde",
+          "SecondaryRole": "Scribe",
+          "DeathDateIrl": "2026-12-15T12:56:50.2039581Z",
+          "DeathTiming": "N5",
+          "DeathPosition": {
+            "x": 105.141594,
+            "y": 22.171236,
+            "z": 217.3828
+          },
+          "DeathType": null,
+          "KillerName": "Monodie",
+          "Victorious": false,
+          "Votes": [
+            {
+              "Target": "Passé",
+              "Date": "2026-12-15T12:40:16.2564723Z",
+              "Day": 1
+            },
+            {
+              "Target": "Tamaroush",
+              "Date": "2026-12-15T12:45:40.2523222Z",
+              "Day": 2
+            },
+            {
+              "Target": "Ponce",
+              "Date": "2026-12-15T12:49:42.1041559Z",
+              "Day": 3
+            },
+            {
+              "Target": "Akhynna",
+              "Date": "2026-12-15T12:55:02.7015469Z",
+              "Day": 4
+            }
+          ],
+          "SecondsTalkedOutsideMeeting": 461,
+          "SecondsTalkedDuringMeeting": 190,
+          "SecondsSpentImmobileStanding": 155,
+          "SecondsSpentImmobileCrouched": 16,
+          "SecondsSpentWalkingStanding": 336,
+          "SecondsSpentWalkingCrouched": 14,
+          "SecondsSpentRunning": 248,
+          "TotalCollectedLoot": 205,
+          "Actions": [
+            {
+              "Date": "2026-12-15T12:36:37.2582275Z",
+              "Timing": "N1",
+              "Position": {
+                "x": 118.2996,
+                "y": 22.2811089,
+                "z": 189.797485
+              },
+              "ActionType": "UseGadget",
+              "ActionName": "Parchemin (Polymorphie)",
+              "ActionTarget": "Ponce"
+            },
+            {
+              "Date": "2026-12-15T12:40:33.4868878Z",
+              "Timing": "J2",
+              "Position": {
+                "x": 136.729233,
+                "y": 22.0796776,
+                "z": 108.028351
+              },
+              "ActionType": "DrinkPotion",
+              "ActionName": "Vision vraie",
+              "ActionTarget": null
+            },
+            {
+              "Date": "2026-12-15T12:45:59.0114913Z",
+              "Timing": "J3",
+              "Position": {
+                "x": 162.40451,
+                "y": 22.171236,
+                "z": 109.926727
+              },
+              "ActionType": "UseGadget",
+              "ActionName": "Balle",
+              "ActionTarget": null
+            },
+            {
+              "Date": "2026-12-15T12:47:01.0901695Z",
+              "Timing": "J3",
+              "Position": {
+                "x": 131.7436,
+                "y": 22.0796776,
+                "z": 129.118225
+              },
+              "ActionType": "TakeAccessory",
+              "ActionName": "Livre de sorts",
+              "ActionTarget": null
+            },
+            {
+              "Date": "2026-12-15T12:47:05.2406754Z",
+              "Timing": "J3",
+              "Position": {
+                "x": 131.986618,
+                "y": 22.0796776,
+                "z": 139.0706
+              },
+              "ActionType": "UseGadget",
+              "ActionName": "Livre de sorts",
+              "ActionTarget": "Ponce"
+            },
+            {
+              "Date": "2026-12-15T12:47:43.5568417Z",
+              "Timing": "N3",
+              "Position": {
+                "x": 135.401718,
+                "y": 22.0796776,
+                "z": 126.472359
+              },
+              "ActionType": "UseGadget",
+              "ActionName": "Livre de sorts",
+              "ActionTarget": "MathyMoon"
+            },
+            {
+              "Date": "2026-12-15T12:48:16.0563404Z",
+              "Timing": "N3",
+              "Position": {
+                "x": 152.064835,
+                "y": 22.0796776,
+                "z": 113.504921
+              },
+              "ActionType": "UseGadget",
+              "ActionName": "Livre de sorts",
+              "ActionTarget": "Akhynna"
+            },
+            {
+              "Date": "2026-12-15T12:48:47.1048106Z",
+              "Timing": "N3",
+              "Position": {
+                "x": 97.09735,
+                "y": 22.2811069,
+                "z": 181.188263
+              },
+              "ActionType": "UseGadget",
+              "ActionName": "Livre de sorts",
+              "ActionTarget": "Ponce"
+            },
+            {
+              "Date": "2026-12-15T12:51:06.6734576Z",
+              "Timing": "J4",
+              "Position": {
+                "x": 123.724609,
+                "y": 22.2811069,
+                "z": 180.174438
+              },
+              "ActionType": "UseGadget",
+              "ActionName": "Livre de sorts",
+              "ActionTarget": "Akhynna"
+            },
+            {
+              "Date": "2026-12-15T12:51:57.8710079Z",
+              "Timing": "J4",
+              "Position": {
+                "x": 122.875778,
+                "y": 22.2811069,
+                "z": 173.747421
+              },
+              "ActionType": "UseGadget",
+              "ActionName": "Livre de sorts",
+              "ActionTarget": "Monodie"
+            },
+            {
+              "Date": "2026-12-15T12:52:36.8237835Z",
+              "Timing": "N4",
+              "Position": {
+                "x": 105.48243,
+                "y": 22.2811069,
+                "z": 207.205292
+              },
+              "ActionType": "UseGadget",
+              "ActionName": "Livre de sorts",
+              "ActionTarget": "Monodie"
+            },
+            {
+              "Date": "2026-12-15T12:55:45.4890834Z",
+              "Timing": "J5",
+              "Position": {
+                "x": 203.696976,
+                "y": 30.0353947,
+                "z": 182.453766
+              },
+              "ActionType": "UseGadget",
+              "ActionName": "Livre de sorts",
+              "ActionTarget": "Akhynna"
+            }
+          ]
+        },
+        {
+          "ID": "76561198125108195",
+          "Username": "Monodie",
+          "Color": "Bleu foncé",
+          "Hat": "m_SailorHat01",
+          "SkinIndex": 0,
+          "SkinColorIndex": 0,
+          "MainRoleInitial": "Mercenaire",
+          "MainRoleChanges": [],
+          "Power": null,
+          "SecondaryRole": null,
+          "DeathDateIrl": null,
+          "DeathTiming": null,
+          "DeathPosition": null,
+          "DeathType": null,
+          "KillerName": null,
+          "Victorious": true,
+          "Votes": [
+            {
+              "Target": "Passé",
+              "Date": "2026-12-15T12:40:17.2886036Z",
+              "Day": 1
+            },
+            {
+              "Target": "Tamaroush",
+              "Date": "2026-12-15T12:45:48.9569854Z",
+              "Day": 2
+            },
+            {
+              "Target": "Ponce",
+              "Date": "2026-12-15T12:50:05.7885418Z",
+              "Day": 3
+            },
+            {
+              "Target": "Passé",
+              "Date": "2026-12-15T12:55:07.0522033Z",
+              "Day": 4
+            }
+          ],
+          "SecondsTalkedOutsideMeeting": 201,
+          "SecondsTalkedDuringMeeting": 53,
+          "SecondsSpentImmobileStanding": 121,
+          "SecondsSpentImmobileCrouched": 164,
+          "SecondsSpentWalkingStanding": 172,
+          "SecondsSpentWalkingCrouched": 37,
+          "SecondsSpentRunning": 275,
+          "TotalCollectedLoot": 305,
+          "Actions": [
+            {
+              "Date": "2026-12-15T12:37:12.6706578Z",
+              "Timing": "N1",
+              "Position": {
+                "x": 150.172638,
+                "y": 22.171236,
+                "z": 99.66185
+              },
+              "ActionType": "TakeAccessory",
+              "ActionName": "Bottes de furtivité",
+              "ActionTarget": null
+            },
+            {
+              "Date": "2026-12-15T12:43:16.7030053Z",
+              "Timing": "N2",
+              "Position": {
+                "x": 183.197128,
+                "y": 22.2811069,
+                "z": 244.963226
+              },
+              "ActionType": "TakeAccessory",
+              "ActionName": "Boule de cristal",
+              "ActionTarget": null
+            },
+            {
+              "Date": "2026-12-15T12:43:17.5285135Z",
+              "Timing": "N2",
+              "Position": {
+                "x": 183.197128,
+                "y": 22.2811069,
+                "z": 244.963226
+              },
+              "ActionType": "TakeAccessory",
+              "ActionName": "Bottes de furtivité",
+              "ActionTarget": null
+            }
+          ]
+        },
+        {
+          "ID": "76561198361954746",
+          "Username": "Anaee",
+          "Color": "Rouge",
+          "Hat": "m_CowboyHat01",
+          "SkinIndex": 0,
+          "SkinColorIndex": 0,
+          "MainRoleInitial": "Villageois",
+          "MainRoleChanges": [],
+          "Power": "Magicien",
+          "SecondaryRole": null,
+          "DeathDateIrl": "2026-12-15T12:52:44.8742820Z",
+          "DeathTiming": "N4",
+          "DeathPosition": {
+            "x": 165.0961,
+            "y": 22.2811069,
+            "z": 241.214874
+          },
+          "DeathType": "BY_WOLF",
+          "KillerName": "Akhynna",
+          "Victorious": false,
+          "Votes": [
+            {
+              "Target": "Passé",
+              "Date": "2026-12-15T12:40:19.4050177Z",
+              "Day": 1
+            },
+            {
+              "Target": "Tamaroush",
+              "Date": "2026-12-15T12:45:21.2570769Z",
+              "Day": 2
+            },
+            {
+              "Target": "Ponce",
+              "Date": "2026-12-15T12:49:46.2233475Z",
+              "Day": 3
+            }
+          ],
+          "SecondsTalkedOutsideMeeting": 294,
+          "SecondsTalkedDuringMeeting": 69,
+          "SecondsSpentImmobileStanding": 202,
+          "SecondsSpentImmobileCrouched": 42,
+          "SecondsSpentWalkingStanding": 159,
+          "SecondsSpentWalkingCrouched": 1,
+          "SecondsSpentRunning": 226,
+          "TotalCollectedLoot": 210,
+          "Actions": [
+            {
+              "Date": "2026-12-15T12:42:17.7783197Z",
+              "Timing": "N2",
+              "Position": {
+                "x": 119.081795,
+                "y": 21.6343765,
+                "z": 237.760056
+              },
+              "ActionType": "DrinkPotion",
+              "ActionName": "Vision vraie",
+              "ActionTarget": null
+            },
+            {
+              "Date": "2026-12-15T12:46:07.6361653Z",
+              "Timing": "J3",
+              "Position": {
+                "x": 188.602661,
+                "y": 28.4988861,
+                "z": 164.924881
+              },
+              "ActionType": "TakeAccessory",
+              "ActionName": "Boule de cristal",
+              "ActionTarget": null
+            },
+            {
+              "Date": "2026-12-15T12:46:39.6694828Z",
+              "Timing": "J3",
+              "Position": {
+                "x": 217.173843,
+                "y": 27.756279,
+                "z": 201.695068
+              },
+              "ActionType": "DrinkPotion",
+              "ActionName": "Vision vraie",
+              "ActionTarget": null
+            },
+            {
+              "Date": "2026-12-15T12:47:36.8226936Z",
+              "Timing": "N3",
+              "Position": {
+                "x": 191.063934,
+                "y": 24.1712875,
+                "z": 211.434036
+              },
+              "ActionType": "DrinkPotion",
+              "ActionName": "Vision vraie",
+              "ActionTarget": null
+            },
+            {
+              "Date": "2026-12-15T12:47:45.1035795Z",
+              "Timing": "N3",
+              "Position": {
+                "x": 172.697571,
+                "y": 25.24025,
+                "z": 206.103973
+              },
+              "ActionType": "UseGadget",
+              "ActionName": "Bouteille incendiaire",
+              "ActionTarget": null
+            }
+          ]
+        },
+        {
+          "ID": "76561198245459930",
+          "Username": "Deujna",
+          "Color": "Rose",
+          "Hat": "m_FlowerCrown01",
+          "SkinIndex": 2,
+          "SkinColorIndex": 0,
+          "MainRoleInitial": "Kidnappeur",
+          "MainRoleChanges": [],
+          "Power": null,
+          "SecondaryRole": null,
+          "DeathDateIrl": "2026-12-15T12:48:01.8410258Z",
+          "DeathTiming": "N3",
+          "DeathPosition": {
+            "x": 93.78952,
+            "y": 22.31773,
+            "z": 174.315475
+          },
+          "DeathType": "BY_WOLF",
+          "KillerName": "Ponce",
+          "Victorious": false,
+          "Votes": [
+            {
+              "Target": "Passé",
+              "Date": "2026-12-15T12:40:19.0899585Z",
+              "Day": 1
+            },
+            {
+              "Target": "Tamaroush",
+              "Date": "2026-12-15T12:44:56.3784001Z",
+              "Day": 2
+            }
+          ],
+          "SecondsTalkedOutsideMeeting": 156,
+          "SecondsTalkedDuringMeeting": 69,
+          "SecondsSpentImmobileStanding": 138,
+          "SecondsSpentImmobileCrouched": 0,
+          "SecondsSpentWalkingStanding": 262,
+          "SecondsSpentWalkingCrouched": 0,
+          "SecondsSpentRunning": 60,
+          "TotalCollectedLoot": 185,
+          "Actions": [
+            {
+              "Date": "2026-12-15T12:35:41.6382893Z",
+              "Timing": "J1",
+              "Position": {
+                "x": 119.0818,
+                "y": 22.171236,
+                "z": 218.442322
+              },
+              "ActionType": "TakeAccessory",
+              "ActionName": "Boule de cristal",
+              "ActionTarget": null
+            },
+            {
+              "Date": "2026-12-15T12:46:36.7021750Z",
+              "Timing": "J3",
+              "Position": {
+                "x": 149.465286,
+                "y": 22.0796776,
+                "z": 136.3804
+              },
+              "ActionType": "TakeAccessory",
+              "ActionName": "Bottes de furtivité",
+              "ActionTarget": null
+            },
+            {
+              "Date": "2026-12-15T12:46:37.5877888Z",
+              "Timing": "J3",
+              "Position": {
+                "x": 149.465286,
+                "y": 22.0796776,
+                "z": 136.3804
+              },
+              "ActionType": "TakeAccessory",
+              "ActionName": "Boule de cristal",
+              "ActionTarget": null
+            }
+          ]
+        },
+        {
+          "ID": "76561199137379059",
+          "Username": "Tamaroush",
+          "Color": "Rouge",
+          "Hat": "m_MushroomHat01",
+          "SkinIndex": 1,
+          "SkinColorIndex": 1,
+          "MainRoleInitial": "Loup",
+          "MainRoleChanges": [],
+          "Power": "Dupeur",
+          "SecondaryRole": null,
+          "DeathDateIrl": "2026-12-15T12:45:52.9555893Z",
+          "DeathTiming": "M2",
+          "DeathPosition": {
+            "x": 112.390289,
+            "y": 22.2811069,
+            "z": 187.0501
+          },
+          "DeathType": "VOTED",
+          "KillerName": null,
+          "Victorious": false,
+          "Votes": [
+            {
+              "Target": "Passé",
+              "Date": "2026-12-15T12:40:16.5358354Z",
+              "Day": 1
+            },
+            {
+              "Target": "Passé",
+              "Date": "2026-12-15T12:45:30.2904154Z",
+              "Day": 2
+            }
+          ],
+          "SecondsTalkedOutsideMeeting": 64,
+          "SecondsTalkedDuringMeeting": 77,
+          "SecondsSpentImmobileStanding": 40,
+          "SecondsSpentImmobileCrouched": 4,
+          "SecondsSpentWalkingStanding": 223,
+          "SecondsSpentWalkingCrouched": 0,
+          "SecondsSpentRunning": 72,
+          "TotalCollectedLoot": 100,
+          "Actions": [
+            {
+              "Date": "2026-12-15T12:42:36.9557374Z",
+              "Timing": "N2",
+              "Position": {
+                "x": 132.880661,
+                "y": 22.2811069,
+                "z": 185.204163
+              },
+              "ActionType": "Transform",
+              "ActionName": null,
+              "ActionTarget": null
+            }
+          ]
+        },
+        {
+          "ID": "76561198317172114",
+          "Username": "Kissiffrote",
+          "Color": "Orange",
+          "Hat": "m_UmbrellaHat01",
+          "SkinIndex": 0,
+          "SkinColorIndex": 0,
+          "MainRoleInitial": "Villageois Élite",
+          "MainRoleChanges": [],
+          "Power": "Purificateur",
+          "SecondaryRole": null,
+          "DeathDateIrl": "2026-12-15T12:42:51.4906751Z",
+          "DeathTiming": "N2",
+          "DeathPosition": {
+            "x": 167.44249,
+            "y": 22.529274,
+            "z": 227.16893
+          },
+          "DeathType": "BOMB",
+          "KillerName": null,
+          "Victorious": false,
+          "Votes": [
+            {
+              "Target": "Passé",
+              "Date": "2026-12-15T12:40:18.6235641Z",
+              "Day": 1
+            }
+          ],
+          "SecondsTalkedOutsideMeeting": 101,
+          "SecondsTalkedDuringMeeting": 8,
+          "SecondsSpentImmobileStanding": 127,
+          "SecondsSpentImmobileCrouched": 2,
+          "SecondsSpentWalkingStanding": 94,
+          "SecondsSpentWalkingCrouched": 1,
+          "SecondsSpentRunning": 86,
+          "TotalCollectedLoot": 40,
+          "Actions": [
+            {
+              "Date": "2026-12-15T12:36:17.1714727Z",
+              "Timing": "J1",
+              "Position": {
+                "x": 128.228088,
+                "y": 21.98417,
+                "z": 212.379883
+              },
+              "ActionType": "TakeAccessory",
+              "ActionName": "Livre de sorts",
+              "ActionTarget": null
+            },
+            {
+              "Date": "2026-12-15T12:36:34.3695077Z",
+              "Timing": "N1",
+              "Position": {
+                "x": 115.346245,
+                "y": 22.171236,
+                "z": 217.131989
+              },
+              "ActionType": "UseGadget",
+              "ActionName": "Bouteille incendiaire",
+              "ActionTarget": null
+            },
+            {
+              "Date": "2026-12-15T12:41:07.8715227Z",
+              "Timing": "J2",
+              "Position": {
+                "x": 118.909027,
+                "y": 22.171236,
+                "z": 218.2676
+              },
+              "ActionType": "UseGadget",
+              "ActionName": "Balle",
+              "ActionTarget": null
+            },
+            {
+              "Date": "2026-12-15T12:41:49.9398135Z",
+              "Timing": "J2",
+              "Position": {
+                "x": 114.806053,
+                "y": 22.171236,
+                "z": 225.0104
+              },
+              "ActionType": "UseGadget",
+              "ActionName": "Livre de sorts",
+              "ActionTarget": "Anaee"
+            },
+            {
+              "Date": "2026-12-15T12:42:31.5069018Z",
+              "Timing": "N2",
+              "Position": {
+                "x": 123.663422,
+                "y": 22.1448975,
+                "z": 250.880371
+              },
+              "ActionType": "UseGadget",
+              "ActionName": "Livre de sorts",
+              "ActionTarget": "Miraaaaaah"
+            }
+          ]
+        },
+        {
+          "ID": "76561198045789440",
+          "Username": "Bytell",
+          "Color": "Vert pomme",
+          "Hat": "VikingHelmet(Clone)(Clone)",
+          "SkinIndex": 0,
+          "SkinColorIndex": 0,
+          "MainRoleInitial": "Villageois",
+          "MainRoleChanges": [],
+          "Power": "Ombre",
+          "SecondaryRole": null,
+          "DeathDateIrl": "2026-12-15T12:47:42.9857029Z",
+          "DeathTiming": "N3",
+          "DeathPosition": {
+            "x": 124.463715,
+            "y": 22.2811069,
+            "z": 180.132248
+          },
+          "DeathType": "BY_WOLF",
+          "KillerName": "Ponce",
+          "Victorious": false,
+          "Votes": [
+            {
+              "Target": "Passé",
+              "Date": "2026-12-15T12:40:20.5398618Z",
+              "Day": 1
+            },
+            {
+              "Target": "Tamaroush",
+              "Date": "2026-12-15T12:45:19.3404552Z",
+              "Day": 2
+            }
+          ],
+          "SecondsTalkedOutsideMeeting": 183,
+          "SecondsTalkedDuringMeeting": 100,
+          "SecondsSpentImmobileStanding": 83,
+          "SecondsSpentImmobileCrouched": 1,
+          "SecondsSpentWalkingStanding": 196,
+          "SecondsSpentWalkingCrouched": 4,
+          "SecondsSpentRunning": 157,
+          "TotalCollectedLoot": 205,
+          "Actions": [
+            {
+              "Date": "2026-12-15T12:41:34.3407125Z",
+              "Timing": "J2",
+              "Position": {
+                "x": 116.038551,
+                "y": 22.3411236,
+                "z": 170.85556
+              },
+              "ActionType": "TakeAccessory",
+              "ActionName": "Anneau de vitesse",
+              "ActionTarget": null
+            }
+          ]
+        },
+        {
+          "ID": "76561198034021995",
+          "Username": "Ponce",
+          "Color": "Bleu foncé",
+          "Hat": "m_FlowerCrown01",
+          "SkinIndex": 5,
+          "SkinColorIndex": 2,
+          "MainRoleInitial": "Loup",
+          "MainRoleChanges": [],
+          "Power": "Sournois",
+          "SecondaryRole": null,
+          "DeathDateIrl": "2026-12-15T12:50:35.1581276Z",
+          "DeathTiming": "M3",
+          "DeathPosition": {
+            "x": 113.162674,
+            "y": 22.2811069,
+            "z": 188.653961
+          },
+          "DeathType": "VOTED",
+          "KillerName": null,
+          "Victorious": false,
+          "Votes": [
+            {
+              "Target": "Passé",
+              "Date": "2026-12-15T12:40:18.9450930Z",
+              "Day": 1
+            },
+            {
+              "Target": "Tamaroush",
+              "Date": "2026-12-15T12:45:43.8367467Z",
+              "Day": 2
+            },
+            {
+              "Target": "Passé",
+              "Date": "2026-12-15T12:50:31.1389780Z",
+              "Day": 3
+            }
+          ],
+          "SecondsTalkedOutsideMeeting": 80,
+          "SecondsTalkedDuringMeeting": 65,
+          "SecondsSpentImmobileStanding": 111,
+          "SecondsSpentImmobileCrouched": 93,
+          "SecondsSpentWalkingStanding": 146,
+          "SecondsSpentWalkingCrouched": 0,
+          "SecondsSpentRunning": 159,
+          "TotalCollectedLoot": 125,
+          "Actions": [
+            {
+              "Date": "2026-12-15T12:36:29.5179149Z",
+              "Timing": "N1",
+              "Position": {
+                "x": 114.641319,
+                "y": 22.3311176,
+                "z": 174.1694
+              },
+              "ActionType": "Transform",
+              "ActionName": null,
+              "ActionTarget": null
+            },
+            {
+              "Date": "2026-12-15T12:36:48.8955509Z",
+              "Timing": "N1",
+              "Position": {
+                "x": 126.754395,
+                "y": 22.2811069,
+                "z": 188.635056
+              },
+              "ActionType": "Untransform",
+              "ActionName": null,
+              "ActionTarget": null
+            },
+            {
+              "Date": "2026-12-15T12:46:45.8867427Z",
+              "Timing": "J3",
+              "Position": {
+                "x": 151.7601,
+                "y": 22.0796776,
+                "z": 138.6497
+              },
+              "ActionType": "TakeAccessory",
+              "ActionName": "Bottes de furtivité",
+              "ActionTarget": null
+            },
+            {
+              "Date": "2026-12-15T12:47:35.8296024Z",
+              "Timing": "N3",
+              "Position": {
+                "x": 138.1226,
+                "y": 22.2811069,
+                "z": 172.598877
+              },
+              "ActionType": "Transform",
+              "ActionName": null,
+              "ActionTarget": null
+            }
+          ]
+        }
+      ],
+      "GameEvents": [
+        {
+          "Date": "2026-12-15T12:34:49.1838259Z",
+          "Timing": "J1",
+          "Type": "NewPhase",
+          "Name": "J1"
+        },
+        {
+          "Date": "2026-12-15T12:36:26.1110678Z",
+          "Timing": "N1",
+          "Type": "NewPhase",
+          "Name": "N1"
+        },
+        {
+          "Date": "2026-12-15T12:37:53.1079515Z",
+          "Timing": "M1",
+          "Type": "NewPhase",
+          "Name": "M1"
+        },
+        {
+          "Date": "2026-12-15T12:37:53.1084544Z",
+          "Timing": "M1",
+          "Type": "NewMayor",
+          "Name": "Meetozila"
+        },
+        {
+          "Date": "2026-12-15T12:39:37.1580580Z",
+          "Timing": "M1",
+          "Type": "NewMayor",
+          "Name": "LuttiLutti"
+        },
+        {
+          "Date": "2026-12-15T12:40:24.1238317Z",
+          "Timing": "J2",
+          "Type": "NewPhase",
+          "Name": "J2"
+        },
+        {
+          "Date": "2026-12-15T12:42:01.0907417Z",
+          "Timing": "N2",
+          "Type": "NewPhase",
+          "Name": "N2"
+        },
+        {
+          "Date": "2026-12-15T12:43:28.0945296Z",
+          "Timing": "M2",
+          "Type": "NewPhase",
+          "Name": "M2"
+        },
+        {
+          "Date": "2026-12-15T12:45:53.9813159Z",
+          "Timing": "J3",
+          "Type": "NewPhase",
+          "Name": "J3"
+        },
+        {
+          "Date": "2026-12-15T12:47:30.9406518Z",
+          "Timing": "N3",
+          "Type": "NewPhase",
+          "Name": "N3"
+        },
+        {
+          "Date": "2026-12-15T12:48:57.9433025Z",
+          "Timing": "M3",
+          "Type": "NewPhase",
+          "Name": "M3"
+        },
+        {
+          "Date": "2026-12-15T12:50:36.1690893Z",
+          "Timing": "J4",
+          "Type": "NewPhase",
+          "Name": "J4"
+        },
+        {
+          "Date": "2026-12-15T12:52:13.1404521Z",
+          "Timing": "N4",
+          "Type": "NewPhase",
+          "Name": "N4"
+        },
+        {
+          "Date": "2026-12-15T12:53:40.1395024Z",
+          "Timing": "M4",
+          "Type": "NewPhase",
+          "Name": "M4"
+        },
+        {
+          "Date": "2026-12-15T12:55:13.2302324Z",
+          "Timing": "J5",
+          "Type": "NewPhase",
+          "Name": "J5"
         }
       ],
       "Version": "0.389",
