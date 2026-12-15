@@ -37,6 +37,7 @@ export const DEATH_TYPES = {
   // Role-Based Kills
   OTHER_AGENT: 'OTHER_AGENT',               // Tué par l'Agent
   AVENGER: 'AVENGER',                       // Tué par Vengeur
+  GUARD: 'GUARD',                           // Tué par Garde
   SEER: 'SEER',                             // Rôle deviné par loup (devin ou boule de cristal)
   SMUGGLER_HUNT_KILL: 'SMUGGLER_HUNT_KILL', // Mort en Contrebandier (chasse ouverte)
   MERCENARY_HUNT_KILL: 'MERCENARY_HUNT_KILL', // Mort en Mercenaire (chasse ouverte)
@@ -99,6 +100,7 @@ export const DEATH_TYPE_CATEGORIES = {
   ROLE_KILLS: [
     DEATH_TYPES.OTHER_AGENT,
     DEATH_TYPES.AVENGER,
+    DEATH_TYPES.GUARD,
     DEATH_TYPES.SEER,
     DEATH_TYPES.KILLED_VILLAGE_IDIOT,
   ],
@@ -170,6 +172,7 @@ export const KILLER_DEATH_TYPES: readonly DeathType[] = [
   DEATH_TYPES.SHERIF_MISTAKE,
   DEATH_TYPES.OTHER_AGENT,
   DEATH_TYPES.AVENGER,
+  DEATH_TYPES.GUARD,
   DEATH_TYPES.SEER,
   DEATH_TYPES.HANTED,
   DEATH_TYPES.ASSASSIN,
@@ -198,6 +201,7 @@ export const DEATH_TYPE_LABELS: Record<DeathType, string> = {
   [DEATH_TYPES.SHERIF_MISTAKE]: 'Tué par Shérif (erreur)',
   [DEATH_TYPES.OTHER_AGENT]: 'Tué par l\'Agent',
   [DEATH_TYPES.AVENGER]: 'Tué par Vengeur',
+  [DEATH_TYPES.GUARD]: 'Tué par Garde',
   [DEATH_TYPES.SEER]: 'Rôle deviné par loup',
   [DEATH_TYPES.HANTED]: 'Tué par potion hantée',
   [DEATH_TYPES.ASSASSIN]: 'Tué par potion assassin',

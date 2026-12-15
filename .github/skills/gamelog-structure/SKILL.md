@@ -84,7 +84,7 @@ Always present: `ID`, `Username`, `Color`, `MainRoleInitial`, `MainRoleChanges`,
 | `Color` | One of 12 French colors (Jaune, Bleu foncé, Orange, Rose, Rouge, Violet, Gris, Marron, Turquoise, Bleu royal, Vert pomme, Vert foncé) |
 | `MainRoleInitial` | Role at game start (list below) |
 | `MainRoleChanges` | `[{ NewMainRole, RoleChangeDateIrl? }]` in order. `NewMainRole` is `Zombie`, `Loup`, `Chasseur` or `Villageois`. Final role = last entry, via `getPlayerFinalRole()` |
-| `Power` | Not only for `Villageois Élite`: villagers and wolves also carry a power (`Villageois` about 5,600 rows, `Loup` about 1,300). For `Villageois Élite` it is the effective role (`Chasseur`, `Alchimiste`, `Purificateur`, `Guetteur`, `Disciple`, `Protecteur`). `Inconnu` means unrecorded. `null` means no power |
+| `Power` | Not only for `Villageois Élite`: villagers and wolves also carry a power (`Villageois` about 5,600 rows, `Loup` about 1,300). For `Villageois Élite` it is the effective role (`Chasseur`, `Alchimiste`, `Purificateur`, `Guetteur`, `Disciple`, `Protecteur`, `Garde`). `Inconnu` means unrecorded. `null` means no power |
 | `SecondaryRole` | `null` for about 87 % of rows, otherwise one of about 28 values (`Téléporteur`, `Farceur`, `Coureur`, `Politicien`, `Shérif`, `Mage bleu`...). `Amoureux` is never here |
 | `DeathTiming` | `null` if survived. Otherwise phase+number: `N2` night, `M2` meeting vote, `J3` day, `U1` unknown phase (rare, old games) |
 | `DeathType` | `null` if survived (but see pitfalls). See below |
@@ -114,7 +114,7 @@ Use `getPlayerCampFromRole`/`getPlayerMainCampFromRole` in `src/utils/datasyncEx
 
 ### `DeathType` values
 
-`BY_WOLF`, `VOTED`, `SURVIVALIST_NOT_SAVED`, `BULLET_HUMAN`, `BULLET_WOLF`, `BULLET`, `BY_BEAST`, `BY_ZOMBIE`, `LOVER_DEATH`, `ASSASSIN`, `SEER`, `STARVATION`, `STARVATION_AS_BEAST`, `CRUSHED`, `BOMB`, `FALL`, `OTHER_AGENT`, `SHERIF_SUCCESS`, `SHERIF_MISTAKE`, `MOLE`, `AVENGER`, `VENGEANCE`, `HANTED`, `SMUGGLER_HUNT_KILL`, `SMUGGLER_LOOT_FAILURE`, `MERCENARY_HUNT_KILL`, `MERCENARY_LOOT_FAILURE`, `CULTIST_FAILED`, `KILLED_VILLAGE_IDIOT`, `BY_AVATAR_CHAIN`, `UNKNOWN`. Grouped constants (`WOLF_KILLS`, `HUNTER_KILLS`, `POTIONS`...) live in `src/types/deathTypes.ts`; use them instead of listing values.
+`BY_WOLF`, `VOTED`, `SURVIVALIST_NOT_SAVED`, `BULLET_HUMAN`, `BULLET_WOLF`, `BULLET`, `BY_BEAST`, `BY_ZOMBIE`, `LOVER_DEATH`, `ASSASSIN`, `SEER`, `STARVATION`, `STARVATION_AS_BEAST`, `CRUSHED`, `BOMB`, `FALL`, `OTHER_AGENT`, `SHERIF_SUCCESS`, `SHERIF_MISTAKE`, `MOLE`, `AVENGER`, `GUARD`, `VENGEANCE`, `HANTED`, `SMUGGLER_HUNT_KILL`, `SMUGGLER_LOOT_FAILURE`, `MERCENARY_HUNT_KILL`, `MERCENARY_LOOT_FAILURE`, `CULTIST_FAILED`, `KILLED_VILLAGE_IDIOT`, `BY_AVATAR_CHAIN`, `UNKNOWN`. Grouped constants (`WOLF_KILLS`, `HUNTER_KILLS`, `POTIONS`...) live in `src/types/deathTypes.ts`; use them instead of listing values.
 
 ### Timing codes
 

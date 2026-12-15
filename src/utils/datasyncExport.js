@@ -35,6 +35,7 @@ export const DeathTypeCode = {
   // Role-Based Kills
   OTHER_AGENT: 'OTHER_AGENT',               // Tué par l'Agent
   AVENGER: 'AVENGER',                       // Tué par Vengeur
+  GUARD: 'GUARD',                           // Tué par Garde
   SEER: 'SEER',                             // Rôle deviné par loup
   SMUGGLER_HUNT_KILL: 'SMUGGLER_HUNT_KILL', // Mort en Contrebandier (chasse ouverte)
   SMUGGLER_LOOT_FAILURE: 'SMUGGLER_LOOT_FAILURE', // Mort en Contrebandier (échec de loot)
@@ -72,7 +73,7 @@ export const DeathTypeCategoryCode = {
   WOLF_KILLS: ['BY_WOLF', 'MOLE'],
   CREATURE_KILLS: ['BY_ZOMBIE', 'BY_BEAST'],
   HUNTER_KILLS: ['BULLET', 'BULLET_HUMAN', 'BULLET_WOLF'],
-  ROLE_KILLS: ['OTHER_AGENT', 'AVENGER', 'SEER', 'KILLED_VILLAGE_IDIOT'],
+  ROLE_KILLS: ['OTHER_AGENT', 'AVENGER', 'GUARD', 'SEER', 'KILLED_VILLAGE_IDIOT'],
   POTIONS: ['HANTED', 'ASSASSIN'],
   LOVER_DEATHS: ['LOVER_DEATH'],
   EVENT_DEATHS: ['VENGEANCE'],
@@ -137,7 +138,7 @@ export function getPlayerCampFromRole(roleName, groupOptions, power = null) {
   
   // Handle Villager-type roles (including legacy Chasseur/Alchimiste and new powers)
   if (roleName === 'Villageois Élite' || roleName === 'Chasseur' || roleName === 'Alchimiste' || 
-      roleName === 'Protecteur' || roleName === 'Disciple' || roleName === 'Guetteur' || roleName === 'Purificateur') {
+      roleName === 'Protecteur' || roleName === 'Disciple' || roleName === 'Guetteur' || roleName === 'Purificateur' || roleName === 'Garde') {
     const result = regroupVillagers ? 'Villageois' : roleName;
     return result;
   }

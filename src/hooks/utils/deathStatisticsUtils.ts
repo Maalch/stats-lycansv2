@@ -171,6 +171,8 @@ export function getKillDescription(deathTypeCode: DeathType): string {
       return 'Kill d\'Agent';
     case DEATH_TYPES.AVENGER:
       return 'Kill de Vengeur';
+    case DEATH_TYPES.GUARD:
+      return 'Kill de Garde';
     case DEATH_TYPES.SEER:
       return 'Kill de Devin';
     case DEATH_TYPES.HANTED:

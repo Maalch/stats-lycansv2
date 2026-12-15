@@ -43,7 +43,7 @@ import crypto from 'crypto';
 
 // Bumped to 3.0.0: cache now tracks per-game content hashes (see gameHashes) to detect
 // in-place edits to already-processed games, not just count-based additions.
-const CACHE_VERSION = "3.0.0";
+const CACHE_VERSION = "3.0.1";
 const CACHE_FILENAME = "playerStatsCache.json";
 
 /**

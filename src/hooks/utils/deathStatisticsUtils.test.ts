@@ -6,9 +6,11 @@ import {
   getDeathTypeLabel,
   isSystemDeath,
   isValidDeathType,
+  normalizeDeathType,
   requiresKiller,
 } from '../../types/deathTypes';
-import { extractDeathsFromGame, extractKillsFromGame } from './deathStatisticsUtils';
+import { computeDeathStatistics, extractDeathsFromGame, extractKillsFromGame, getAllDeathTypes, getKillDescription } from './deathStatisticsUtils';
+import { getPlayerCampFromRole, getPlayerMainCampFromRole } from '../../utils/datasyncExport';
 
 function makePlayer(overrides: Partial<PlayerStat>): PlayerStat {
   return {
@@ -91,5 +93,42 @@ describe('VENGEANCE deaths', () => {
     ]);
 
     expect(extractKillsFromGame(gameWithKillerName)).toEqual([]);
+  });
+});
+
+describe('GUARD deaths', () => {
+  it('recognizes the log code as a role kill with a killer and French descriptions', () => {
+    expect(isValidDeathType('GUARD')).toBe(true);
+    expect(normalizeDeathType('GUARD')).toBe(DEATH_TYPES.GUARD);
+    expect(getDeathTypeLabel('GUARD')).toBe('Tué par Garde');
+    expect(getKillDescription(DEATH_TYPES.GUARD)).toBe('Kill de Garde');
+    expect(getDeathTypeCategory('GUARD')).toBe('ROLE_KILLS');
+    expect(requiresKiller('GUARD')).toBe(true);
+    expect(isSystemDeath('GUARD')).toBe(false);
+  });
+
+  it('includes the death and attributes the kill to the village camp', () => {
+    const game = makeGame([
+      makePlayer({ ID: 'guard-id', Username: 'Garde', MainRoleInitial: 'Villageois Élite', Power: 'Garde' }),
+      makePlayer({
+        ID: 'victim-id',
+        Username: 'Victim',
+        MainRoleInitial: 'Loup',
+        DeathTiming: 'J1',
+        DeathType: 'GUARD',
+        KillerName: 'Garde',
+      }),
+    ]);
+
+    expect(getPlayerCampFromRole('Villageois Élite', { regroupVillagers: false }, 'Garde')).toBe('Garde');
+    expect(getPlayerMainCampFromRole('Villageois Élite', 'Garde')).toBe('Villageois');
+    expect(getAllDeathTypes([game])).toContain('GUARD');
+    expect(extractDeathsFromGame(game)).toMatchObject([{ deathType: 'GUARD', killerId: 'guard-id' }]);
+    expect(extractKillsFromGame(game, 'Villageois')).toMatchObject([
+      { deathType: 'GUARD', killerId: 'guard-id', victimId: 'victim-id', killerCamp: 'Villageois' },
+    ]);
+    expect(computeDeathStatistics([game])?.killerStats).toMatchObject([
+      { killerName: 'Garde', kills: 1, killsByDeathType: { GUARD: 1 } },
+    ]);
   });
 });
