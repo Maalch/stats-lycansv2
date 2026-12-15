@@ -1,8 +1,8 @@
 {
   "_meta": {
     "description": "Reference file for Lycans v2 game mechanics: camps, roles, powers, accessories, gadgets, effects, events, and game rules. Cross-checked against mod source code, local in-game translations, and gameLog data.",
-    "version": "0.378",
-    "lastUpdated": "2026-11-17",
+    "version": "0.389",
+    "lastUpdated": "2026-12-15",
     "sourceTranslationsFile": "LycansNewRoles.resources.translations.json",
     "notes": "French names match in-game translations and gameLog.json values; legacy entries preserve historical names. Descriptions are cleaned from in-game markup (<color> tags, {0} placeholders). This file can be manually edited to adjust or enrich descriptions. potionEffects = drinkable effects from potions/scrolls. statusEffects = in-game states applied by role abilities, environmental events, or other mechanics (many overlap with potionEffects but represent the broader set of all possible player states). Effect durations are base values: roles, accessories, current form, and other effects can modify them."
   },
@@ -54,13 +54,15 @@
       "camp": "villageois",
       "emoji": "⭐",
       "type": "elite",
-      "description": "Villageois puissant qui reçoit un pouvoir d'élite (Chasseur, Alchimiste, Guetteur, Purificateur). Doit utiliser une balle pour charger son pouvoir.",
+      "description": "Villageois puissant qui reçoit un pouvoir d'élite (Chasseur, Alchimiste, Guetteur, Purificateur, Garde ou Inquisiteur). Doit utiliser une balle pour recharger son pouvoir.",
       "descriptionShort": "Villageois puissant",
       "relatedItems": [
         { "type": "elitePower", "id": "chasseur", "label": "Chasseur" },
         { "type": "elitePower", "id": "alchimiste", "label": "Alchimiste" },
         { "type": "elitePower", "id": "guetteur", "label": "Guetteur" },
-        { "type": "elitePower", "id": "purificateur", "label": "Purificateur" }
+        { "type": "elitePower", "id": "purificateur", "label": "Purificateur" },
+        { "type": "elitePower", "id": "garde", "label": "Garde" },
+        { "type": "elitePower", "id": "inquisiteur", "label": "Inquisiteur" }
       ]
     },
     {
@@ -72,7 +74,7 @@
       "description": "Peut se transformer en loup la nuit pour tuer les villageois. Peut recevoir un pouvoir de loup et un rôle secondaire. Rester immobile régénère sa santé.",
       "descriptionShort": "Transformez-vous et massacrez les villageois",
       "relatedItems": [
-        { "type": "wolfPower", "id": "necromancien", "label": "Pouvoirs de Loup" },
+        { "type": "wolfPower", "id": "predateur", "label": "Pouvoirs de Loup" },
         { "type": "gameRule", "id": "sabotage-system", "label": "Sabotages" }
       ]
     },
@@ -100,8 +102,8 @@
       "camp": "solo",
       "emoji": "🤡",
       "type": "solo",
-      "description": "Gagne en mourant pendant un meeting, notamment en se faisant éliminer au vote. La nuit, sa faim dépend de son ennui : il doit récolter et rester près d'autres joueurs pour le réduire. Peut infliger des pouvoirs de loup à sa cible et simuler des sabotages. Si un Villageois sans rôle solo le tue, ce dernier meurt aussi.",
-      "descriptionShort": "Gagne en mourant pendant un meeting",
+      "description": "Gagne en mourant pendant un meeting, notamment en se faisant éliminer au vote, ou en étant le dernier joueur vivant. La nuit, sa faim dépend de son ennui : il doit récolter et rester près d'autres joueurs pour le réduire. Peut infliger des pouvoirs de loup à sa cible et simuler des sabotages. Si un Villageois sans rôle solo le tue, ce dernier meurt aussi.",
+      "descriptionShort": "Gagne en mourant pendant un meeting ou en étant le dernier joueur vivant",
       "translationKey": "NALES_ROLE_DESCRIPTION_VILLAGE_IDIOT"
     },
     {
@@ -171,7 +173,7 @@
       "camp": "solo",
       "emoji": "💰",
       "type": "solo",
-      "description": "Progresse en récoltant ou en tirant sur sa cible désignée. Possède un fusil silencieux qui endort la victime. Peut pister sa cible qui est paralysée quand il sort son fusil. Quand il commence une journée avec l'objectif atteint, doit survivre jusqu'à la nuit, mais tout le monde peut le tuer au contact. Pendant cette traque, reçoit un bonus de vitesse et de régénération, ainsi qu'une brève furtivité au départ.",
+      "description": "Progresse en récoltant ou en tirant sur sa cible désignée. Possède un fusil silencieux qui endort la victime. Peut pister sa cible qui est paralysée quand il sort son fusil. Quand il commence une journée avec l'objectif atteint, doit survivre jusqu'à la nuit, mais tout le monde peut le tuer au contact. Pendant cette traque, reçoit un léger bonus de vitesse, un bonus de régénération et une brève furtivité au départ.",
       "descriptionShort": "Gagne en récoltant et en tirant sur les cibles désignées, puis en survivant à une traque",
       "translationKey": "NALES_ROLE_DESCRIPTION_MERCENARY"
     },
@@ -212,22 +214,26 @@
       "id": "imposteur",
       "name": "Imposteur",
       "emoji": "🎭",
-      "description": "Si le pouvoir est activé, un Imposteur peut remplacer un Villageois Élite avec une probabilité configurable (30 % par défaut). En début de partie, il choisit un pouvoir élite à imiter parmi ceux qui ne sont pas possédés par un vrai Villageois Élite. Chasseur : ses tirs blessent les humains sans les tuer, ramenant leur santé à 25 % au maximum ; en forme de loup, ils paralysent aussi la cible pendant 10 secondes. Alchimiste : peut boire des potions en forme de loup et recevoir leur effet pour une durée réduite. Guetteur : en forme de loup, son pouvoir actif permet de voir les joueurs proches à travers les murs. Purificateur : les flammes vertes le soignent rapidement au lieu de le blesser, mais le ralentissent et lui infligent Confusion.",
+      "description": "Si le pouvoir est activé, un Imposteur peut remplacer un Villageois Élite avec une probabilité configurable (30 % par défaut). En début de partie, il choisit un pouvoir élite à imiter parmi ceux qui ne sont pas possédés par un vrai Villageois Élite. Chasseur : ses tirs blessent les humains sans les tuer, ramenant leur santé à 25 % au maximum ; en forme de loup, ils paralysent aussi la cible pendant 10 secondes. Alchimiste : peut boire des potions en forme de loup et recevoir leur effet pour une durée réduite. Guetteur : en forme de loup, son pouvoir actif permet de voir les joueurs proches à travers les murs. Purificateur : les flammes vertes le soignent rapidement au lieu de le blesser, mais le ralentissent et lui infligent Confusion. Il peut aussi imiter les pouvoirs du Garde et de l'Inquisiteur.",
       "descriptionShort": "Remplace un Villageois Élite et imite un pouvoir élite disponible avec des effets adaptés",
       "translationKey": "NALES_ROLE_DESCRIPTION_IMPOSTOR",
       "relatedItems": [
         { "type": "elitePower", "id": "chasseur", "label": "Chasseur" },
         { "type": "elitePower", "id": "alchimiste", "label": "Alchimiste" },
         { "type": "elitePower", "id": "guetteur", "label": "Guetteur" },
-        { "type": "elitePower", "id": "purificateur", "label": "Purificateur" }
+        { "type": "elitePower", "id": "purificateur", "label": "Purificateur" },
+        { "type": "elitePower", "id": "garde", "label": "Garde" },
+        { "type": "elitePower", "id": "inquisiteur", "label": "Inquisiteur" }
       ]
     },
     {
       "id": "necromancien",
       "name": "Nécromancien",
       "emoji": "⚰️",
-      "description": "Peut marquer un cadavre. Le joueur devient un Loup et prend sa forme de loup immédiatement. Peut ensuite le ressusciter temporairement comme un loup muet en consommant sa charge. La cible ne peut pas se détransformer et meurt lorsque la charge est épuisée ou à l'aube. La charge augmente en forme de loup quand la cible n'est pas réanimée et peut dépasser 100% (jusqu'à 200%). Commence à 90% : doit d'abord se transformer avant de pouvoir ressusciter sa cible la première fois. Ce pouvoir n'est pas disponible pour le Louveteau.",
-      "descriptionShort": "Peut ressusciter un cadavre en loup",
+      "legacy": true,
+      "replacedBy": "predateur",
+      "description": "Ancien pouvoir de Loup, désormais remplacé par le Prédateur et non attribué. Il permettait de marquer puis de ressusciter temporairement un cadavre en loup, au prix de sa charge.",
+      "descriptionShort": "Ancien pouvoir de Loup, remplacé par le Prédateur",
       "translationKey": "NALES_ROLE_DESCRIPTION_NECROMANCER"
     },
     {
@@ -299,16 +305,32 @@
       "id": "ritualiste",
       "name": "Ritualiste",
       "emoji": "🕯️",
-      "description": "Charge son pouvoir en étant proche d'autres joueurs. Plus il y a de joueurs et plus ils sont proches, plus la charge est rapide. Une fois chargé, peut invoquer un rituel qui permet de choisir un effet négatif à appliquer sur TOUS les joueurs en forme humaine.",
+      "description": "Charge son pouvoir en étant proche d'autres joueurs. Plus il y a de joueurs et plus ils sont proches, plus la charge est rapide. Une fois chargé, peut invoquer un rituel qui permet de choisir un effet à appliquer sur TOUS les joueurs en forme humaine.",
       "descriptionShort": "Charge son pouvoir en étant proche d'autres joueurs, peut l'utiliser pour maudire tout le monde",
       "translationKey": "NALES_ROLE_DESCRIPTION_RITUALIST",
       "availableEffects": [
-        { "effect": "Muet", "duration": 45 },
+        { "effect": "Polymorphie", "duration": 10 },
         { "effect": "Sourd", "duration": 15 },
         { "effect": "Paranoia", "duration": 10 },
         { "effect": "Flatulences", "duration": 15 },
         { "effect": "Myope", "duration": 25 }
       ]
+    },
+    {
+      "id": "predateur",
+      "name": "Prédateur",
+      "emoji": "🐺",
+      "description": "En forme de loup, ses pas et ses meurtres sont silencieux. Accroupi, il provoque l'effet de peur sur une zone encore plus réduite que les autres Loups. Peut dépenser toute sa charge pour supprimer complètement l'effet de peur pendant 10 secondes.",
+      "descriptionShort": "Silencieux en forme de loup et peut temporairement supprimer l'effet de peur",
+      "translationKey": "NALES_ROLE_DESCRIPTION_PREDATOR"
+    },
+    {
+      "id": "enrage",
+      "name": "Enragé",
+      "emoji": "😡",
+      "description": "En forme de loup, il se déplace plus vite et récupère plus rapidement, mais voit tous les joueurs sous la même apparence et peut tuer n'importe qui, y compris les autres Loups.",
+      "descriptionShort": "Plus rapide et résistant, mais peut tuer les autres Loups",
+      "translationKey": "NALES_ROLE_DESCRIPTION_ENRAGED"
     },
     {
       "id": "sournois",
@@ -322,8 +344,8 @@
       "id": "acrobate",
       "name": "Acrobate",
       "emoji": "🤸",
-      "description": "Peut effectuer de grands sauts à certains emplacements spécifiques des maps (indiqués sur la minimap et par des flèches). Chaque saut nécessite quelques secondes de préparation et il émet un grognement au moment du saut. Ne peut pas être repoussé pendant la préparation du saut. Est immunisé aux dégâts de chute.",
-      "descriptionShort": "Peut faire de puissants sauts à certains emplacements de la carte",
+      "description": "Peut effectuer de grands sauts à certains emplacements spécifiques des maps (indiqués sur la minimap et par des flèches). Chaque saut nécessite quelques secondes de préparation et il émet un grognement au moment du saut. Ne peut pas être repoussé pendant la préparation du saut, est immunisé aux dégâts de chute et reçoit un bref bonus de vitesse après chaque saut.",
+      "descriptionShort": "Saute à des emplacements précis et reçoit un bref bonus de vitesse après chaque saut",
       "translationKey": "NALES_ROLE_DESCRIPTION_ACROBAT"
     },
     {
@@ -365,7 +387,7 @@
       "id": "pretre",
       "name": "Prêtre",
       "emoji": "🙏",
-      "description": "Récolte pour obtenir son pouvoir puis peut protéger secrètement sa cible en journée. Cette nuit, la première attaque ordinaire de loup consomme la protection : le loup n'est ni repoussé ni assommé et est soigné comme après une victime. La cible passe à environ 40% de santé et reçoit Sanctuaire pendant 8 secondes : elle devient rapide, invisible pour les loups et protégée de leurs attaques, sauf celles de La Bête.",
+      "description": "Récolte pour obtenir son pouvoir puis peut protéger secrètement sa cible en journée. Cette nuit, la première attaque ordinaire de loup consomme la protection : le loup n'est ni repoussé ni assommé et est soigné comme après une victime. La cible passe à environ 40% de santé et reçoit Sanctuaire pendant 8 secondes : elle devient rapide, invisible et silencieuse pour les loups, et protégée de leurs attaques, sauf celles de La Bête.",
       "descriptionShort": "Peut protéger un joueur d'une attaque de loup",
       "translationKey": "NALES_ROLE_DESCRIPTION_PRIEST"
     },
@@ -429,7 +451,7 @@
       "id": "inventeur",
       "name": "Inventeur",
       "emoji": "⚙️",
-      "description": "Charge son pouvoir en récoltant la ferraille qui apparaît parfois quand un joueur utilise un objet. Un son l'avertit de sa proximité. Peut utiliser sa charge pour placer secrètement un Camoufleur sur un joueur (ou sur lui-même). Quand un loup transformé s'approche, il est légèrement ralenti et le Camoufleur s'active et émet une épaisse fumée visible uniquement par les loups transformés et l'Inventeur. Les loups transformés n'entendent pas le joueur tant que son Camoufleur est actif.",
+      "description": "Charge son pouvoir en récoltant la ferraille qui apparaît parfois quand un joueur utilise un objet. Un son l'avertit de sa proximité. Peut utiliser sa charge pour placer secrètement un Camoufleur sur un joueur (ou sur lui-même). Quand un loup transformé s'approche, il est légèrement ralenti et le Camoufleur s'active et émet une fumée particulièrement épaisse pour les loups, visible uniquement par eux et l'Inventeur. Les loups transformés n'entendent pas le joueur tant que son Camoufleur est actif.",
       "descriptionShort": "Peut placer des Camoufleurs sur les joueurs pour les aider à échapper aux loups",
       "translationKey": "NALES_ROLE_DESCRIPTION_INVENTOR"
     }
@@ -467,6 +489,22 @@
       "description": "Villageois Élite qui peut lancer des bouteilles purifiantes (flamme verte) qui brûlent et infligent Confusion aux loups transformés mais soignent et accélèrent les humains. Si un loup le tue, il prend feu. Reçoit une bouteille purifiante au début de chaque jour si son emplacement d'objet est vide. Peut lancer une version plus puissante qui affecte une plus large zone et dure plus longtemps.",
       "descriptionShort": "Lance des bouteilles purifiantes qui affectent les loups et les humains",
       "translationKey": "NALES_ROLE_DESCRIPTION_PURIFIER"
+    },
+    {
+      "id": "garde",
+      "name": "Garde",
+      "emoji": "🛡️",
+      "description": "Peut frapper à la massue les joueurs devant lui, les repousser et les ralentir. Cette attaque ne consomme pas de charge et recharge en 20 secondes si elle touche quelqu'un, ou en 8 secondes sinon. Son armure bloque une attaque de loup ; une balle permet de la récupérer après l'avoir perdue. Les loups transformés voient une icône d'épée au-dessus de lui.",
+      "descriptionShort": "Repousse les joueurs avec sa massue et résiste à une attaque de loup",
+      "translationKey": "NALES_ROLE_DESCRIPTION_GUARD"
+    },
+    {
+      "id": "inquisiteur",
+      "name": "Inquisiteur",
+      "emoji": "👻",
+      "description": "Peut prendre le contrôle d'un esprit invulnérable après 3 secondes de préparation. L'esprit repère les loups transformés et les bannit brièvement au contact, les marquant jusqu'au lendemain. La charge se consomme pendant le contrôle ; une balle la recharge.",
+      "descriptionShort": "Contrôle un esprit pour repérer et marquer les loups transformés",
+      "translationKey": "NALES_ROLE_DESCRIPTION_INQUISITOR"
     }
   ],
 
@@ -766,7 +804,7 @@
       "description": "Permet d'affecter une cible avec un effet aléatoire. Certains effets sont plus courts si appliqués à un Loup ou un Zombie. De plus, les effets négatifs durent moins longtemps sur ce joueur. L'effet Illusion (apparence différente) dure toute la journée.",
       "tinkererEffect": "Recevoir un effet positif aléatoire.",
       "translationKey": "NALES_ACCESSORY_SPELLBOOK",
-      "randomEffects": ["Invisible", "Célérité", "Pétrifié", "Géant", "Flatulences", "Aveuglé", "Illusion", "Endormi", "Bombe !", "Brûlé", "Détecté", "Téléportation", "Résistance", "Confusion", "Clairvoyance", "Régénération", "Rassasié", "Camouflé", "Transformation en loup"]
+      "randomEffects": ["Invisible", "Célérité", "Pétrifié", "Géant", "Flatulences", "Aveuglé", "Illusion", "Endormi", "Bombe !", "Brûlé", "Détecté", "Téléportation", "Résistance", "Confusion", "Clairvoyance", "Régénération", "Rassasié", "Camouflé", "Transformation en loup", "Polymorphie"]
     }
   ],
 
@@ -865,7 +903,7 @@
       "name": "Radar",
       "emoji": "📡",
       "translationKey": "NALES_GADGET_RADAR",
-      "description": "Se lance et émet des impulsions qui révèlent les cibles à travers les murs avec Détecté. Lancé en forme humaine, détecte les loups transformés ; lancé en loup, détecte les humains dans un rayon plus court. L'Ingénieur n'est pas détecté."
+      "description": "Se lance et émet des impulsions qui révèlent les cibles à travers les murs avec Détecté. Lancé en forme humaine, détecte les loups transformés dans un rayon de base de 30 m (ajusté selon la carte) ; lancé en loup, détecte les humains dans un rayon plus court. L'Ingénieur n'est pas détecté."
     },
     {
       "id": "potion",
@@ -890,7 +928,6 @@
     { "id": "lumineux", "name": "Lumineux", "type": "negative", "durationSeconds": 90, "translationKey": "EFFECT_GLOWING", "tutorial": "Vous éclairez autour de vous, révélant votre position dans le noir" },
     { "id": "midas", "name": "Midas", "type": "positive", "durationSeconds": 60, "translationKey": "NALES_EFFECT_MIDAS", "tutorial": "Augmente vos récoltes et vous permet de pétrifier une cible" },
     { "id": "minuscule", "name": "Minuscule", "type": "neutral", "durationSeconds": 35, "translationKey": "NALES_EFFECT_TINY", "tutorial": "Réduit considérablement la taille de votre personnage, vous rendant plus difficile à repérer" },
-    { "id": "muet", "name": "Muet", "type": "negative", "durationSeconds": 100, "translationKey": "NALES_EFFECT_MUTE", "tutorial": "Empêche de parler aux autres joueurs (voix coupée)" },
     { "id": "myope", "name": "Myope", "type": "negative", "durationSeconds": 60, "translationKey": "NALES_EFFECT_NEARSIGHTED", "tutorial": "Réduit votre distance de vision, vous empêchant de voir au loin" },
     { "id": "paranoia", "name": "Paranoia", "type": "negative", "durationSeconds": 90, "translationKey": "EFFECT_PARANOIA", "tutorial": "Provoque des hallucinations sonores et visuelles (faux bruits de pas, fausses transformations)" },
     { "id": "puant", "name": "Puant", "type": "negative", "durationSeconds": 60, "translationKey": "NALES_EFFECT_STINKING", "tutorial": "Ralentit les joueurs proches, portée plus grande sur les loups" },
@@ -903,7 +940,8 @@
     { "id": "camoufle", "name": "Camouflé", "type": "positive", "durationSeconds": 90, "translationKey": "NALES_EFFECT_CAMOUFLAGE", "tutorial": "Rend le joueur moins visible pour les autres joueurs, en particulier les loups transformés" },
     { "id": "energie", "name": "Énergie", "type": "positive", "durationSeconds": 60, "translationKey": "NALES_EFFECT_ENERGIZED", "tutorial": "Accélère la charge ou la recharge de certains pouvoirs ; sinon, régénère votre santé. Sans effet sur le Chasseur." },
     { "id": "confusion", "name": "Confusion", "type": "negative", "durationSeconds": 45, "translationKey": "NALES_EFFECT_CONFUSED", "tutorial": "Perturbe votre perception et vous ralentit. Parler peut vous faire tomber Assommé ; en meeting, votre vote, même Passer, peut être remplacé par un vote aléatoire" },
-    { "id": "immunite", "name": "Immunisé", "type": "neutral", "durationSeconds": 80, "translationKey": "NALES_EFFECT_IMMUNE", "tutorial": "Retire tous les effets (sauf exception) de la cible et empêche ces effets d'être appliqués" }
+    { "id": "immunite", "name": "Immunisé", "type": "neutral", "durationSeconds": 80, "translationKey": "NALES_EFFECT_IMMUNE", "tutorial": "Retire tous les effets (sauf exception) de la cible et empêche ces effets d'être appliqués" },
+    { "id": "polymorphie", "name": "Polymorphie", "type": "neutral", "durationSeconds": 60, "translationKey": "NALES_EFFECT_POLYMORPH", "tutorial": "Vous transforme temporairement en mouton, accélère vos déplacements en forme humaine et les ralentit fortement en forme de loup" }
   ],
 
   "statusEffects": [
@@ -919,6 +957,7 @@
     { "id": "affame", "name": "Affamé !", "translationKey": "NALES_EFFECT_STARVATION", "tutorial": "Indique que votre faim est épuisée et que vous perdez de la santé" },
     { "id": "aveugle", "name": "Aveuglé", "translationKey": "NALES_EFFECT_BLIND", "tutorial": "Réduit fortement ou bloque temporairement votre vision" },
     { "id": "illusion", "name": "Illusion", "translationKey": "NALES_EFFECT_ILLUSION", "tutorial": "Modifie temporairement ce que vous percevez afin de vous tromper" },
+    { "id": "polymorphie", "name": "Polymorphie", "translationKey": "NALES_EFFECT_POLYMORPH", "tutorial": "Vous transforme temporairement en mouton, accélère vos déplacements en forme humaine et les ralentit fortement en forme de loup" },
     { "id": "neutralise", "name": "Neutralisé", "translationKey": "NALES_EFFECT_ANTI_MAGIC", "tutorial": "Neutralise temporairement certains effets et pouvoirs magiques" },
     { "id": "deguise", "name": "Déguisé", "translationKey": "NALES_EFFECT_DISGUISED", "tutorial": "Remplace votre apparence humaine par celle d'un autre joueur" },
     { "id": "midas", "name": "Midas", "translationKey": "NALES_EFFECT_MIDAS", "tutorial": "Augmente vos récoltes et vous permet de pétrifier une cible" },
@@ -979,7 +1018,7 @@
     { "id": "silence", "name": "Silence !", "translationKey": "NALES_EFFECT_KIDNAPPER_SILENCE", "tutorial": "Pouvoir activé par le Kidnappeur : réduit le volume des voix de ses captifs au prix d'une perte supplémentaire de santé pour lui" },
     { "id": "capture", "name": "Capturé", "translationKey": "NALES_EFFECT_CAPTURED", "tutorial": "Vous retient prisonnier jusqu'à ce qu'un joueur vous libère ou que le Cultiste soit vaincu" },
     { "id": "cache", "name": "Caché", "translationKey": "NALES_EFFECT_HIDDEN", "tutorial": "Vous dissimule temporairement aux loups transformés" },
-    { "id": "sanctuaire", "name": "Sanctuaire", "translationKey": "NALES_EFFECT_SANCTUARY", "tutorial": "Protection déclenchée par le Prêtre : accélère, suspend la faim et rend invisible et protégé contre les attaques des loups, sauf La Bête" },
+    { "id": "sanctuaire", "name": "Sanctuaire", "translationKey": "NALES_EFFECT_SANCTUARY", "tutorial": "Protection déclenchée par le Prêtre : accélère, suspend la faim, rend invisible et silencieux pour les loups et protège contre leurs attaques, sauf celles de La Bête" },
     { "id": "sursis", "name": "Sursis", "translationKey": "NALES_EFFECT_MOLE_CLOCK", "tutorial": "L'Infiltré survit à une attaque de loup, mais meurt à la fin du prochain meeting si son attaquant est toujours vivant et n'a pas été éliminé au vote" },
     { "id": "renforce", "name": "Renforcé", "translationKey": "NALES_EFFECT_STRENGTHENED", "tutorial": "Le Vaudou augmente temporairement la vitesse d'un Zombie et réduit sa dépense de santé en courant" },
     { "id": "immunise", "name": "Immunisé", "translationKey": "NALES_EFFECT_IMMUNE", "tutorial": "Immunisé : retire et empêche la plupart des effets" }
@@ -1314,10 +1353,14 @@
       "Alchimiste": { "category": "elitePowers", "id": "alchimiste" },
       "Guetteur": { "category": "elitePowers", "id": "guetteur" },
       "Purificateur": { "category": "elitePowers", "id": "purificateur" },
-      "Nécromancien": { "category": "wolfPowers", "id": "necromancien" },
+      "Garde": { "category": "elitePowers", "id": "garde" },
+      "Inquisiteur": { "category": "elitePowers", "id": "inquisiteur" },
+      "Nécromancien": { "category": "wolfPowers", "id": "necromancien", "legacy": true, "replacedBy": "predateur" },
       "Dupeur": { "category": "wolfPowers", "id": "dupeur" },
       "Saboteur": { "category": "wolfPowers", "id": "saboteur" },
       "Traqueur": { "category": "wolfPowers", "id": "traqueur" },
+      "Prédateur": { "category": "wolfPowers", "id": "predateur" },
+      "Enragé": { "category": "wolfPowers", "id": "enrage" },
       "Sorcier": { "category": "wolfPowers", "id": "sorcier" },
       "Possesseur": { "category": "wolfPowers", "id": "possesseur" },
       "Artificier": { "category": "wolfPowers", "id": "artificier" },
