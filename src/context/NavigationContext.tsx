@@ -235,13 +235,6 @@ export function NavigationProvider({ children }: { children: ReactNode }) {
       // No view in URL means we're back to the main view
       setCurrentView('');
       setNavigationFilters({});
-      
-      // CRITICAL FIX: If the URL has tab=gameDetails without view=gameDetails,
-      // it means we navigated back but the tab param is stale.
-      // Replace it with a sensible default tab.
-      if (urlState.tab === 'gameDetails') {
-        mergeUrlState({ tab: 'playerSelection' }, 'replace');
-      }
     }
   }, []); // No dependencies - always sync directly from URL
 
